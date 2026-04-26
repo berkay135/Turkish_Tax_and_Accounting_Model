@@ -1,0 +1,32 @@
+{
+  "yil": 2026,
+  "asgari_ucret": {
+    "brut": 33030.00,
+    "net": 28075.50,
+    "sgk_primi_kesintisi_iscı": 4624.20,
+    "issizlik_sigortasi_kesintisi_isci": 330.30
+  },
+  "kurumlar_vergisi": {
+    "genel_oran": "%25",
+    "bankalar_ve_finans_kuruluslari": "%30"
+  },
+  "gelir_vergisi_dilimleri": [
+    {"sinir": 190000, "oran": "%15", "sabit": 0},
+    {"sinir": 400000, "oran": "%20", "sabit": 28500},
+    {"sinir": 1000000, "oran": "%27", "sabit": 70500},
+    {"sinir": 5300000, "oran": "%35", "sabit": 232500},
+    {"sinir": 999999999, "oran": "%40", "sabit": 1737500}
+  ],
+  "kdv_oranlari": {
+    "temel_gida_liste_1": "%1",
+    "cesitli_hizmetler_ve_teslimler_liste_2": "%10",
+    "genel_kdv_orani": "%20"
+  },
+  "vuk_ozel_usulsuzluk_cezalari_2026": {
+    "fatura_veya_fis_verilmemesi_1_tespit": 17000.0,
+    "fatura_veya_fis_verilmemesi_2_tespit": 35000.0,
+    "fatura_veya_fis_verilmemesi_3_tespit": 53000.0,
+    "usulsuzluk_1_derece_sermaye_sirketi": 35000.0,
+    "usulsuzluk_1_derece_1_sinif_tuccar": 17000.0
+  }
+}

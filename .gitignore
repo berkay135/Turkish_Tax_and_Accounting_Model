@@ -1,0 +1,35 @@
+# Sanal Ortam (Virtual Environment)
+venv/
+env/
+.env
+
+# Python Önbellek Dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vektör Veritabanı
+chroma_db/
+
+# Veri Setleri ve Büyük Dosyalar (Özelgeler)
+tum_ozelgeler.json
+tum_ozelgeler*.csv
+*.csv
+
+# Kanunlar, PDF'ler ve Ham Metin Çıktıları
+*.pdf
+*.docx
+güncelOranlar_icerik.txt
+literaturePDF/
+scraper/
+kanun/
+
+# Otomatik Üretilen Test Raporları
+RAG_Test_Raporu_*.txt
+
+# IDE ve İşletim Sistemi Dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
