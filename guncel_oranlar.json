@@ -1,32 +1,265 @@
 {
   "yil": 2026,
+  "son_guncelleme": "2026-05-04",
+  "notlar": [
+    "Verginet sayfasi WAF nedeniyle dogrudan cekilemedi; 2026 verileri GIB/CSGB resmi yayinlari ve PwC gibi guncel pratik vergi tablolarindan capraz kontrol edilerek islenmistir.",
+    "Tutarlar TL, oranlar yuzde veya binde olarak belirtilmistir. Ozel durumlarda kanun, teblig ve sektor istisnalari kontrol edilmelidir."
+  ],
+  "kaynaklar": {
+    "verginet_hedef_sayfa": "https://www.verginet.net/dtt/7/Vergi_Oranlari.aspx",
+    "asgari_ucret_csgb": "https://www.csgb.gov.tr/poco-pages/asgari-ucret/",
+    "gelir_vergisi_tarifesi_gib": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Fyararli-bilgiler%2Fgelir-vergisi-tarifeleri%2Fgelir-vergisi-tarifesi-2026.pdf",
+    "damga_vergisi_teblig_71_gib": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=MEVZUAT_TEBLIGLER%2FUNIVERSAL%2F2025%2F488_Teblig71.pdf",
+    "vuk_teblig_588_gib_bilgi_notu": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFile?objectKey=DUYURU%2FUNIVERSAL%2F2025%2F213_Teblig588_abn.pdf",
+    "kurumlar_vergisi_pwc": "https://www.pwc.com.tr/kurumlar-vergisi-orani",
+    "damga_vergisi_pwc": "https://www.pwc.com.tr/damga-vergisi-oranlari-ve-tutarlari",
+    "gecikme_zammi_pwc": "https://www.pwc.com.tr/gecikme-zammi-gecikme-faizi-ve-pismanlik-zammi-oranlari",
+    "reeskont_pwc": "https://www.pwc.com.tr/reeskont-oranlari"
+  },
   "asgari_ucret": {
-    "brut": 33030.00,
-    "net": 28075.50,
-    "sgk_primi_kesintisi_iscı": 4624.20,
-    "issizlik_sigortasi_kesintisi_isci": 330.30
+    "donem": "01.01.2026-31.12.2026",
+    "gunluk_brut": 1101.0,
+    "brut": 33030.0,
+    "net": 28075.5,
+    "sgk_primi_kesintisi_isci_orani": "%14",
+    "sgk_primi_kesintisi_isci": 4624.2,
+    "sgk_primi_kesintisi_iscı": 4624.2,
+    "issizlik_sigortasi_kesintisi_isci_orani": "%1",
+    "issizlik_sigortasi_kesintisi_isci": 330.3,
+    "gelir_vergisi_matrahi": 28075.5,
+    "gelir_vergisi": 0.0,
+    "damga_vergisi": 0.0,
+    "kesintiler_toplami": 4954.5,
+    "sgk_taban_ucret": 33030.0,
+    "sgk_tavan_ucret": 297270.0,
+    "isveren_maliyeti": {
+      "imalat_sektoru_5_puan_indirimli": {
+        "sgk_isveren_payi_orani": "%16,75",
+        "sgk_isveren_payi": 5532.53,
+        "isveren_issizlik_sigortasi_orani": "%2",
+        "isveren_issizlik_sigortasi": 660.6,
+        "toplam_maliyet": 39223.13
+      },
+      "diger_sektorler_2_puan_indirimli": {
+        "sgk_isveren_payi_orani": "%19,75",
+        "sgk_isveren_payi": 6523.43,
+        "isveren_issizlik_sigortasi_orani": "%2",
+        "isveren_issizlik_sigortasi": 660.6,
+        "toplam_maliyet": 40214.03
+      }
+    }
+  },
+  "sgk_prim_oranlari": {
+    "isci_sgk": "%14",
+    "isci_issizlik": "%1",
+    "isveren_issizlik": "%2",
+    "isveren_sgk_normal": "%21,75",
+    "isveren_sgk_5_puan_indirimli_imalat": "%16,75",
+    "isveren_sgk_2_puan_indirimli_diger": "%19,75"
   },
   "kurumlar_vergisi": {
     "genel_oran": "%25",
-    "bankalar_ve_finans_kuruluslari": "%30"
+    "bankalar_ve_finans_kuruluslari": "%30",
+    "sigorta_reasurans_emeklilik_sirketleri": "%30",
+    "yid_ve_koi_projelerine_taraf_kurumlar": "%30",
+    "ihracat_kazanclari_indirimli_oran": "%20",
+    "uretim_kazanclari_indirimli_oran": "%24",
+    "yurtici_asgari_kurumlar_vergisi": "%10",
+    "kuresel_asgari_tamamlayici_kurumlar_vergisi": "%15"
   },
   "gelir_vergisi_dilimleri": [
-    {"sinir": 190000, "oran": "%15", "sabit": 0},
-    {"sinir": 400000, "oran": "%20", "sabit": 28500},
-    {"sinir": 1000000, "oran": "%27", "sabit": 70500},
-    {"sinir": 5300000, "oran": "%35", "sabit": 232500},
-    {"sinir": 999999999, "oran": "%40", "sabit": 1737500}
+    {
+      "sinir": 190000,
+      "oran": "%15",
+      "sabit": 0,
+      "aciklama": "190.000 TL'ye kadar"
+    },
+    {
+      "sinir": 400000,
+      "oran": "%20",
+      "sabit": 28500,
+      "onceki_sinir": 190000,
+      "aciklama": "400.000 TL'nin 190.000 TL'si icin 28.500 TL, fazlasi"
+    },
+    {
+      "sinir": 1000000,
+      "oran": "%27",
+      "sabit": 70500,
+      "onceki_sinir": 400000,
+      "aciklama": "1.000.000 TL'nin 400.000 TL'si icin 70.500 TL, fazlasi"
+    },
+    {
+      "sinir": 5300000,
+      "oran": "%35",
+      "sabit": 232500,
+      "onceki_sinir": 1000000,
+      "aciklama": "5.300.000 TL'nin 1.000.000 TL'si icin 232.500 TL, fazlasi"
+    },
+    {
+      "sinir": 999999999,
+      "oran": "%40",
+      "sabit": 1737500,
+      "onceki_sinir": 5300000,
+      "aciklama": "5.300.000 TL'den fazlasinin 5.300.000 TL'si icin 1.737.500 TL, fazlasi"
+    }
   ],
+  "gelir_vergisi_ucret_dilimleri": [
+    {
+      "sinir": 190000,
+      "oran": "%15",
+      "sabit": 0,
+      "aciklama": "190.000 TL'ye kadar"
+    },
+    {
+      "sinir": 400000,
+      "oran": "%20",
+      "sabit": 28500,
+      "onceki_sinir": 190000,
+      "aciklama": "400.000 TL'nin 190.000 TL'si icin 28.500 TL, fazlasi"
+    },
+    {
+      "sinir": 1500000,
+      "oran": "%27",
+      "sabit": 70500,
+      "onceki_sinir": 400000,
+      "aciklama": "1.500.000 TL'nin 400.000 TL'si icin 70.500 TL, fazlasi"
+    },
+    {
+      "sinir": 5300000,
+      "oran": "%35",
+      "sabit": 367500,
+      "onceki_sinir": 1500000,
+      "aciklama": "5.300.000 TL'nin 1.500.000 TL'si icin 367.500 TL, fazlasi"
+    },
+    {
+      "sinir": 999999999,
+      "oran": "%40",
+      "sabit": 1697500,
+      "onceki_sinir": 5300000,
+      "aciklama": "5.300.000 TL'den fazlasinin 5.300.000 TL'si icin 1.697.500 TL, fazlasi"
+    }
+  ],
+  "gelir_vergisi_hadleri_ve_istisnalar": {
+    "mesken_kira_geliri_istisnasi": 58000.0,
+    "gunluk_yemek_bedeli_istisnasi": 300.0,
+    "gunluk_ulasim_bedeli_istisnasi": 158.0,
+    "internet_satis_hasilati_esnaf_muafiyeti_siniri": 1900000.0,
+    "genc_girisimci_kazanc_istisnasi": 400000.0,
+    "deger_artisi_kazanci_istisnasi": 150000.0,
+    "arizi_kazanc_istisnasi": 350000.0,
+    "engellilik_indirimi_aylik": {
+      "birinci_derece": 12000.0,
+      "ikinci_derece": 7000.0,
+      "ucuncu_derece": 3000.0
+    },
+    "beyan_sinirlari": {
+      "tek_isverenden_ucret": 5300000.0,
+      "birden_fazla_isverenden_ucret_birden_sonraki_toplam": 400000.0,
+      "tevkifata_tabi_menkul_ve_gayrimenkul_sermaye_iradi": 400000.0,
+      "tevkifata_ve_istisnaya_tabi_olmayan_menkul_ve_gayrimenkul_sermaye_iradi": 22000.0
+    },
+    "vergiye_uyumlu_mukellef_yuzde_5_indirim_ust_siniri": 12000000.0
+  },
+  "basit_usul_hadleri": {
+    "isyeri_kira_siniri_buyuksehir": 99000.0,
+    "isyeri_kira_siniri_diger_yerler": 60000.0,
+    "mal_alim_siniri": 1200000.0,
+    "mal_satis_siniri": 1900000.0,
+    "hizmet_hasilat_siniri": 600000.0,
+    "karma_islerde_toplam_sinir": 1200000.0
+  },
+  "ticari_kazanc_gider_hadleri": {
+    "binek_otomobil_aylik_kira_gideri_ust_siniri": 46000.0,
+    "binek_otomobil_otv_kdv_gider_yazma_ust_siniri": 1200000.0,
+    "binek_otomobil_amortisman_siniri_otv_kdv_haric": 1380000.0,
+    "binek_otomobil_amortisman_siniri_vergiler_dahil_veya_ikinci_el": 2600000.0
+  },
+  "defter_tutma_hadleri_vuk": {
+    "bilanco_esasi_yillik_alis_tutari": 2500000.0,
+    "bilanco_esasi_yillik_satis_tutari": 3500000.0,
+    "bilanco_esasi_yillik_gayrisafi_is_hasilati": 1200000.0,
+    "bilanco_esasi_is_hasilati_bes_kati_ile_satis_tutari_toplami": 2500000.0
+  },
   "kdv_oranlari": {
     "temel_gida_liste_1": "%1",
+    "indirimli_oran_liste_2": "%10",
     "cesitli_hizmetler_ve_teslimler_liste_2": "%10",
-    "genel_kdv_orani": "%20"
+    "genel_kdv_orani": "%20",
+    "eski_genel_oran_uyari": "2023 oncesi %18 olan genel oran 2026'da %20 olarak uygulanir.",
+    "eski_indirimli_oran_uyari": "2023 oncesi %8 olan indirimli oran 2026'da %10 olarak uygulanir."
+  },
+  "gelir_vergisi_stopaj_oranlari_secili": {
+    "isyeri_kira_odemeleri": "%20",
+    "serbest_meslek_odemeleri_telif_disinda": "%20",
+    "serbest_meslek_odemeleri_telif_gvk_18": "%17",
+    "yillara_sari_insaat_ve_onarim_istihkaklari_genel": "%5",
+    "yillara_sari_rayli_sistem_ve_gemi_insaat_onarim_istihkaklari": "%1",
+    "kar_payi_temettu": "%15",
+    "gider_pusulasi_mal_alimlari": "%5",
+    "gider_pusulasi_hizmet_alimlari": "%10"
+  },
+  "damga_vergisi_2026": {
+    "azami_tutar_her_bir_kagit": 29115961.1,
+    "oranlar": {
+      "mukavelenameler_taahhutnameler_temliknameler_binde": 9.48,
+      "kira_mukavelenameleri_binde": 1.89,
+      "kefalet_teminat_rehin_senetleri_binde": 9.48,
+      "tahkimnameler_sulhnameler_binde": 9.48,
+      "fesihnameler_binde": 1.89,
+      "ihale_kararlari_binde": 5.69,
+      "maas_ucret_huzur_hakki_harcirah_avans_makbuzlari_binde": 7.59
+    },
+    "beyanname_maktu_tutarlar": {
+      "yillik_gelir_vergisi_beyannamesi": 1189.5,
+      "kurumlar_vergisi_beyannamesi": 1605.8,
+      "katma_deger_vergisi_beyannamesi": 791.0,
+      "muhtasar_beyanname": 791.0,
+      "diger_vergi_beyannameleri_damga_haric": 791.0,
+      "gumruk_idarelerine_verilen_beyannameler": 1605.8,
+      "belediye_ve_il_ozel_idarelerine_verilen_beyannameler": 588.8,
+      "sgk_sigorta_prim_bildirgeleri": 588.8,
+      "muhtasar_ve_prim_hizmet_beyannamesi": 939.7
+    },
+    "mali_tablolar_maktu_tutarlar": {
+      "bilanco": 616.3,
+      "gelir_tablosu": 294.2,
+      "isletme_hesabi_ozeti": 294.2,
+      "serbest_meslek_kazanc_ozeti": 294.2
+    }
   },
   "vuk_ozel_usulsuzluk_cezalari_2026": {
     "fatura_veya_fis_verilmemesi_1_tespit": 17000.0,
     "fatura_veya_fis_verilmemesi_2_tespit": 35000.0,
     "fatura_veya_fis_verilmemesi_3_tespit": 53000.0,
+    "fatura_veya_fis_verilmemesi_4_tespit": 70000.0,
+    "fatura_veya_fis_verilmemesi_5_tespit": 87000.0,
+    "fatura_veya_fis_verilmemesi_6_ve_sonraki_tespitler": 170000.0,
+    "her_belge_nevi_yillik_azami_ceza": 17000000.0,
     "usulsuzluk_1_derece_sermaye_sirketi": 35000.0,
-    "usulsuzluk_1_derece_1_sinif_tuccar": 17000.0
+    "usulsuzluk_1_derece_1_sinif_tuccar": 17000.0,
+    "usulsuzluk_1_derece_serbest_meslek_erbabi": 17000.0,
+    "usulsuzluk_1_derece_ikinci_sinif_tuccar": 8700.0,
+    "usulsuzluk_1_derece_beyanname_usulu_gelir_vergisine_tabi_olanlar": 6000.0,
+    "usulsuzluk_1_derece_basit_usul": 4000.0,
+    "usulsuzluk_1_derece_gelir_vergisinden_muaf_esnaf": 2600.0,
+    "usulsuzluk_2_derece_sermaye_sirketi": 17000.0,
+    "usulsuzluk_2_derece_1_sinif_tuccar": 8700.0,
+    "usulsuzluk_2_derece_serbest_meslek_erbabi": 8700.0,
+    "usulsuzluk_2_derece_ikinci_sinif_tuccar": 6000.0,
+    "usulsuzluk_2_derece_beyanname_usulu_gelir_vergisine_tabi_olanlar": 4000.0,
+    "usulsuzluk_2_derece_basit_usul": 2600.0,
+    "usulsuzluk_2_derece_gelir_vergisinden_muaf_esnaf": 1700.0,
+    "fatura_kullanma_mecburiyeti_siniri": 12000.0,
+    "dogrudan_gider_yazilabilecek_demirbas_ve_pestamallik_siniri": 12000.0,
+    "supheli_alacak_dava_icra_siniri": 25000.0,
+    "tarhiyat_oncesi_ve_sonrasi_uzlasma_usulsuzluk_ozel_usulsuzluk_siniri": 40000.0
+  },
+  "gecikme_ve_faiz_oranlari": {
+    "gecikme_zammi_ve_gecikme_faizi_aylik": "%3,7",
+    "gecikme_zammi_gecerlilik_baslangici": "13.11.2025",
+    "tecil_faizi_yillik": "%39",
+    "reeskont_iskonto_faizi_yillik": "%38,75",
+    "avans_faizi_yillik": "%39,75",
+    "reeskont_gecerlilik_baslangici": "20.12.2025"
   }
 }
