@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Vergi Danışmanı</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell" id="appShell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-mark">V</div>
+          <div>
+            <h1>Vergi Asistanı</h1>
+            <p>RAG destekli danışman</p>
+          </div>
+        </div>
+
+        <button class="new-chat-button" id="newChatButton" type="button">
+          <span>+</span>
+          Yeni sohbet
+        </button>
+
+        <div class="sidebar-section">
+          <div class="section-title">Geçmiş</div>
+          <div class="history-list" id="historyList"></div>
+        </div>
+
+        <div class="sidebar-footer">
+          <button class="ghost-button" id="exportButton" type="button">Sohbeti dışarı aktar</button>
+          <button class="ghost-button danger" id="clearAllButton" type="button">Tüm geçmişi sil</button>
+        </div>
+      </aside>
+
+      <main class="chat-area">
+        <header class="topbar">
+          <button class="icon-button" id="sidebarToggle" type="button" aria-label="Yan paneli aç veya kapat">☰</button>
+          <div>
+            <p class="eyebrow">2026 güncel oranlar hafızası bağlı</p>
+            <h2 id="chatTitle">Yeni sohbet</h2>
+          </div>
+          <button class="settings-button" id="settingsToggle" type="button">Ayarlar</button>
+        </header>
+
+        <section class="settings-panel" id="settingsPanel" aria-hidden="true">
+          <label>
+            Cevap modu
+            <select id="modeSelect">
+              <option value="plain">Sade dil</option>
+              <option value="technical">Teknik dil</option>
+            </select>
+          </label>
+          <button class="primary-small" id="saveSettingsButton" type="button">Kaydet</button>
+        </section>
+
+        <section class="messages" id="messages" aria-live="polite"></section>
+
+        <form class="composer" id="composer">
+          <textarea
+            id="messageInput"
+            rows="1"
+            placeholder="Vergi veya muhasebe sorunuzu yazın..."
+            autocomplete="off"
+          ></textarea>
+          <button class="send-button" id="sendButton" type="submit" aria-label="Gönder">↑</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
