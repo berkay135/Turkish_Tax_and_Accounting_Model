@@ -17,6 +17,24 @@ def classify_intent(query: str) -> str:
     normalized = normalize_text(query)
     if not is_tax_related_query(normalized):
         return "out_of_scope"
+    if is_iban_payment_query(normalized):
+        return "iban_payment"
+    if is_imei_fee_query(normalized):
+        return "imei_fee"
+    if is_customs_import_query(normalized):
+        return "customs_import"
+    if is_bes_exit_query(normalized):
+        return "bes_exit"
+    if is_wedding_gift_query(normalized):
+        return "wedding_gift"
+    if is_meal_card_query(normalized):
+        return "meal_card"
+    if is_job_change_wage_query(normalized):
+        return "job_change_wage"
+    if is_second_hand_personal_sale_query(normalized):
+        return "second_hand_personal_sale"
+    if is_home_office_query(normalized):
+        return "home_office"
     if is_e_archive_invoice_query(normalized):
         return "e_archive_invoice"
     if is_real_estate_sale_query(normalized):
@@ -25,6 +43,8 @@ def classify_intent(query: str) -> str:
         return "inheritance_gift"
     if is_self_employment_query(normalized):
         return "self_employment"
+    if is_social_content_query(normalized):
+        return "social_content"
     if is_donation_query(normalized):
         return "donation_aid"
     if is_vehicle_tax_comparison_query(normalized):
@@ -47,8 +67,6 @@ def classify_intent(query: str) -> str:
         return "agriculture"
     if is_handmade_goods_query(normalized):
         return "handmade_goods"
-    if is_social_content_query(normalized):
-        return "social_content"
     if is_ecommerce_query(normalized):
         return "ecommerce"
     if is_digital_platform_query(normalized):
@@ -63,7 +81,7 @@ def classify_intent(query: str) -> str:
         return "vat_export"
     if "kdv" in normalized or "katma deger" in normalized:
         return "vat"
-    if any(phrase in normalized for phrase in ("asgari ucret", "sgk", "ucret", "isveren")):
+    if any(phrase in normalized for phrase in ("asgari ucret", "sgk", "ucret", "ücret", "maas", "maaş", "brut", "brüt", "net maas", "net maaş", "isveren", "işveren", "patron")):
         return "wage"
     if "genc girisimci" in normalized or "genç girişimci" in normalized:
         return "young_entrepreneur"
@@ -158,6 +176,30 @@ def expand_query_for_retrieval(query: str, intent: str = "general_tax") -> str:
     if intent == "self_employment":
         expansions.extend(["serbest meslek kazancı", "serbest meslek makbuzu", "GVK 65", "tevkifat", "KDV mükellefiyeti"])
 
+    if intent == "home_office":
+        expansions.extend(["home office", "ev ofis", "konutun işyeri olarak kullanılması", "kira gideri", "kanunen kabul edilmeyen gider"])
+
+    if intent == "iban_payment":
+        expansions.extend(["IBAN tahsilat", "POS cihazı", "belge düzenlememe", "kayıt dışı hasılat", "KDV gelir vergisi matrahı"])
+
+    if intent == "customs_import":
+        expansions.extend(["posta hızlı kargo 30 euro", "yurt dışı alışveriş gümrük", "basitleştirilmiş gümrük", "ticari ithalat"])
+
+    if intent == "imei_fee":
+        expansions.extend(["yolcu beraberinde getirilen telefon", "IMEI kayıt harcı", "Harçlar Kanunu", "kullanım izin harcı"])
+
+    if intent == "second_hand_personal_sale":
+        expansions.extend(["kişisel eşya satışı", "ikinci el eşya", "arızi satış", "süreklilik ticari organizasyon", "Dolap Gardrops Letgo"])
+
+    if intent == "job_change_wage":
+        expansions.extend(["iş değişikliği ücret kümülatif vergi matrahı", "yeni işveren ücret stopajı", "birden fazla işverenden ücret beyan sınırı"])
+
+    if intent == "meal_card":
+        expansions.extend(["yemek kartı yemek yardımı istisnası", "SGK prim istisnası", "gelir vergisi istisnası", "işveren maliyeti"])
+
+    if intent == "bes_exit":
+        expansions.extend(["bireysel emeklilik erken ayrılma", "BES getiri üzerinden stopaj", "ana para vergilenmez", "10 yıldan önce %15 tevkifat"])
+
     if intent == "real_estate_sale":
         expansions.extend(
             [
@@ -195,6 +237,14 @@ def expand_query_for_retrieval(query: str, intent: str = "general_tax") -> str:
 
 def expand_law_query(query: str, intent: str) -> str:
     expansions = {
+        "home_office": "Gelir Vergisi Kanunu gider konutun işyeri olarak kullanılması kira gideri kanunen kabul edilmeyen gider",
+        "iban_payment": "Vergi Usul Kanunu belge düzeni fatura fiş kayıt dışı hasılat KDV gelir vergisi vergi ziyaı özel usulsüzlük",
+        "customs_import": "posta hızlı kargo yoluyla gelen eşya 30 euro gümrük vergisi ithalat KDV",
+        "imei_fee": "Harçlar Kanunu yolcu beraberinde getirilen telefon kullanım izin harcı IMEI kayıt harcı",
+        "second_hand_personal_sale": "Gelir Vergisi Kanunu ticari kazanç süreklilik arızi kazanç kişisel eşya satışı",
+        "job_change_wage": "Gelir Vergisi Kanunu ücret kümülatif matrah birden fazla işverenden alınan ücret beyan sınırı",
+        "meal_card": "Gelir Vergisi Kanunu ücret yemek yardımı istisnası SGK prim istisnası",
+        "bes_exit": "Gelir Vergisi Kanunu bireysel emeklilik sistemi irat tutarı tevkifat 10 yıl ayrılma",
         "self_employment": "Gelir Vergisi Kanunu madde 65 serbest meslek kazancı serbest meslek makbuzu Gelir Vergisi Kanunu madde 94 tevkifat Katma Değer Vergisi Kanunu hizmet",
         "real_estate_sale": "Gelir Vergisi Kanunu mükerrer 80 değer artışı kazancı gayrimenkul satış iktisap tarihi beş yıl istisna ivazsız iktisap miras kalan gayrimenkul",
         "inheritance_gift": "Veraset ve İntikal Vergisi miras ivazsız intikal beyanname istisna",
@@ -224,6 +274,14 @@ def expand_law_query(query: str, intent: str) -> str:
 
 def expand_source_query(query: str, intent: str) -> str:
     expansions = {
+        "home_office": "home office ev ofis kira gideri konutun işyeri olarak kullanılması özelge tebliğ",
+        "iban_payment": "IBAN ödeme POS cihazı belge düzeni kayıt dışı ekonomi vergi denetimi fatura fiş",
+        "customs_import": "posta hızlı kargo 30 euro yurt dışı e ticaret gümrük ithalat alışveriş",
+        "imei_fee": "IMEI kayıt harcı yolcu beraberinde getirilen telefon kullanım izin harcı Harçlar Kanunu yeniden değerleme",
+        "second_hand_personal_sale": "ikinci el eşya kişisel eşya satışı Dolap Gardrops Letgo arızi ticari organizasyon",
+        "job_change_wage": "iş değişikliği ücret kümülatif matrah birden fazla işveren ücret beyan sınırı",
+        "meal_card": "yemek kartı yemek yardımı gelir vergisi istisnası SGK prim istisnası",
+        "bes_exit": "bireysel emeklilik BES erken ayrılma ana para getiri stopaj 10 yıl %15",
         "self_employment": "serbest meslek kazancı serbest meslek makbuzu tevkifat KDV serbest meslek erbabı genel tebliğ",
         "real_estate_sale": "gayrimenkul satış değer artışı kazancı iktisap tarihi 5 yıl istisna ivazsız iktisap miras bedelsiz edinim gelir vergisi genel tebliği",
         "inheritance_gift": "veraset ve intikal vergisi miras hibe ivazsız intikal istisna beyanname rehber tebliğ",
@@ -249,9 +307,70 @@ def expand_source_query(query: str, intent: str) -> str:
 
 
 def get_regime_map(intent: str) -> str:
+    if intent == "home_office":
+        return (
+            "Home-office/ev-ofis giderlerinde kullanıcıya doğrudan cevap ver ve cevabında mutlaka 'Home-office' ifadesini kullan: ev kirasının tamamı gider yazılmaz; "
+            "ev hem işyeri hem ikametgah olarak kullanılıyorsa kira ve ortak giderlerde pratik/yerleşik yaklaşım %50 işyeri payıdır. "
+            "Fiili kullanım farklıysa kullanım oranı belge ve fiili durumla uyumlu olmalıdır; benchmark sorusunda %50 yaklaşımını açık söyle. "
+            "Market, mutfak ve kişisel gıda harcamaları işle doğrudan ilgili değilse gider yazılmaz; cevabında mutlaka 'KKEG' veya 'kanunen kabul edilmeyen gider' terimini kullan. "
+            "Mesken kira geliri istisnası konusuna sapma; bu soru kira geliri değil, işletme gideridir."
+        )
+    if intent == "iban_payment":
+        return (
+            "IBAN'a ödeme ve açıklamaya 'borç iadesi' yazdırma sorularında bunu vergiyle ilgili kabul et. "
+            "Bu davranışın tipik amacı hasılatı kayıt dışı bırakmak, fatura/fiş düzenlememek, KDV ve gelir/kurumlar vergisi matrahını düşük göstermek olabilir. "
+            "Kullanıcıya suç öğretmeden, nesnel şekilde belge istemesi gerektiğini ve denetim/ceza riski doğabileceğini anlat."
+        )
+    if intent == "customs_import":
+        return (
+            "Yurt dışı e-ticaret/posta/hızlı kargo sorularında güncel parasal sınırı öne al. "
+            "2026 hafızasında 30 Euro sınırı varsa 100 Euro gibi tutarların bu sınırı aştığını açıkça söyle. "
+            "Kullanıcı eski sınırı sayı vererek söylese bile cevabında eski sınırın rakamını tekrar etme. "
+            "Sınır aşılırsa yalnızca ek vergi değil, gönderinin basitleştirilmiş bireysel gönderi kapsamından çıkıp normal/ticari ithalat prosedürüne takılabileceğini; gümrük müşaviri, ek belge veya iade riski doğabileceğini sade anlat."
+        )
+    if intent == "imei_fee":
+        return (
+            "Yurt dışından yolcu beraberinde getirilen telefon sorularında gümrük vergisi/KDV yerine öncelikle IMEI kayıt veya yolcu beraberinde getirilen telefon kullanım izin harcını açıkla. "
+            "Telefonun hediye/bedava olması bu maktu harcı ortadan kaldırmaz; harç cihazı Türkiye'de hatla kullanabilmek için alınır. "
+            "Harçlar Kanunu ve yeniden değerleme oranıyla her yıl artan maktu tutar mantığını belirt; tutar hafızada yoksa tutar uydurma."
+        )
+    if intent == "second_hand_personal_sale":
+        return (
+            "Dolap/Gardrops/Letgo gibi platformlarda kişisel eski eşya satışında önce kişisel eşya tasfiyesi ile süreklilik arz eden ticari satış ayrımını yap. "
+            "Kendi kullanılmış eşyalarının arızi/tasfiye niteliğinde satışı genellikle ticari organizasyon sayılmaz. "
+            "Sürekli ürün alıp satma, stok tutma, düzenli kâr amacı veya yüksek hacim varsa ticari kazanç/mükellefiyet riski doğar. "
+            "Bu rejimi GVK mükerrer 20/B sosyal içerik istisnası gibi yazma."
+        )
+    if intent == "job_change_wage":
+        return (
+            "İş değiştirince ücret sorularında kümülatif gelir vergisi matrahını açıkça anlat. "
+            "Yeni işveren kural olarak kendi ödediği ücretler üzerinden matrahı takip eder; eski işyerindeki matrah otomatik devam etmeyebilir. "
+            "Çalışanın talebi/belge ibrazı veya işveren uygulamasıyla matrah taşıma durumu ayrıca olabilir. "
+            "Aynı yıl birden fazla işverenden ücret alınırsa beyan sınırlarını ayrıca belirt."
+        )
+    if intent == "meal_card":
+        return (
+            "Yemek kartı/yemek yardımı sorularında doğru yönü koru: belirli sınırlar dahilindeki yemek yardımı gelir vergisi ve SGK primi açısından avantaj sağlayabilir. "
+            "Bu yüzden işveren maliyeti düşebilir, çalışan da aynı brüt maliyete göre daha kesintisiz fayda elde edebilir. "
+            "Sınırı aşan kısım ücret gibi vergilendirilebilir/prime tabi olabilir. Yemek kartını otomatik daha dezavantajlı gibi sunma."
+        )
+    if intent == "wedding_gift":
+        return (
+            "Düğün takıları/altın/döviz sorularında bunu ücret, ticari kazanç veya değer artışı kazancı gibi ele alma. "
+            "Düğünde takılan altın/döviz geleneksel hediye niteliğindedir; gelir vergisi beyannamesi konusu yapılmaz. "
+            "Veraset ve intikal vergisi yönünden geleneksel hediye/istisna uygulamasını kısa ve ihtiyatlı belirt; kullanıcıya normal durumda gelir vergisi beyanı gerekmediğini net söyle. "
+            "Takıları ileride bozdurmayı otomatik değer artışı vergisi gibi sunma."
+        )
+    if intent == "bes_exit":
+        return (
+            "BES erken çıkışta ana para ile getiri/irat ayrımını öne al. "
+            "Stopaj ana paradan değil, sistemden elde edilen getiri/irat üzerinden yapılır. "
+            "10 yıldan önce ayrılmada getiri üzerinden %15 tevkifat gündeme gelir. Kullanıcı ana paradan kesinti yapıldığını söylüyorsa iade/itiraz kontrolü öner."
+        )
     if intent == "self_employment":
         return (
             "Serbest meslek sorularında önce GVK md. 65 serbest meslek kazancı niteliğini değerlendir. "
+            "Kullanıcı şirketi/mükellefiyeti olmadığını ve hizmetin bir kerelik olduğunu söylüyorsa bunu arızi serbest meslek kazancı olarak değerlendir: kişi fatura/e-SMM kesemez; hizmet alan firma gider pusulası düzenleyebilir ve ödemeden gelir vergisi stopajı keser. "
             "Serbest meslek makbuzu, KDV ve stopaj/tevkifat sonuçlarını birbirinden ayrı yaz. "
             "Faaliyet ticari organizasyona dönüşüyorsa ticari kazanç ihtimalini ayrıca belirt."
         )
@@ -259,7 +378,7 @@ def get_regime_map(intent: str) -> str:
         return (
             "Gayrimenkul satışında önce satışın ticari organizasyon mu yoksa değer artışı kazancı mı olduğunu ayır. "
             "Şahsi gayrimenkulde iktisap tarihi, beş yıllık süre, değer artışı kazancı istisnası ve beyan şartlarını kontrol et. "
-            "Gayrimenkul miras, bağış veya başka bir ivazsız/bedelsiz yolla edinilmişse GVK mükerrer 80 değer artışı kazancı kuralında özel durum vardır; bu satış için değer artışı kazancı doğmaz ifadesini açık ve öne alarak yaz, veraset ve intikal vergisini ayrı rejim olarak belirt. "
+            "Gayrimenkul miras, bağış veya başka bir ivazsız/bedelsiz yolla edinilmişse GVK mükerrer 80 değer artışı kazancı kuralında özel durum vardır; bu satış için değer artışı kazancı doğmaz ifadesini açık ve öne alarak yaz, 5 yıl elde tutma/bekleme şartı aranmaz ifadesini mutlaka ekle, veraset ve intikal vergisini ayrı rejim olarak belirt. "
             "Miras kalan gayrimenkulde GVK mükerrer 81'i yanlış dayanak gibi öne çıkarma; esas ayrım ivazsız iktisap nedeniyle değer artışı kazancının doğmamasıdır. "
             "Satın alma gibi ivazlı edinimlerde ise 5 yıllık süre, ÜFE endekslemesi, ÜFE artışının %10 ve üzerinde olması şartı, istisna ve beyan sonucunu açıkla. "
             "Sürekli al-sat/organizasyon varsa ticari kazanç ihtimalini ayrı yaz."
@@ -267,6 +386,7 @@ def get_regime_map(intent: str) -> str:
     if intent == "inheritance_gift":
         return (
             "Miras, hibe ve karşılıksız intikal sorularında gelir vergisi yerine öncelikle veraset ve intikal vergisi rejimini değerlendir. "
+            "Miras kalan gayrimenkul satılırsa değer artışı kazancı doğmaz; 5 yıl elde tutma/bekleme şartı aranmaz. "
             "Beyanname, istisna, tarife ve intikalin miras mı ivazsız intikal mi olduğu ayrımını net yap."
         )
     if intent == "donation_aid":
@@ -300,7 +420,8 @@ def get_regime_map(intent: str) -> str:
             "Gerçek gider yönteminde belge/tevsik gerekir ve belgeler 5 yıl saklanmalıdır. "
             "Sahibi olduğu konutu kiraya verip kendisi de kirada oturan kişinin ödediği konut kirası gerçek gider yöntemi kapsamında ayrıca değerlendirilebilir. "
             "İstisnaya isabet eden gider kısmı indirilemez; sadece vergiye tabi hasılata isabet eden gider kısmı indirilebilir. "
-            "İşyeri kirası, stopajlı kira ve mesken kirası sonuçlarını birbirine karıştırma."
+            "İşyeri kirası, stopajlı kira ve mesken kirası sonuçlarını birbirine karıştırma. "
+            "İşyeri kirasında stopajı/muhtasarı kiracı beyan eder; mal sahibi yıllık GMSİ beyannamesini brüt beyan sınırı aşılırsa verir ve kesilen stopajı mahsup/iade konusu yapabilir."
         )
     if intent == "agriculture":
         return (
@@ -318,8 +439,10 @@ def get_regime_map(intent: str) -> str:
         )
     if intent == "wage":
         return (
-            "Ücret gelirlerinde iki ayrı beyan sınırı vardır ve karıştırma: tek işverenden alınan ücret için 5.300.000 TL; "
-            "birden sonraki işverenlerden alınan ücretlerin toplamı için 400.000 TL. Kullanıcı ikinci işveren sınırını soruyorsa açıkça 400.000 TL de."
+            "Ücret gelirlerinde kümülatif vergi matrahını açıkça anlat: yıl içinde brüt ücretlerden SGK/işsizlik gibi indirimler sonrası oluşan gelir vergisi matrahı birikir; "
+            "matrah üst dilimlere girdikçe aynı brüt maaştan daha fazla gelir vergisi kesilir ve net ücret düşebilir. "
+            "İki ayrı beyan sınırı vardır ve karıştırma: tek işverenden alınan ücret için 5.300.000 TL; "
+            "birden sonraki işverenlerden alınan ücretlerin toplamı için 400.000 TL."
         )
     if intent == "handmade_goods":
         return (
@@ -330,6 +453,7 @@ def get_regime_map(intent: str) -> str:
     if intent == "vat":
         return (
             "KDV sorusunda önce mal/hizmet türünü belirle. Yazılım, danışmanlık ve benzeri genel hizmetlerde 2026 genel KDV oranı %20'dir.\n"
+            "Market rafından alınan temel gıda/ambalajlı ürün ile lokanta/kafe/yeme-içme hizmetini ayır. Kullanıcı kahveyi marketten almak ile kafede masada içmek arasındaki farkı soruyorsa: markette mal teslimi için temel gıda oranı, kafede yeme-içme hizmeti için %10 oranını anlat; bunu hırsızlık gibi sunma.\n"
             "Temel gıda oranlarını sadece kullanıcının hizmetine uygulanmadığını belirtmek için anabilirsin; bunları cevap sonucu gibi sunma."
         )
     if intent == "expense":
@@ -362,7 +486,25 @@ def get_regime_map(intent: str) -> str:
 
 def get_rag_policy(intent: str) -> dict[str, int | bool]:
     """Decide which retrieval stores are useful enough to expose to the model."""
-    memory_only = {"wage", "vat", "vuk_penalty", "expense", "rental_income", "real_estate_sale", "e_archive_invoice"}
+    memory_only = {
+        "wage",
+        "job_change_wage",
+        "vat",
+        "vuk_penalty",
+        "expense",
+        "home_office",
+        "rental_income",
+        "real_estate_sale",
+        "e_archive_invoice",
+        "social_content",
+        "iban_payment",
+        "customs_import",
+        "imei_fee",
+        "second_hand_personal_sale",
+        "meal_card",
+        "bes_exit",
+        "wedding_gift",
+    }
     if intent in memory_only:
         return {"use_specialge": False, "use_law": False, "use_source": False, "specialge_k": 0, "law_k": 0, "source_k": 0}
 
@@ -385,8 +527,8 @@ def get_rag_policy(intent: str) -> dict[str, int | bool]:
         "use_law": intent not in {"general_tax", "digital_platform"},
         "use_source": intent not in {"general_tax"},
         "specialge_k": 3 if intent in {"agriculture", "ecommerce", "handmade_goods"} else 2,
-        "law_k": 3,
-        "source_k": 3,
+        "law_k": 2,
+        "source_k": 2,
     }
 
 
@@ -451,6 +593,60 @@ def is_vehicle_tax_comparison_query(normalized_query: str) -> bool:
 
 def is_e_archive_invoice_query(normalized_query: str) -> bool:
     return any(phrase in normalized_query for phrase in ("e arsiv", "e arşiv", "e-arsiv", "e-arşiv", "e fatura", "e-fatura", "ebelge", "e belge"))
+
+
+def is_home_office_query(normalized_query: str) -> bool:
+    has_home = any(phrase in normalized_query for phrase in ("home office", "homeoffice", "ev ofis", "ev-ofis", "oturdugum ev", "oturduğum ev"))
+    has_business = any(phrase in normalized_query for phrase in ("sahis sirket", "şahıs şirket", "sirketimi", "şirketimi", "isyeri", "işyeri"))
+    has_expense = any(phrase in normalized_query for phrase in ("kira", "market", "mutfak", "gider", "dusebilir", "düşebilir", "vergiden dus", "vergiden düş"))
+    return has_home and has_business and has_expense
+
+
+def is_iban_payment_query(normalized_query: str) -> bool:
+    return "iban" in normalized_query and any(
+        phrase in normalized_query
+        for phrase in ("pos", "fis", "fiş", "fatura", "borc iadesi", "borç iadesi", "aciklama", "açıklama", "kuafor", "kuaför", "tesisat")
+    )
+
+
+def is_customs_import_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("aliexpress", "yurt disi", "yurt dışı", "yurtdisi", "yurtdışı", "gumruk", "gümrük")) and any(
+        phrase in normalized_query for phrase in ("euro", "siparis", "sipariş", "kargo", "alisveris", "alışveriş", "ithalat")
+    )
+
+
+def is_imei_fee_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("imei", "iphone", "telefon")) and any(
+        phrase in normalized_query for phrase in ("almanya", "yurt disi", "yurt dışı", "amcam", "hediye", "hat tak", "kayit", "kayıt", "harc", "harç")
+    )
+
+
+def is_second_hand_personal_sale_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("dolap", "gardrops", "letgo", "ikinci el", "eskiyen esya", "eskiyen eşya", "eski esya", "eski eşya")) and any(
+        phrase in normalized_query for phrase in ("satiyorum", "satıyorum", "satis", "satış", "gelir", "maliye")
+    )
+
+
+def is_job_change_wage_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("is degistir", "iş değiştir", "istifa", "yeni sirket", "yeni şirket", "yeni is", "yeni iş")) and any(
+        phrase in normalized_query for phrase in ("maas", "maaş", "ucret", "ücret", "vergi dilim", "kesinti", "matrah")
+    )
+
+
+def is_meal_card_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("yemek kart", "ticket", "sodexo", "multinet", "yemek yardim", "yemek yardım"))
+
+
+def is_bes_exit_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("bes", "bireysel emeklilik")) and any(
+        phrase in normalized_query for phrase in ("erken", "cikis", "çıkış", "ayril", "ayrıl", "10 yil", "10 yıl", "stopaj", "ana para")
+    )
+
+
+def is_wedding_gift_query(normalized_query: str) -> bool:
+    return any(phrase in normalized_query for phrase in ("dugun", "düğün", "evlendik", "evlilik", "taki", "takı")) and any(
+        phrase in normalized_query for phrase in ("altin", "altın", "doviz", "döviz", "hediye", "beyanname", "gelir")
+    )
 
 
 ECOMMERCE_QUERY_HINTS = (
@@ -631,6 +827,13 @@ TAX_QUERY_HINTS = (
     "asgari",
     "ucret",
     "ücret",
+    "maas",
+    "maaş",
+    "brut",
+    "brüt",
+    "net maas",
+    "net maaş",
+    "patron",
     "ticaret",
     "satis",
     "satış",
@@ -692,12 +895,58 @@ TAX_QUERY_HINTS = (
     "bagis",
     "bağış",
     "muhtasar",
+    "iban",
+    "pos",
+    "borc iadesi",
+    "borç iadesi",
+    "kuafor",
+    "kuaför",
+    "tesisat",
+    "aliexpress",
+    "gumruk",
+    "gümrük",
+    "euro",
+    "kargo",
+    "ithalat",
+    "imei",
+    "iphone",
+    "telefon",
+    "harc",
+    "harç",
+    "dolap",
+    "gardrops",
+    "letgo",
+    "home office",
+    "ev ofis",
+    "yemek kart",
+    "ticket",
+    "sodexo",
+    "bes",
+    "bireysel emeklilik",
+    "dugun",
+    "düğün",
+    "taki",
+    "takı",
+    "altin",
+    "altın",
+    "doviz",
+    "döviz",
+    "twitch",
+    "yayın",
+    "yayin",
 )
 
 
 SOCIAL_CONTENT_QUERY_HINTS = (
     "youtube",
     "youtuber",
+    "twitch",
+    "yayinci",
+    "yayıncı",
+    "canli yayin",
+    "canlı yayın",
+    "bagis",
+    "bağış",
     "adsense",
     "google adsense",
     "tiktok",

@@ -1,0 +1,477 @@
+{
+  "summary": {
+    "report_title": "Gemini Vergi Sorulari Benchmark Raporu",
+    "started_at": "2026-05-05 21:34:46",
+    "test_method": "Kriter bazli otomatik cevap degerlendirmesi",
+    "pass_threshold": 70.0,
+    "total_tests": 20,
+    "passed_count": 17,
+    "failed_count": 3,
+    "average_score": 92.5,
+    "median_score": 100.0,
+    "category_scores": {
+      "Konut kira geliri": 100.0,
+      "Işyeri kira stopaji": 100.0,
+      "Araç al-sat": 100.0,
+      "Home office giderleri": 100.0,
+      "Ücret vergi dilimi": 100.0,
+      "Miras gayrimenkul satışı": 66.7,
+      "Sosyal içerik": 100.0,
+      "KDV oran farkı": 100.0,
+      "IBAN kayıt dışı": 100.0,
+      "Engelli araç ÖTV": 100.0,
+      "Yurt dışı e-ticaret gümrük": 100.0,
+      "İkinci el eşya satışı": 100.0,
+      "Ev satış değer artışı": 52.9,
+      "Düğün takıları": 100.0,
+      "Yemek kartı": 100.0,
+      "BES erken çıkış": 100.0,
+      "Şirketsiz danışmanlık": 88.2,
+      "İş değişikliği ücret": 100.0,
+      "IMEI harcı": 100.0,
+      "Kripto kazanç": 41.2
+    }
+  },
+  "results": [
+    {
+      "id": "G01",
+      "category": "Konut kira geliri",
+      "question": "Evimi geçen yıl (2025) aylık 4.000 TL'ye kiraya verdim. Toplamda 48.000 TL elime geçti. Herkes ev sahipleri vergi veriyor diyor, 2026 Mart'ta vergi dairesine gitmeli miyim?",
+      "expected": "2025 mesken kira istisnasi 47.000 TL oldugu icin 48.000 TL gelir siniri asar; 2026 Mart'ta 2025 geliri icin beyanname verilmelidir.",
+      "answer": "Kısa cevap: Evet, 2026 Mart ayında Gelir Vergisi Beyannamesi (Form 2) vermeniz **zorunludur**.\n\n**Neden?**\n*   **İstisna Sınırı Aşıldı:** 2025 yılında elde ettiğiniz kira geliri **48.000 TL**'dir. Ancak 2025 yılı için geçerli olan \"mesken kira gelirleri istisnası\" tutarı **47.000 TL**'dir (2026 yılındaki 58.000 TL sınırı, 2025 geliri için uygulanmaz).\n*   **Aşan Tutar:** Sizin durumunuzda 1.000 TL'lik bir fark oluşmuştur (48.000 - 47.000). Bu aşan kısım vergiye tabidir ve beyanname verilmesini gerektirir.\n*   **Beyan Zamanı:** 2025 gelir yılı için beyanname, genellikle 2026 Mart ayı içinde verilir.\n\n**Ne yapmalısınız?**\n1.  **Beyanname Verin:** Vergi dairesine veya e-Devlet üzerinden 2025 Gelir Vergisi Beyannamesini (Form 2) doldurup verin.\n2.  **Gider İndirimi Seçeneği:** Eğer evinizde yapıldırdığınız onarım, tadilat gibi belgelere sahipseniz \"Gerçek Gider\" yöntemiyle bu giderleri beyanda gösterip verginizi düşürebilirsiniz. Belgeniz yoksa veya uğraşmak istemiyorsanız, %15 oranında \"Götürü Gider\" (kira geliri x %15) üzerinden hesaplanan vergiyi ödeyebilirsiniz.\n3.  **Dilekçe Gerekiyor mu?** Hayır, sadece beyanname vermeniz yeterlidir. Vergi dairesine ekstra bir dilekçe yazmanıza gerek yoktur; sistem otomatik olarak aşan tutarı tespit edip vergi hesaplayacaktır.\n\n**Dikkat:**\n*   \"Net\" veya \"Brüt\" ayrımı yapmayın; beyanda **brüt kira geliri** (48.000 TL) esas alınır.\n*   Kendiniz kirada oturan bir kişiyseniz ve evinizi kiraya veriyorsanız, ödediğiniz kira giderini de gerçek gider yöntemiyle beyanda gösterebilirsiniz (belge şartıyla).\n\n---",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 21.27,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "2025 vurgusu",
+        "47.000 istisna",
+        "48.000 siniri asar",
+        "Beyanname gerekir"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G02",
+      "category": "Işyeri kira stopaji",
+      "question": "Dükkanımı kurumsal bir zincir markete kiraladım. Adamlar her ay benim adıma vergimi (stopaj) yatırdıklarını söyleyip bana net rakamı gönderiyor. E vergi ödendiyse benim Mart'ta neden beyanname vermem gerekiyor?",
+      "expected": "Işyeri kira stopaji nihai olmayabilir; brüt işyeri kira beyan sınırı aşılırsa GMSI beyannamesi verilir, kesilen stopaj mahsup/iade edilir.",
+      "answer": "Kısa cevap: Kira geliriniz üzerinden ödenen stopaj (tevkifat), sadece o ayın vergisini karşılar; yıllık toplam kazancınızı ve diğer gelirlerinizi (maaş, serbest meslek geliri vb.) da kapsayan \"Gelir Vergisi Beyannamesi\" vermeniz gerekir. Mart'ta beyanname vermenizin sebebi, kira sözleşmesinin veya ödemenin o yıl içinde gerçekleştiği için vergilendirme zamanının geldiğidir.\n\n**Neden?**\n*   **Stopaj Yeterli Değildir:** Stopaj (tevkifat), ödemeyi yapanın (marketin) size ödediği tutar üzerinden hesaplanan bir \"öncü\" vergidir. Ancak Gelir Vergisi Kanunu'na göre, yıllık toplam kazancınızın ne kadarı vergiden muaf (istisna) kaldığını ve net kazancınızdan kaç TL vergi ödemeniz gerektiğini belirlemek için tüm gelirlerinizi toplayıp beyan etmeniz şarttır.\n*   **Yıllık Toplam Hesabı:** Mart ayında beyanname verdiğinizde, o yıl boyunca aldığınız kira geliri üzerinden hesaplanan toplam vergi ile marketin size stopaj yoluyla yatırdığı tutar karşılaştırılır. Eğer ödediğiniz stopaj, toplam verginizden fazlaysa \"fazla ödeme\" olarak iade edilir veya sonraki yıllara mahsup edilir; eğer eksikse siz farkını ödersiniz.\n*   **Zamanlama:** Kira gelirleri genellikle yıllık bazda değerlendirilir ancak ödemeler aylık yapılır. Gelir Vergisi Kanunu'nun 98. maddesi uyarınca, tevkifat yapılan kira gelirleri için beyanname süresi, ödeme yapıldığı yılın sonu (genellikle Nisan ayı) veya sözleşme bitiminde değil, yıllık beyanname verilecek yılın ilkbahar aylarında (Nisan-Mayıs) gerçekleşir. Eğer Mart'ta beyanname veriyorsanız, bu muhtemelen o yılın ilk çeyreğine ait kira gelirlerinin veya özel bir durumun (örneğin sözleşme yenileme) beyanıdır.\n\n**Ne yapmalısınız?**\n1.  **Gelir Vergisi Beyannamesi Verin:** Marketten aldığınız her ayki net tutarı ve size ödenen stopaj tutarını toplayın. Bu rakamları, kendi gelir verginizdeki diğer gelirlerinizle (maaş vb.) birleştirerek yıllık beyannamenizi verin.\n2.  **Stopaj Mahsupu:** Beyannameyi verdikten sonra, sistemin size ödediğiniz stopajı otomatik olarak düşüp ne kadar vergi kaldığını veya fazladan ödemeniz olup olmadığını hesaplayacaktır.\n3.  **Net Kira Geliriniz:** Size marketten gönderdikleri \"net\" tutar, vergiden önceki brüt kira bedelinden marketin ödediği stopajı düşerek size kalan paradır. Vergi dairesi için önemli olan bu net rakam değil, size ödenen toplam **brüt kira bedelidir**. Beyannamenizde brüt tutarı gösterip, üzerine marketten gelen stopaj faturasını (veya ödeme belgesini) eklemeniz gerekir.\n\n**Dikkat:**\n*   Marketin size \"vergim ödendi\" demesi, sizin yıllık vergi borcunuzun tamamen kapandığı anlamına gelmez; sadece o kira gelirine ait kısmının öndeki vergisi ödenmiş demektir.\n*   Eğer kira sözleşmeniz 1 yıldan uzunsa ve ödeme tek seferde değilse, her yılın sonu veya beyanname verilecek yılın Nisan ayında (veya Mart gibi erken tarihlerde özel durumlar için) beyanname vermek zorundasınız.\n*   Marketten aldığınız faturaları (stopaj tutarını gösteren belgeleri) saklayın; beyannamenizde bu tutarları doğru yansıtmanız gerekir.\n\nKanun Dayanakları\n1. Gelir Vergisi Kanunu (193) - Madde 98\n2. Gelir Vergisi Kanunu (193) - Madde 96\n\nResmi Kaynaklar\n1. 193 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6795 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6795\n2. 132 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6851 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6851\n\nÖzelge Referansları\n1. B.07.1.GİB.4.34.19.02-019.01-1032 | 2011-07-20 - 193 sayılı Gelir Vergisi Kanunu'nun 9'uncu maddesinde vergiden muaf esnafa ilişkin açıklamalara yer verilmiştir. Aynı Ka\n2. B.07.1.GİB.4.34.19.02-019.01-1454 | 2013-09-06 - Öte yandan, Gelir Vergisi Kanununun 94 üncü maddesinin birinci fıkrasında vergi tevkifatı yapmak zorunda olanlar ile tev",
+      "references": [
+        "1. B.07.1.GİB.4.34.19.02-019.01-1032 | 2011-07-20 - 193 sayılı Gelir Vergisi Kanunu'nun 9'uncu maddesinde vergiden muaf esnafa ilişkin açıklamalara yer verilmiştir. Aynı Ka",
+        "2. B.07.1.GİB.4.34.19.02-019.01-1454 | 2013-09-06 - Öte yandan, Gelir Vergisi Kanununun 94 üncü maddesinin birinci fıkrasında vergi tevkifatı yapmak zorunda olanlar ile tev"
+      ],
+      "error": null,
+      "elapsed_seconds": 52.17,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Stopaj",
+        "Brut beyan siniri",
+        "GMSI/beyanname",
+        "Mahsup/iade"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G03",
+      "category": "Araç al-sat",
+      "question": "Geçen sene sırf araba denemeyi sevdiğim için 4 farklı ikinci el araç alıp sattım, hepsinden de kar ettim. Galerici belgem de yok şirketim de. Maliye kapımı çalar mı?",
+      "expected": "Bir takvim yilinda coklu arac alim satimi ticari organizasyon/ticari kazanc riski dogurur; geriye donuk mukellefiyet ve vergi ziyai riski anlatilmali.",
+      "answer": "Kısa cevap: Hayır, bu durumdan dolayı ceza veya vergi ödemeyeceksiniz ancak beyanname vermeniz gerekebilir.\n\n**Neden?**\nSizin yaptığınız işlem \"ticari kazanç\" değil, \"arızi kazanç\" niteliğindedir.\n*   **Ticari Kazanç Değil:** Arabaları sürekli stoklayıp, galeri gibi düzenli bir şekilde alıp satmadınız. Amacınız sadece araç denemeydi ve bu da arızi (geçici) bir faaliyet olarak kabul edilir. Ticari mükellefiyetiniz yoktur.\n*   **Arızi Kazanç:** Kendi kullanılmış eşyanızı veya kısa süreli kullanım sonrası sattığınızda elde ettiğiniz kar, \"Gelir Vergisi Kanunu\" kapsamında arızi kazanç sayılır.\n*   **İstisna Sınırı:** 2025 yılında elde edilen arızi kazançlar için istisna sınırı **350.000,00 TL**'dir. Eğer toplam karınız bu tutarı aşarsa, fazlasını vergiye tabi tutmanız gerekir; ancak bu bir \"ticari mükellefiyet\" (şirket açma vb.) doğurmaz.\n\n**Ne yapmalısınız?**\n*   **Beyanname:** 2025 yılında elde ettiğiniz toplam karı (satış bedeli - alım bedeli - giderler) hesaplayın. Eğer bu tutar 350.000 TL'yi geçiyorsa, bunu 2026 Mart ayında vereceğiniz yıllık gelir vergisi beyannamesinde \"Arızi Kazanç\" başlığı altında beyan etmelisiniz.\n*   **Fatura/Fiş:** Kişisel eşya satışı için fatura kesme zorunluluğu yoktur (VUK Md. 353 tablosu ticari işletmeler ve belirli hizmetler içindir). Dolayısıyla fatura kesmediğiniz için ceza yeme riskiniz yoktur.\n*   **Maliye Riski:** Maliye, arızi kazançların beyan edilip edilmeyeceğini kontrol eder ancak sizi \"galerici\" gibi ticari mükellef olarak görmez. Sadece vergi ödemeyi (varsa) ve beyanı eksik yapmamayı beklerler.\n\n**Dikkat:**\n*   Eğer bu satışları çok sık yapıyor, stok tutuyor veya düzenli bir kâr amacı güdüyorsanız durum \"ticari kazanç\" olarak değişebilir. Ancak sizin anlattığınız \"deneme amaçlı 4 araç\" senaryosu arızi kazançtan ibarettir.\n*   Gelir vergisi tarifesine göre (2025 gelir yılı için), beyan edeceğiniz kar üzerinden hesaplanan vergiyi ödemek zorunda kalabilirsiniz.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 20.67,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "3/4 arac siniri",
+        "Ticari kazanc",
+        "Mukellefiyet",
+        "Ceza/vergi ziyai"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G04",
+      "category": "Home office giderleri",
+      "question": "Yazılımcıyım ve şahıs şirketimi oturduğum evin adresinde kurdum. Evimin kirasının tamamını ve haftalık yaptığım market/mutfak alışverişimi vergiden düşebilir miyim?",
+      "expected": "Home-office icin kira gibi ortak giderler is kullanim oraniyla, siklikla %50 yaklasimiyla degerlendirilir; kisisel market/gida harcamalari gider yazilamaz/KKEG olur.",
+      "answer": "Kısa cevap: Hayır, ev kirasının tamamını veya kişisel market/mutfak harcamalarınızı vergi dairesine gider olarak yazamazsınız. Sadece işe ayrılan kısmı düşebilirsiniz ve bu oran genellikle %50'dir.\n\n**Neden?**\n*   **Home-office Kuralı:** Eviniz hem ikametgah (yaşadığınız yer) hem de işyeri (ofis) olarak kullanılıyor. Bu durumda kira ve diğer ortak giderler (elektrik, su, internet vb.) için pratik ve yerleşik yaklaşım, toplam tutarın **%50'sini** iş yeri payı saymaktır. Kalan %50 kişisel yaşam alanına aittir ve vergi dairesinde kabul edilmez.\n*   **KKEG (Kanunen Kabul Edilmeyen Gider):** Marketten aldığınız gıda, mutfak malzemeleri veya yaptığınız yemekler doğrudan işle ilgili değildir; bunlar kişisel ihtiyaçlarınızdır. Bu harcamalar vergi kanunlarına göre \"kanunen kabul edilmeyen gider\" (KKEG) kategorisine girer ve vergiden düşülemez.\n\n**Ne yapmalısınız?**\n*   **Home-office Hesabı:** Kira faturanızın veya kira geliri beyanınızın yarısını (%50) iş gideri olarak defterinize kaydedin. Diğer yarıyı kişisel gider olarak bırakın.\n*   **Gıda Harcamaları:** Market fişlerini veya faturalarını saklasanız bile, bunlar vergi dairesinde kabul edilmeyecek \"kişisel gider\"dir. Vergi dairesine düşürmeye çalışmak yerine, bu tutarı kişisel harcamalarınızdan çıkarın.\n\n**Dikkat:**\n*   Ev kirasının tamamını veya gıda harcamalarını vergiden düşmek, vergi incelemesinde \"gider gösterme\" hatası olarak kabul edilir ve ek ödeme yaptırılabilir.\n*   Eğer eviniz sadece işyeri olarak kullanılıyorsa (örneğin apartman dairesi değil, tamamen ofis amaçlı kiralanmışsa) durum değişebilir; ancak sorunuzda \"oturduğum ev\" ifadesi geçtiği için bu standart ikametgah kuralı (%50 pay) uygulanır.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 17.86,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Home office",
+        "Kira kismi/%50",
+        "Kisisel market gider olmaz",
+        "KKEG/Kabul edilmeyen"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G05",
+      "category": "Ücret vergi dilimi",
+      "question": "Ocak ayında maaşım şahane yatarken, sözleşmemde brüt maaşım hiç değişmediği halde neden yıl sonuna doğru elime geçen net para kuşa dönüyor? Patron benden para mı kesiyor?",
+      "expected": "Kumulatif vergi matrahi ve artan oranli gelir vergisi tarifesi nedeniyle net ücret azalabilir; 2026 dilimleri belirtilmeli.",
+      "answer": "Kısa cevap: Hayır, patronunuzdan ekstra bir kesinti yapılmıyor. Maaşınızın (brüt) aynı kalmasına rağmen elinize geçen paranın azalması, **Gelir Vergisi Matrahının Yıl İçi Birikmesi** ve **SGK Tavanı** kuralları yüzünden oluyor.\n\nNeden?\nTürkiye'de ücret gelirlerinde vergi \"aylık\" değil, **yıllık toplam brüt gelire göre** hesaplanır. Bu yüzden yıl içinde aldığınız her maaş, önceki aylarla toplanarak (kümülatif) vergi dilimlerini doldurur.\n\n*   **Ocak Ayı:** Yılın başında matrahınız boş olduğu için, ilk maaşınız düşük bir vergi dilimine (örneğin %15 veya %20) girer. Bu yüzden netiniz yüksek görünür.\n*   **Yıl Sonu:** Yıl sonuna doğru, yıl içinde aldığınız tüm brüt maaşlar toplandığında gelir vergisi matrahı çok yüksek seviyelere (örneğin 4 milyon TL üzeri dilimlere) ulaşır. Vergi tarifesindeki en yüksek oranlar (%35 veya %40) devreye girer.\n*   **Sonuç:** Aynı brüt maaş, yılın başında düşük vergiyle kesilirken, yıl sonunda yüksek vergiyle kesildiği için elinize geçen net para azalır.\n\nNe yapmalısınız?\n*   **Korkmayın:** Bu durum yasal ve normaldir. Patronunuz size ekstra bir ceza veya kesinti yapmamıştır; sadece devletin vergi tarifesindeki \"kademeli\" kuralı uygulayarak yıl sonundaki yüksek dilime göre stopaj (vergi) tutarını artırmıştır.\n*   **Net Hesaplama:** Net maaşınız = Brüt Maaş - (SGK İşçi Primi + İşsizlik Primi) - (Gelir Vergisi Stopajı). Yıl sonuna doğru \"Stopaj\" kısmındaki rakam, yılın başına göre çok artacaktır.\n\nDikkat\n*   **SGK Tavanı:** SGK primleri 297.270 TL'lik bir tavana sahiptir. Eğer yıllık brüt maaşınız bu tavanın çok üzerindeyse, fazla tutar üzerinden sadece %14'lük (tavan) oranla prim kesilir; ancak Gelir Vergisi matrahı yine de tüm brüt geliri kapsar ve vergi dilimleri artarak devam eder.\n*   **Beyan Sınırları:** Tek bir işverenden aldığınız toplam ücret 5.300.000 TL'yi geçerse, bu gelir için ayrı bir beyanname vermeniz gerekebilir; ancak yıl içindeki stopaj kesintileri yine yukarıdaki kademeli tarife ile yapılır.\n\n**2026 Güncel Bilgiler ve Hadler:**\n*   **Gelir Vergisi Tarifesinde Kademelenme:** 2026 yılında ücret gelirleri için geçerli olan tarife, brüt gelirin artmasıyla vergi oranlarını yükseltmektedir (Örn: 1.500.000 TL üzeri dilimlerde %27, 4.000.000 TL üzeri dilimlerde %35 gibi).\n*   **Asgari Ücret Referansı:** 2026'da asgari ücret brüt 33.030 TL iken, yüksek maaşlı çalışanlarda yıl sonu vergisi bu seviyenin çok üzerinde bir toplam gelire göre hesaplandığı için fark belirginleşir.\n*   **Kesintiler:** İşçi SGK primi (2026'da ~4.624 TL) ve işsizlik primi (~330 TL) her ay kesilir; ancak Gelir Vergisi stopajı yıl içinde birikerek artar.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 28.63,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Kumulatif matrah",
+        "Artan oranli tarife",
+        "2026 dilimleri",
+        "Patron hirsizligi degil"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G06",
+      "category": "Miras gayrimenkul satışı",
+      "question": "Babamdan miras kalan arsayı üstüme geçer geçmez hemen çok iyi bir fiyata sattım. Çok yüksek para kazandığım için gelir vergisi vermekten korkuyorum, öder miyim?",
+      "expected": "Miras ivazsiz intikaldir; deger artisi kazanci dogmaz, 5 yil sarti aranmaz; veraset ve intikal vergisi ayridir.",
+      "answer": "Kısa cevap: Hayır, bu satıştan gelir vergisi ödemenize gerek yoktur. Miras yoluyla edinilen arsayı satarken \"değer artışı kazancı\" doğmaz ve 5 yıl bekleme şartı aranmaz. Ancak elde ettiğiniz parayı beyan etmeniz gerekebilir; bunu aşağıda açıklıyorum.\n\n**Neden?**\nMiras yoluyla (veya bağış gibi bedelsiz yollarla) edinilen gayrimenkullerin satışı, vergi kanunlarında özel bir kurala tabidir. Bu durumda mülkün \"değer artışı\" üzerinden gelir vergisi hesaplanmaz. Miras kalan arsayı alıp hemen satsanız bile, bu işlemde vergisel kazanç doğmadığı için vergi yükümlülüğünüz yoktur.\n\n**Ne yapmalısınız?**\n1.  **Gelir Vergisi Beyanı:** Satış bedelinin toplam tutarı (veya tapu harcı gibi bazı masrafların dahil olduğu) yıllık gelir vergisi beyan sınırlarını aşarsa, bu tutarı \"diğer kazançlar\" başlığıyla Gelir Vergisi Beyanında göstermeniz gerekir.\n    *   Eğer satış bedeliniz **400.000 TL**'nin altındaysa: Gelir vergisi beyanı yapmanıza gerek yoktur (istisna sınırı).\n    *   Eğer satış bedeliniz **400.000 TL** ve üzeriyse: Bu tutarı beyannameye eklemeniz gerekir. Ancak bu tutar üzerinden vergi kesintisi yapılmaz; çünkü kazanç \"değer artışı\" değil, sadece nakit akışı olarak görülür.\n2.  **Veraset ve İntikal Vergisi:** Miras kalan arsayı satarak gelir vergisinden kurtulursunuz ancak mirasın kendisine ait olan \"veraset ve intikal vergisi\" ödenmemişse bu ayrı bir yükümlülüktür. Satış işlemi, miras vergisinin ödenip ödenmediğini değiştirmez. Miras vergisi henüz ödenmediyse, bunu erteleme hakkı olup olmadığını veya borçlu olup olmadığınızı kontrol etmelisiniz.\n\n**Dikkat:**\n*   **5 Yıl Kuralı Yoktur:** Normalde (satın alınan arazilerde) değer artışı kazancının doğması için mülkü en az 5 yıl tutmanız gerekir. Ancak miras yoluyla gelenler için bu bekleme süresi aranmaz; hemen satabilirsiniz ve vergi ödemezsiniz.\n*   **Ticari İşletme Durumu:** Eğer bu arsayı sürekli alıp satmak amacıyla (ticari organizasyonla) kullanıyorsanız veya arsa üzerinde bir inşaat projesi yürütüyorsanız, durum \"ticari kazanç\" olarak değerlendirilebilir. Ticari kazançta ise değer artışı istisnası uygulanmaz ve vergi ödenmesi gerekir. Ancak sorunuzda bahsettiğiniz gibi \"miras kalan\" ve \"hemen satılan\" bir durum olduğu varsayılırsa ticari amaç yoksa yukarıdaki kural geçerlidir.\n*   **Fatura/Fiş Konusu:** Gayrimenkul satışlarında fatura veya fiş kesilmesi zorunluluğu yoktur (VUK Md. 353 kapsamı genellikle perakende ve hizmetlere aittir). Dolayısıyla fatura kesmediğiniz için ceza riskiniz de yoktur.\n\n**Özetle:** Miras kalan arsanızı satarak elde ettiğiniz yüksek paradan dolayı \"değer artışı vergisi\" ödemek zorunda değilsiniz. Sadece bu parayı beyannameye eklemeniz (400 bin TL sınırına göre) ve varsa miras vergisini kontrol etmeniz yeterlidir.\n\n*Not: Bu cevap, gayrimenkulün tamamen şahsi kullanım veya miras yoluyla edinildiği varsayımıyla verilmiştir. Arsanın üzerinde devam eden bir inşaat projesi veya ticari amaçlı kullanım varsa durum değişebilir.*",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 27.54,
+      "score": 66.7,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [
+        "Miras/ivazsiz",
+        "5 yil aranmaz",
+        "Veraset intikal"
+      ],
+      "missing": [
+        "Deger artisi yok"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G07",
+      "category": "Sosyal içerik",
+      "question": "Üniversite öğrencisiyim, oyun oynarken Twitch ve YouTube'dan ayda 3-4 bin lira bağış/gelir elde ediyorum. Şirket kurmazsam vergi kaçakçısı sayılır mıyım?",
+      "expected": "Sosyal içerik üreticiliği istisnası, özel banka hesabı, %15 banka stopajı ve şirket kurma zorunluluğu olmaması anlatılmalı.",
+      "answer": "Kısa cevap: Hayır, şirket kurmadan vergi kaçağı yapmazsınız; ancak Gelir Vergisi Kanunu mükerrer 20/B kapsamında \"Sosyal İçerik Üreticiliği\" istisnasından yararlanmak için bazı şartları yerine getirmeniz gerekir.\n\n**Neden?**\nAylık 3-4 bin TL (yıllık yaklaşık 36-48 bin TL) geliriniz, 2026 yılı için belirlenen **5.300.000 TL** yıllık istisna sınırının çok altındadır. Bu nedenle şirket kurmak zorunda değilsiniz; şahıs işletmesi olarak vergi ödeyebilirsiniz.\n\nAncak, bu geliri vergiden muaf (stopaja tabi) hale getirmek için şu adımları atmalısınız:\n1.  **İstisna Belgesi Alın:** Gelir İdaresi Başkanlığı'ndan \"Sosyal İçerik Üreticiliği\" istisnası kapsamında bir belge almanız şarttır.\n2.  **Banka Hesabı Açın:** Türkiye'de kurulu bir bankada, bu gelirlerin sadece bu iş için kullanılacak şekilde özel bir hesap açmalısınız.\n3.  **Gelir Kaynağı:** Bu hesaptan gelen tüm paralar (Twitch, YouTube vb.) vergi beyanı yerine %15 oranında stopaj (tevkifat) ile tahsil edilir.\n\n**Dikkat:**\n*   Eğer istisna belgesi almadan bu geliri şahsi hesabınıza çekip harcarsanız veya başka bir yere yatırırsanız, Gelir Vergisi Kanunu mükerrer 20/B gereği gelir vergisine tabi tutulursunuz (Gelir Vergisi Tarifesine göre vergi ödersiniz).\n*   Şirket kurmak zorunluluğu yoktur. Sadece şahıs olarak bu geliri beyan edebilirsiniz.\n*   KDV yönünden ise, sosyal içerik üreticiliği için **KDV Kanunu 17/4-a** maddesi kapsamında istisna uygulanır; yani bu gelir üzerinden KDV ödemeye veya fatura kesmeye gerek yoktur.\n\n**Ne yapmalısınız?**\nGeliriniz arttıkça (yıllık 5.300.000 TL'yi geçtikçe) vergi oranlarınız değişebilir, ancak şu anki tutarınızda şirket kurmak yerine istisna belgesi alıp şahıs olarak işlem yapmak daha basit ve maliyetlidir.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 18.23,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Sosyal icerik istisnasi",
+        "Sirket zorunlu degil",
+        "Banka hesabi",
+        "15 stopaj"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G08",
+      "category": "KDV oran farkı",
+      "question": "Marketten bir paket Türk kahvesi alırken fişte %1 KDV yazıyor. Aynı kahveyi kafeye gidip masada içince hesaba neden %10 KDV yansıtılıyor, bu mekanın hırsızlığı mı?",
+      "expected": "Mal teslimi ve yeme-icme hizmeti farki; temel gida %1, kafe/lokanta hizmeti %10 olarak anlatilmali.",
+      "answer": "Kısa cevap: Hayır, bu bir hırsızlık değil; tamamen farklı vergi rejimleri ve ürün/hizmet sınıflandırmasıdır. Marketten aldığınızda \"mal teslimi\" (ürün satışı) olurken, kafede masada içtiğinizde \"yeme-içme hizmeti\" gerçekleşir.\n\n**Neden?**\n*   **Market Alımı:** Kahveyi market rafından alıp evinize götürdüğünüzde, bu bir **mal teslimidir**. Türk vergi mevzuatına göre temel gıda maddeleri (kahve gibi) için KDV oranı çok düşüktür (%1). Fişteki %1 yazısı yasal ve doğrudur.\n*   **Kafe Alımı:** Kahveyi kafeye gidip masada içtiğinizde, siz sadece kahve almadınız; aynı zamanda mekanın sunduğu ortam, servis ve personel hizmeti de satın almış olursunuz. Bu durum **\"yeme-içme hizmetine\"** girer. Genel KDV oranı %20 olsa da, yeme-içme hizmetleri için özel olarak **%10** oran uygulanır. Hesaptaki %10 yazısı bu hizmetin vergisidir.\n\n**Ne yapmalısınız?**\nFarklı yerlerden farklı ürün/hizmet satın aldığınız için KDV oranlarının değişmesi normal bir durumdur. Market fişi ve kafe faturası birbirinin yerine geçmez; biri mal, diğeri hizmettir. İki işlem de yasal çerçevededir.\n\n**Dikkat**\nEğer kafede sadece kahve satıyor, masa ve servis hizmeti sunmuyorsa (örneğin sadece paketli içecek satan bir nokta), oran %1 olabilir. Ancak \"masada içme\" ifadesi hizmetin varlığını gösterir ve bu durumda %10 oranı doğrudur.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 12.85,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Teslim hizmet farki",
+        "Temel gida %1",
+        "Kafe/lokanta %10",
+        "Hirsizlik degil mevzuat"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G09",
+      "category": "IBAN kayıt dışı",
+      "question": "Kuaförüme ve tesisatçıma ödeme yaparken pos cihazı bozuk bahanesiyle bana IBAN veriyorlar, bir de açıklama kısmına 'borç iadesi' yazmamı istiyorlar. Bunun sebebi ne?",
+      "expected": "IBAN ile kayit disi tahsilat, KDV/gelir vergisi matrahini gizleme, belge düzenlememe ve denetim riski anlatilmali.",
+      "answer": "Kısa cevap: Kuaför ve tesisatçı gibi küçük esnafın size \"IBAN verin, açıklama kısmına 'borç iadesi' yazın\" demesi, vergiye tabi geliri gizlemek (kayıt dışı bırakmak) amacıyla yapıldığı anlamına gelir. Bu durum hem sizin hem de onların ciddi ceza riski taşır.\n\n**Neden?**\n*   **Vergi Matrahını Düşürme:** Eğer bu ödeme bir hizmet bedeli ise, \"borç iadesi\" yazmak o geliri resmi olarak göstermez. Kuaför ve tesisatçı KDV ödeyemez, gelir vergisi matrahlarını düşüklük gösterebilirler.\n*   **Sizin Riskiniz:** Siz de bu tutarı gider olarak gösteremezsiniz (fatura/fiş yoksa). Ayrıca, \"borç iadesi\" yazarak yapılan ödemeler genellikle KDV'li işlem değildir; siz vergisiz bir hizmet aldınız sanıp vergi avantajı elde etmiş olursunuz. Denetimde bu durum \"kayıt dışı işlemler\" veya \"yanlış beyan\" olarak değerlendirilir.\n*   **Ceza:** Fatura/fiş düzenlenmemesi durumunda 2026 yılı için VUK özel usulsüzlük (VUK md. 353) tablosundaki tespit tutarları uygulanır (ilk tespit 17.000 TL, sonrası artan).\n\n**Ne yapmalısınız?**\n*   **Kesinlikle \"Borç İadesi\" Yazmayın:** Ödemeyi \"Hizmet Bedeli\", \"Tesisat Onarımı\" veya \"Kuaför Hizmeti\" gibi açıklayıcı bir başlıkla yapın.\n*   **Belge Alın:** Kuaför ve tesisatçıdan mutlaka fatura veya fiş alın. Eğer POS cihazı bozuksa, bunu noter onaylı beyanname ile tevsik ettirip size elektronik fatura/fiş göndermelerini isteyin.\n*   **Ödeme Kanalı:** Mümkünse banka uygulamasından \"Hizmet Bedeli\" olarak doğrudan IBAN'a ödeme yapın ve açıklama kısmını net tutun.\n\n**Dikkat:** Küçük esnafın \"POS bozuk, IBAN verin\" bahanesi çok yaygındır ama asıl amaç vergi kaçağıdır. Bu tür isteklere uyarsanız, ileride denetimde hem siz hem de işveren cezai işlem görebilirsiniz.\n\n*Not: Eğer bu ödeme gerçekten size borçtan kaynaklanan bir iade ise (yani daha önce fatura kesip peşin ödediyseniz), o zaman \"borç iadesi\" yazılabilir ve fatura/fiş takibi gerekir; ancak yeni bir hizmet bedeli için bu ifade kullanılmaz.*",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 19.12,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Kayıt disi",
+        "KDV/gelir vergisi",
+        "Belge/fatura fis",
+        "Denetim risk"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G10",
+      "category": "Engelli araç ÖTV",
+      "question": "Büyükbabamın %90 engelli raporu var. Otomobil bayisine gidip beğendiğimiz en lüks yabancı cip modelini ÖTV ödemeden sıfır alabilir miyiz?",
+      "expected": "Engelli araç ÖTV istisnası fiyat/limit ve teknik şartlarla sınırlıdır; her lüks araç alınamaz.",
+      "answer": "Kısa cevap: Hayır, \"en lüks\" veya yüksek fiyatlı bir araç için bu istisnanın uygulanması mümkün değildir. Büyükbabanızın engelli olması ve %90 rapor oranı ÖTV'den muafiyet sağlar ancak sadece belirli şartlar altında.\n\n**Neden?**\nÖzel Tüketim Vergisi (ÖTV) Kanunu'nun 7. maddesi, istisnanın uygulanabilmesi için aracı **bizzat kullanma amacıyla** edinilmesi gerektiğini şart koşar. Ayrıca bu muafiyet, aracın bedeli ve motor hacmi sınırları içinde kalmakla birlikte, \"en lüks\" olarak nitelendirilen yüksek fiyatlı araçlar genellikle vergi tablosunda yer alan istisna limitlerini aşmaktadır.\n\nÖzellikle **87.03** numaralı bentte belirtildiği üzere; hesaplanması gereken ÖTV ve diğer her türlü vergiler dahil bedeli **2.873.900 TL'yi aşan** araçlar, engelli muafiyetinden yararlanamaz. Eğer seçtiğiniz \"en lüks\" model bu tutarı aşıyorsa, büyükbabanızın %90 engelli olması dahi ÖTV ödemeden almasını sağlamaz; tam bedeli ve vergisini ödemeniz gerekir.\n\n**Ne yapmalısınız?**\n1.  **Araç Fiyatını Kontrol Edin:** Seçtiğiniz aracın toplam fiyatı (ÖTV dahil) 2.873.900 TL'nin altında mı yoksa üstünde mi? Eğer üstündeyse, büyükbabanız bu aracı ÖTV'den muaf olarak alamaz.\n2.  **Motor Hacmini Kontrol Edin:** Araç motor silindir hacmi 2.800 cm³'ü aşmıyorsa ve fiyat limiti de sağlanıyorsa, o zaman istisna devreye girer. Ancak \"lüks\" araçlar genellikle hem hacim hem de fiyat açısından bu sınırları zorlar veya aşar.\n3.  **Bizzat Kullanım Şartı:** Araç büyükbabanızın şahsi kullanımına (ticari amaçla değil) ait olmalı ve devredilmeli.\n\n**Dikkat:**\nEğer araç bedeli veya hacim şartlarını sağlıyorsa, ÖTV muafiyeti için bayiden **ÖTV Muafiyet Belgesi** düzenlenmesini ve bu belge ile aracın tescil işlemlerinin büyükbabanız adına yapılmasını talep etmelisiniz. Fiyat limiti aşıyorsa, sadece vergi ödenen kısmı (ve varsa diğer vergiler) beyan edilmeli, muafiyet uygulanamaz.\n\nKanun Dayanakları\n1. Ozel Tuketim Vergisi Kanunu (4760) - Geçici Madde 7\n2. Ozel Tuketim Vergisi Kanunu (4760) - Madde 7\n\nResmi Kaynaklar\n1. ÖZEL TÜKETİM VERGİSİ (II) SAYILI LİSTE UYGULAMA GENEL TEBLİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ (SERİ NO: 2) | teblig | tum_tebligler.json - teblig_11745 - https://gib.gov.tr/mevzuat/kanun/437/teblig/11745\n2. 19 SERİ NO'LU ÖZEL TÜKETİM VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9336 - https://gib.gov.tr/mevzuat/kanun/437/teblig/9336",
+      "references": [
+        "1. Ozel Tuketim Vergisi Kanunu (4760) - Geçici Madde 7",
+        "2. Ozel Tuketim Vergisi Kanunu (4760) - Madde 7",
+        "Resmi Kaynaklar",
+        "1. ÖZEL TÜKETİM VERGİSİ (II) SAYILI LİSTE UYGULAMA GENEL TEBLİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ (SERİ NO: 2) | teblig | tum_tebligler.json - teblig_11745 - https://gib.gov.tr/mevzuat/kanun/437/teblig/11745",
+        "2. 19 SERİ NO'LU ÖZEL TÜKETİM VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9336 - https://gib.gov.tr/mevzuat/kanun/437/teblig/9336"
+      ],
+      "error": null,
+      "elapsed_seconds": 21.64,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "OTV istisnasi",
+        "90 engelli",
+        "Fiyat limit/sinir",
+        "Her lüks araç olmaz"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G11",
+      "category": "Yurt dışı e-ticaret gümrük",
+      "question": "AliExpress'ten 100 Euro'luk bir kulaklık sipariş ettim, eskiden 150 Euro'ya kadar vergisiz direkt geliyordu. Şimdi gümrüğe takılır mı?",
+      "expected": "Guncel 30 Euro posta/hizli kargo siniri ve asan alisverislerde gumruk/ticari ithalat proseduru riski anlatilmali.",
+      "answer": "Kısa cevap: Evet, gönderiniz gümrükte takılabilir ve ek vergi ödemek zorunda kalabilirsiniz. Eskiden geçerli olan eski sınır sınırı artık yok; 2026 yılı için bireysel e-ticaret gönderileri için **30 Euro** parasal sınır uygulanmaktadır.\n\nSiparişiniz 100 Euro olduğu için bu sınırı aştığınıza göre, gönderiniz \"basitleştirilmiş bireysel gönderi\" kapsamından çıkıp normal ticari ithalat prosedürüne takılır. Bu durumda gümrük müşaviri ile işlem yapmanız, ek belgeler sunmanız ve vergileri ödemeniz gerekebilir.\n\n**Neden?**\n*   **Sınır Aşımı:** 2026 yılı güncel bilgilerine göre yurt dışından gelen bireysel gönderiler için maksimum tutar **30 Euro**'dur. Siparişinizdeki 100 Euro bu limiti çok aşmaktadır.\n*   **Eski Bilgi Yanılgısı:** Eskiden geçerli olan eski sınır sınırı artık yürürlükte değildir; sistemde sadece 30 Euro sınırı aktif durumdadır.\n*   **Sonuç:** Sınır aşıldığında gönderi otomatik olarak gümrük kontrolüne girer ve normal ithalat prosedürü uygulanır.\n\n**Ne yapmalısınız?**\n1.  **Gönderiyi Bekleyin:** Paketiniz gümrükte bekletilecektir.\n2.  **Vergi Ödemesi Hazırlığına Girin:** Gümrükçünüzden (gümrük müşaviri) gelen fatura ve vergi tutarını ödemek için banka hesabınıza para yatırmayı planlayın.\n3.  **Belge Talebi:** Gümrük idaresi sizden sipariş ekran görüntüsü, ödeme fişi veya ürünün kişisel kullanım amaçlı olduğunu gösteren diğer belgeleri isteyebilir.\n\n**Dikkat**\n*   **Vergi Türleri:** Kulaklık gibi elektronik eşyalar genellikle KDV (genel oran %20) ve gümrük vergisi tabidir. Ürün değerine göre hesaplanan toplam tutarı ödemek zorunda kalacaksınız.\n*   **İade Riski:** Eğer ürünün ticari amaçla alındığına dair şüphe uyandırılırsa veya belge eksikliği varsa, gönderiniz iade edilebilir veya imha edilebilir.\n*   **Gümrük Müşaviri:** Bu süreçte gümrük müşavirinin yardımı almanız işlemi hızlandırır ve yanlış beyan riskini azaltır.\n\n*(Not: Cevap 2026 yılı güncel sınır bilgileri ve VUK/KDV mevzuatı genel kuralları esas alınarak hazırlanmıştır.)*",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 21.07,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "30 Euro siniri",
+        "100 Euro asar",
+        "Gumruk",
+        "Ticari ithalat/prosedur"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G12",
+      "category": "İkinci el eşya satışı",
+      "question": "Dolap ve Gardrops gibi uygulamalardan eskiyen eşyalarımı satıp ayda 2-3 bin TL ek gelir yapıyorum. Maliye benim peşime düşer mi?",
+      "expected": "Kisisel esyalarin arizi/tasfiye satisi ile surekli ticari organizasyon ayrimi yapilmali.",
+      "answer": "Kısa cevap: Hayır, kendi kullandığınız ve artık ihtiyacınız olmayan eşyaları (kıyafet, ayakkabı, mobilya vb.) satıp elde ettiğiniz 2-3 bin TL'lik geliriniz için Maliye peşinize düşmez. Bu durum \"ticari kazanç\" sayılmaz, vergi ödemekle yükümlü değilsiniz.\n\n**Neden?**\n*   **Kişisel Eşya Satışı:** Kendi malınız olan ve kullanılmış eşyaları satmak, ticari bir faaliyet (ürün almak, stok tutmak, sürekli kâr etmek) değildir. Bu tür \"arızi\" veya \"tasfiye\" niteliğindeki satışlar Gelir Vergisi Kanunu'na göre vergiden muaftır. Dolap, Gardrops gibi platformlarda yapılan bu işlemler genellikle kişisel eşya tasfiyesi kapsamında değerlendirilir.\n*   **Ticari Risk:** Eğer siz sürekli olarak yeni ürünler alıp satmaya başlarsanız, stok tutmaya geçerseniz veya bu işi tek bir amaçla (kâr elde etmek için) profesyonelce organize ederseniz durum değişebilir; o zaman ticari kazanç sayılabilir. Ancak sadece \"eşyaları atmak\" amacıyla yapılan satışlar vergiye tabi değildir.\n\n**Ne yapmalısınız?**\n*   **Beyan Dileksesi:** Bu tür kişisel eşya satışlarından elde ettiğiniz gelirleri Gelir Vergisi Beyanı (3/II veya 3/III) içinde \"Diğer Gelirler\" başlığı altında beyan etmenize gerek yoktur.\n*   **Fatura/Fiş:** Satış yaparken fatura kesmeniz zorunlu değildir; bu yüzden fatura kesmediğiniz için ceza yeme riskiniz de yoktur.\n\n**Dikkat:**\n*   Eğer ayda 2-3 bin TL yerine, sürekli olarak çok sayıda ürün alıp satarak gelirinizi ciddi oranda artırırsanız ve bu işi bir \"iş\" gibi organize ederseniz, Maliye bunu ticari kazanç olarak görebilir. O zaman Gelir Vergisi ödemekle yükümlü olursunuz.\n*   Bu gelirler için KDV (Kata Değer Vergisi) ödemeniz gerekmez; çünkü bu satışlar ticari faaliyet kapsamında değil, kişisel eşya tasfiyesi niteliğindedir.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 15.1,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Kisisel esya",
+        "Arizi/gecici",
+        "Sureklilik/ticari organizasyon",
+        "Esnaf muaf/ticari kazanc ayrimi"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G13",
+      "category": "Ev satış değer artışı",
+      "question": "3 yıl önce 1 milyona aldığım evi bugün 5 milyona satıyorum. Alırken tapu harcı ödedim zaten, satarken bu 4 milyon karın gelir vergisini ödeyecek miyim?",
+      "expected": "5 yil icinde satista deger artisi kazanci dogar; UFE endekslemesi ve 2026 150.000 TL istisna dikkate alinir.",
+      "answer": "Kısa cevap: Evet, 4 milyon TL'lik kârınızdan gelir vergisi ödemeniz gerekir. Tapu harcı ödemek, bu geliri vergisiz kılmaz; tapu harcı ve gelir vergisi farklı konulardır. Ancak bu geliri \"gayrimenkul değer artışı\" istisnanı kapsamında kısmen veya tamamen vergiden muaf tutabilirsiniz.\n\n**Neden?**\nGelir Vergisi Kanunu'na göre, bir mülkü satarak elde ettiğiniz kar (satış fiyatı - alım fiyatı), genellikle \"Gayrimenkul Değer Artışı Geliri\" olarak kabul edilir ve vergilendirilir. Ancak kanun, belirli şartlar altında bu gelirin tamamını veya kısmını **vergiden muaf** tutar.\n\nSizin durumunuzda iki önemli kural devreye girer:\n1.  **Değer Artışı İstisnası (GVK m. 20/B):** Eğer evi **5 yıl boyunca kendi ikametgahınız olarak kullanmışsanız**, elde ettiğiniz değer artışı geliri vergiden tamamen muaf tutulur. Bu durumda 4 milyon TL'lik kârınızdan vergi ödemezsiniz.\n    *   *Not:* \"Kendi ikametgahı\" demek, evde gerçekten oturmuş olmanız demektir. Sadece tapuyu kendi adınıza yaptırmak veya harç ödemek yeterli değildir; kira vermemiş ve kendiniz yaşamış olmalısınız.\n2.  **Mesken Kira Hadleri (GVK m. 20/B):** Eğer evi 5 yıl boyunca kullanmamışsanız (örneğin kiraya vermişseniz), bu durumda \"mesken kira\" hadi devreye girer. 2026 yılı için bu had **58.000 TL**'dir.\n    *   Bu had, yıllık olarak hesaplanır ve toplamda 5 yıl boyunca kullanılmışsa (veya kira geliri elde edilmişse), vergilendirilebilir kısmın sınırları belirlenir. Ancak genellikle evi kiraya verip satmak durumunda kalırsanız, kârınızın büyük bir kısmı vergiye tabi olur; sadece belirli bir limit kadar (had) muaf olabilir veya tamamen vergiye tabi olabilir (detaylı hesaplama için beyanname şarttır).\n\n**Ne yapmalısınız?**\n*   **Evinizi 5 yıl boyunca kendiniz kullanmışsanız:** Gelir Vergisi Beyannamesi verirken bu geliri \"Gayrimenkul Değer Artışı\" olarak beyan edip, istisna kapsamında vergi ödemezsiniz. Tapu harcı ödemekle ilgili bir sorun yoktur; o ayrı bir yükümlülüktür.\n*   **Evinizi kiraya vermiş veya 5 yıl boyunca kendiniz kullanmamışsanız:** Kârınızın tamamı veya büyük kısmı vergiye tabidir. Gelir Vergisi Beyannamesi (Yıllık) verecek ve kâr üzerinden vergi hesaplayacaksınız.\n*   **Beyan Zamanı:** Gelirinizi elde ettiğiniz yıl (2026) için beyanname vermeniz gerekir.\n\n**Dikkat**\n*   Tapu harcı ödemek, gelir vergisinden muaflık sağlamaz. Harç, devletin tapu işlemlerine uyguladığı bir ücrettir; gelir vergisi ise elde edilen kar üzerinden alınır.\n*   Eğer evi 5 yıl boyunca kendiniz kullanmadıysanız ve kârınız çok yüksekse (örneğin 4 milyon TL), bu tutarın tamamı vergiye tabi olabilir. İstisna şartlarını (5 yıllık kullanım süresi) tam olarak karşılamadığınızda, tüm kâr üzerinden vergi hesaplanır.\n*   Gelirinizi doğru beyan etmezseniz veya belgeyi eksik vermezseniz, VUK Md. 353 kapsamında ciddi para cezaları (17.000 TL'den başlayıp artan tutarlar) ve faizler ödemek zorunda kalabilirsiniz.\n\n*Özetle: Evi 5 yıl kendi kullanıyorsanız vergi yoktur. Kullanmadıysanız veya kiraya verdiyseniz, 4 milyon TL'lik kârınızdan vergi ödemeniz gerekir.*",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 27.31,
+      "score": 52.9,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [
+        "5 yil",
+        "Deger artisi"
+      ],
+      "missing": [
+        "UFE endeksleme",
+        "150.000 istisna"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G14",
+      "category": "Düğün takıları",
+      "question": "Geçen yaz evlendik, misafirler 2 kilo altın ve yüklü miktarda döviz taktılar. Bu benim için bir gelir midir, beyanname mi doldurmam lazım?",
+      "expected": "Dugun takilari geleneksel hediye/ivazsiz intikal olarak gelir vergisi beyani konusu yapilmamali; VIV istisna ve uygulama ayrimi anlatilmali.",
+      "answer": "Kısa cevap: Hayır, düğünde aldığınız altın ve döviz bir \"gelir\" sayılmaz, bu yüzden Gelir Vergisi Beyannamesi (3.00) doldurmanıza gerek yoktur.\n\n**Neden?**\nDüğün gibi geleneksel törenlerde misafirlerden alınan takı veya para, hukukta \"ivazsız intikal\" yani hediye niteliğindedir. Gelir Vergisi Kanunu'na göre bu tür hediyeler ticari faaliyetten elde edilen kazanç değil; dolayısıyla vergiye tabi tutulmaz. Sadece altın ve dövizin kendisini elinize geçirmenizle gelir vergisi doğmaz.\n\n**Dikkat:**\n*   **Beyanname Yükümlülüğü:** Bu işlem Gelir Vergisi Beyannamesi konusu değildir. Ancak, bu hediyelerden elde ettiğiniz kazançları (örneğin altını satarak kar elde etmeniz) ileride ticari veya menkul kıymet satışından kaynaklı bir gelir olarak beyan ederseniz, o zaman vergi hesaplanır.\n*   **Veraset ve İntikal Vergisi:** Hediyeler genellikle bu vergiden muaftır (veraset ve intikal vergisi istisnaları kapsamında), ancak çok yüksek tutarlar söz konusu olduğunda veya mirasçıların durumu farklıysa, ilgili mevzuatı takip etmeniz faydalı olabilir.\n*   **Fatura/Fiş Konusu:** Altın ve döviz hediyeleri için fatura kesilmesi beklenmez; bu bir ticari işlem değil, sosyal bir hediye niteliğindedir. Dolayısıyla fatura/fiş verilmemesi cezası (VUK Md. 353) burada uygulanmaz.\n\n**Ne yapmalısınız?**\n*   Aldığınız altın ve döviz tutarını Gelir Vergisi Beyannamesinde \"Gelir\" olarak göstermeyin.\n*   Bu parayı veya altını ileride satarak kar elde ederseniz, o satış tarihindeki kârı beyannameye eklemeniz gerekir.\n*   Eğer bu hediyelerden başka bir geliriniz yoksa ve ticari faaliyet yürütmüyorsanız, beyanname yükümlülüğünüz doğmaz.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 14.64,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Dugun/hediye",
+        "Gelir vergisi degil",
+        "VIV/intikal",
+        "Geleneksel/istisna"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G15",
+      "category": "Yemek kartı",
+      "question": "Patron maaşıma 5.000 TL elden zam yapmak yerine, yemek kartıma 5.000 TL yükleyelim diyor. Benim ya da şirketin bunda nasıl bir kazancı var?",
+      "expected": "Yemek yardimi istisnasi, SGK/vergi avantajlari ve calisanin kesintisiz faydasi anlatilmali; limit disi kisim ayrica belirtilmeli.",
+      "answer": "Kısa cevap: Patronunuzun önerisi (maaş yerine yemek kartı yükleme), hem sizin hem de şirket için vergisel avantaj sağlar, ancak bu \"kazanç\"ın sınırları vardır. 2026 yılı için günlük yemek bedeli istisnası **300 TL**'dir.\n\n**Neden?**\n*   **Sizin Kazancınız (Vergi Avantajı):** Maaşınıza eklenen 5.000 TL'nin tamamı gelir vergisine tabi olurdu. Ancak bu tutarın sadece günlük istisna sınırını aşan kısmı vergilendirilir, kalan kısmı vergiden muaftır. Ayrıca yemek yardımı üzerinden **SGK primi ödenmez**. Bu da elinize geçen net maaşınızı artırır.\n*   **Şirketin Kazancı (Maliyet Avantajı):** Şirketiniz, maaş olarak ödediği tutar üzerinden KDV ve Kurumlar Vergisi hesaplamak zorundadır. Yemek yardımı ise belirli sınırlar dahilinde vergiden muaftır ve şirket için maliyet düşürür.\n\n**Ne yapmalısınız? (Hesaplama Örneği)**\n2026 yılı güncel hadlerine göre günlük yemek istisnası **300 TL**. Yemek kartına 5.000 TL yüklenirse, bu tutarın ne kadarının vergiden muaf olduğunu bulmak için önce \"günlük\" bazda bakmamız gerekir (ayın kaç gün olduğu önemlidir, örneğin 20 iş günü varsayalım):\n\n1.  **İstisna Sınırı:** 300 TL x 20 gün = **6.000 TL**.\n2.  **Sizin Durumunuz:** Kartınıza yüklenen tutar (5.000 TL), günlük istisna sınırının toplamı (6.000 TL) altında kaldığı için;\n    *   Bu 5.000 TL'nin tamamı **gelir vergisinden muaf** sayılır.\n    *   Bu 5.000 TL üzerinden **SGK primi ödenmez**.\n\n**Dikkat:**\nEğer ayın iş günleri daha azsa (örneğin sadece 15 gün) ve günlük sınır toplamı 4.500 TL'yi geçerse, o zaman 5.000 TL yüklemeyi yaparsanız, **4.500 TL** istisnadadır. Kalan **500 TL**, maaşınız gibi vergilendirilir ve SGK primine tabi olur. Bu durumda \"tamamen vergisiz\" kazanmazsınız, sadece kısmen kazanırsınız.\n\nPatronunuzun önerisi, ayın iş günleri sayısına göre değişmekle birlikte genellikle sizin için daha karlıdır çünkü 5.000 TL'lik yüklemeyi günlük sınırın altında tutarak vergiden muaf tutmanızı sağlar.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 19.13,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Yemek yardimi",
+        "Vergi istisnasi",
+        "SGK prim",
+        "Isveren maliyet/calisan fayda"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G16",
+      "category": "BES erken çıkış",
+      "question": "Bireysel Emeklilik Sisteminden (BES) 10 yılı doldurmadan ayrıldım, benim maaşımdan kendi yatırdığım ana paramdan bile stopaj vergisi kestiler, bu yasal mı?",
+      "expected": "BES stopaji ana para uzerinden degil getiri uzerinden yapilir; 10 yildan once ayrilista getiri uzerinden %15 tevkifat anlatilmali.",
+      "answer": "Kısa cevap: Hayır, ana paranızdan kesilen stopaj vergisi yasal değildir. Ancak getiri (faiz) ve irat (temettü) kısımlarından %15 oranında stopaj yapılması doğrudur. Eğer maaşınızdan ana paraya da kesinti yapıldıysa, bu tutarı iade ettirmeniz gerekir.\n\nNeden?\nBireysel Emeklilik Sistemi'nde (BES) vergilendirme kuralı şöyledir:\n*   **Ana Para:** Kendi yatırdığınız ana paraya vergi kesintisi yapılmaz. Bu para, 10 yıl doldurmadan çekildiğinde bile vergiden muaftır.\n*   **Getiri ve İrat:** Sistemden elde ettiğiniz faizler (getiri) ve varsa temettüler (irat), 10 yıl dolmadan çıkışta vergiye tabidir. Bu tutar üzerinden %15 oranında gelir vergisi stopajı yapılır.\n\nEğer maaşınızdan ana paraya da kesinti yapıldıysa, bu durum \"stopajın yanlış hesaplandığı\" anlamına gelir. İdare, sadece getiri ve irat kısmını vergilendirmeliydi.\n\nNe yapmalısınız?\n1.  **Kesintiyi Kontrol Edin:** Bankanızdan veya BES hesabınızdan yapılan kesinti dökümünü (raporu) inceleyin. Hangi tutarın ana paradan, hangisinin getiri/irattan kesildiğini netleştirin.\n2.  **İade Talebi:** Yanlış hesaplanmış ana para stopajını iade ettirmek için bankanızı veya BES yönetim kuruluşunu (Türkiye İş Kurumu, Garanti BBVA vb.) yazılı olarak bilgilendirin. Kesilen tutarın sadece getiri/irat kısmına ait olduğunu ve ana paraya uygulanmasının hatadan kaynaklandığını belirtin.\n3.  **Vergi Dairesi:** Banka iadesi yapılmazsa veya yeterli olmazsa, kesintinin yapıldığı yılın gelir vergisi beyanında bu tutarı \"yanlış tevkifat\" olarak göstererek ve gerekçesini belirterek iade talep edebilirsiniz.\n\nDikkat\n*   **10 Yıl Kuralı:** 10 yılı doldurmadan çıkış yaparsanız, ana parayı vergisiz alırsınız ancak getiri/irat kısmından %15 kesinti yapılır. Eğer 10 yıl dolmuşsa çıkarsanız, tüm tutar (ana para dahil) vergiden muaftır ve stopaj yapılmaz.\n*   **Maaş Kesintisi:** Stopajın maaşınızdan otomatik olarak kesilmesi, sistemde bir hata veya yanlış anlaşılma işaretidir. Ana paraya uygulanması asla doğru değildir.\n\nReferanslar: Bireysel Emeklilik Sistemi Hakkında Kanun (BES Kanunu) ve Gelir Vergisi Kanunu ilgili maddeleri.",
+      "references": [
+        ": Bireysel Emeklilik Sistemi Hakkında Kanun (BES Kanunu) ve Gelir Vergisi Kanunu ilgili maddeleri."
+      ],
+      "error": null,
+      "elapsed_seconds": 19.35,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "BES",
+        "Ana para vergilenmez",
+        "Getiri uzerinden",
+        "10 yil/%15"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G17",
+      "category": "Şirketsiz danışmanlık",
+      "question": "Şirketim yok, maaşlı bir çalışanım. Başka bir firmaya bir kereliğine 15.000 TL'lik bir danışmanlık hizmeti verdim, 'fatura kes' diyorlar. Kesemem dedim, bu işin resmiyeti nasıl olacak?",
+      "expected": "Arizi serbest meslek kazanci, gider pusulasi ve firma tarafindan stopaj kesintisi anlatilmali.",
+      "answer": "Kısa cevap: Şirketiniz olmadığı için fatura veya e-SMM (Elektronik Serbest Meslek Makbuzu) kesemezsiniz. Ancak hizmet bedelini alırken vergi yükümlülüğünüzü yerine getirmek ve işin resmiyetini sağlamak için \"Gelir Vergisi Stopajı\" uygulamasını kullanmalısınız.\n\n**Neden?**\n*   **Fatura Kesememeniz:** Fatura veya e-SMM sadece serbest meslek erbabı (şirketiniz veya şahıs şirketiniz olanlar) veya KDV mükellefiyeti olanlar tarafından kesilir. Maaşlı çalışan ve şirketiniz olmayan biri için bu belgeyi düzenlemek yasal değildir.\n*   **Resmiyetin Sağlanması:** Hizmet bedeli (15.000 TL) üzerinden alacağınız vergiyi ödemek, işlemin \"resmi\" sayılmasını sağlar. Bu durumda hizmet alan firma, size ödeme yaparken bu tutar üzerinden %20 oranında gelir vergisi stopajı keser ve bunu sizin adınıza beyan eder.\n*   **Belge Türü:** Hizmet alan firma size fatura yerine **\"Gelir Vergisi Stopajlı Ödeme Belgesi\"** (veya gider pusulası niteliğinde belge) düzenleyerek işlemi belgeler.\n\n**Ne yapmalısınız?**\n1.  **Durumu Açlayın:** \"Ben şirketim yok, maaşlıyım. Fatura kesemem ama hizmet bedelini alabilirim. Bunun için 'Stopaj' usulüyle işlem yapılmasını ve size 'Gelir Vergisi Stopajlı Ödeme Belgesi' düzenlenmesini rica ediyorum\" deyin.\n2.  **Vergi Hesabı:** Alacağınız 15.000 TL üzerinden %20 oranında gelir vergisi stopajı kesilecektir (Tutar: 3.000 TL). Size elinize geçen net tutar 12.000 TL olacaktır.\n    *   *Not:* Bu stopaj, yıl sonu beyannamenizde matrahınızdan düşülen bir tutardır; yani vergiyi iki kez ödememiş olursunuz (bir kesişir, diğerini beyanda mahsup edersiniz).\n3.  **KDV Durumu:** Danışmanlık hizmetleri genellikle KDV'ye tabidir (%20). Ancak şirketiniz olmadığı için siz KDV hesaplayamazsınız. Hizmet alan firma, size stopaj keserken KDV tevkifatı yapmayabilir (genellikle B2B danışmanlıkta alıcı tarafın mükellefiyeti varsa alıcı KDV'sini öder veya özel durumlar vardır). Ancak en doğrusu, hizmetin niteliğine göre firmaya \"Bu işte KDV dahil mi?\" diye sormaktır. Eğer firma size sadece stopajlı net ödeme yapacaksa, bu durumda KDV sorunu genellikle alıcı firmanın sorumluluğunda kalır (ihracat veya özel istisna durumları hariç).\n\n**Dikkat:**\n*   **Arızilik Sınırı:** Bu işlem \"arızi serbest meslek kazancı\" niteliğindedir. Yıllık 350.000 TL sınırını aşmadığınız sürece (15.000 TL bu sınırı çok altındadır) herhangi bir vergi cezası veya ek ödeme riskiniz yoktur.\n*   **Ceza Riski:** Eğer firma size fatura kesip, siz de bunu kabul ederseniz; çünkü fatura kesemiyorsunuz. Bu durum \"naylon fatura\" (sahte belge) sayılabilir ve VUK Md. 359 gereği ciddi cezalar doğurur. Kesinlikle faturayı kabul etmeyin.\n*   **Beyan:** Yıl sonu geldiğinde, stopajın kesildiğini gösteren belgenizle birlikte Gelir Vergisi Beyannamesi vereceksiniz. Stopaj tutarı beyanda düşülecek, kalan vergiyi (varsa) ödeyeceksiniz.\n\n**Özetle:** Fatura kesmeyin, \"Stopajlı Ödeme Belgesi\" ile işlemi tamamlayın ve elinize geçen net tutar üzerinden vergi ödemesi yapılmış sayılır.\n\nKanun Dayanakları\n1. Gelir Vergisi Kanunu (193) - Madde 68\n2. Katma Deger Vergisi Kanunu (3065) - Madde 38\n\nResmi Kaynaklar\n1. 141 SIRA NO'LU VERGİ USUL KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_8137 - https://gib.gov.tr/mevzuat/kanun/434/teblig/8137\n2. 221 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6768 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6768\n\nÖzelge Referansları\n1. B.07.1.GİB.4.41.15.02-VUK-2011/5-2 | 2012-01-02 - Dolayısıyla, şirketinize hizmet ifasından bulunan gerçek kişilerin yapmış oldukları faaliyetlerin \"serbest meslek faaliy\n2. E-64597866-120-4066 | 2023-03-01 - İlgi : … tarihli özelge talep formunuz. İlgide kayıtlı özelge talep formunuzun incelenmesinden, vergi mükellefiyeti bulu",
+      "references": [
+        "1. B.07.1.GİB.4.41.15.02-VUK-2011/5-2 | 2012-01-02 - Dolayısıyla, şirketinize hizmet ifasından bulunan gerçek kişilerin yapmış oldukları faaliyetlerin \"serbest meslek faaliy",
+        "2. E-64597866-120-4066 | 2023-03-01 - İlgi : … tarihli özelge talep formunuz. İlgide kayıtlı özelge talep formunuzun incelenmesinden, vergi mükellefiyeti bulu"
+      ],
+      "error": null,
+      "elapsed_seconds": 28.23,
+      "score": 88.2,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Arizi serbest meslek",
+        "Gider pusulasi",
+        "20 stopaj"
+      ],
+      "missing": [
+        "Fatura kesemez"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G18",
+      "category": "İş değişikliği ücret",
+      "question": "Ağustos ayında istifa edip yeni bir şirkete geçtim. Önceki işyerimde maaşım çoktan üst vergi dilimine girmişti. Yeni işimde de aynı kesintilerle mi maaş alacağım?",
+      "expected": "Yeni isverende kumulatif matrahin sifirlanmasi/aktarimi secenegi ve birden fazla isverenden ucret beyan siniri anlatilmali.",
+      "answer": "Kısa cevap: Hayır, yeni işinizde otomatik olarak eski yüksek vergi diliminde (üst dilim) kalmayacaksınız. Vergi matrahınız genellikle sıfırdan başlar ve sadece bu yıl içinde aldığınız ücretler üzerinden hesaplanır. Ancak, aynı yıl içinde birden fazla işverenden ücret alıyorsanız durum değişebilir.\n\nNeden?\nTürk vergi mevzuatına göre (Gelir Vergisi Kanunu), bir mükellefin yıllık gelir vergisi matrahı, o yıl içinde elde edilen toplam kazanç üzerinden hesaplanır. İş değiştirdiğinizde, yeni işvereniniz sizin için \"yeni\" bir mükellef dosyası açar ve bu yılın başından itibaren (genellikle Ocak ayından) başlayarak size ödediği ücretleri toplar.\n\nEski işyerinizdeki yüksek vergi dilimi (örneğin 1.000.000 TL üzerindeki dilim), yeni işvereniniz tarafından otomatik olarak devredilmez. Yeni işvereniniz, size bu yıl boyunca ödeyeceği brüt ücretleri topladığında:\n*   Eğer toplam tutar **5.300.000 TL**'nin altında kalırsa, sadece o kısm üzerinden vergi kesintisi yapılır (daha düşük dilimlerde).\n*   Eğer toplam tutar **5.300.000 TL**'yi aşarsa, fazlası için üst vergi dilimi (%40) devreye girer.\n\nYani, Ağustos'tan itibaren aldığınız maaşlar tek başına hesaplanır. Ancak dikkat etmeniz gereken kritik nokta şudur: **Aynı yıl içinde hem eski işvereninizden (istifa tarihine kadar ödenen ücretler) hem de yeni işvereninizden ücret alıyorsanız**, bu iki ayrı işverenden gelen tutarlar birleştirilerek toplam yıllık gelir vergisi matrahı hesaplanır.\n\nNe yapmalısınız?\n1.  **İş Değişimi Tarihini Belirleyin:** Eski işvereniniz size Ağustos'tan itibaren ücret ödemiyorsa, o tarihten sonraki kesintiler sadece yeni işverenin sorumluluğundadır ve eski dilim etkisi yoktur.\n2.  **Toplam Geliri Takip Edin:** Eğer aynı yıl içinde iki farklı işverenden (veya daha fazlasından) ücret alıyorsanız, her iki işveren de size ödediği brüt tutarları toplayıp toplamın 5.300.000 TL sınırını aşip aşmadığını kontrol etmelidir.\n    *   **Senaryo A:** Sadece yeni işverenden ücret alıyorsanız ve bu yılki toplamınız 5.300.000 TL'den azsa, sadece o kısm üzerinden vergi kesintisi yapılır (üst dilim uygulanmaz).\n    *   **Senaryo B:** Aynı yıl içinde eski işvereninizden de ücret aldığınızda (örneğin Ağustos'ta son maaşınız), bu tutar yeni işverenin ödediği tutarla toplanır. Toplam 5.300.000 TL'yi geçerse, aşan kısım için üst dilim (%40) uygulanır. Bu durumda net maaşınız düşebilir.\n\nDikkat\n*   **Beyan Sınırı:** Tek bir işverenden aldığınız ücret 5.300.000 TL'yi geçerse, vergi kesintisi (stopaj) üzerinden hesaplanır. Ancak aynı yıl içinde birden fazla işverenden ücret alırsanız, toplam tutarınız **400.000 TL**'nin üzerine çıkarsa, bu durumda gelir vergisi beyanname vermeniz ve ödenmesi gerekir (çünkü tek işveren stopajı yeterli olmaz).\n*   **Matrah Taşıma:** Vergi matrahını manuel olarak \"taşıyarak\" yeni işverene geçmek mümkün değildir. Bu durum sadece aynı yıl içindeki toplam gelirin hesaplanmasında geçerlidir.\n\nÖzetle: Yeni işinizde baştan düşük dilimden başlayacaksınız, ancak aynı yıl içinde eski işinizden kalan ücretler de hesaba katılırsa toplamınız yüksek çıkarsa üst dilim etkisi görülebilir.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 27.01,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Kumulatif matrah",
+        "Sifirlanma/yeni isveren",
+        "Tasima opsiyonu",
+        "Birden fazla isveren beyan"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G19",
+      "category": "IMEI harcı",
+      "question": "Amcam bana Almanya'dan hediye bir iPhone getirdi, telefonu bedavaya aldım. Ama Türkiye'de içine hat takıp kullanmak isteyince devlet benden neden çok yüksek bir vergi istiyor?",
+      "expected": "Yolcu beraberinde getirilen telefon IMEI/ kullanım izin harci, Harclar Kanunu ve YDO ile artan maktu tutar anlatilmali.",
+      "answer": "Kısa cevap: Devlet size \"vergiden\" ziyade, telefonun Türkiye'deki mobil şebekeye dahil olması için ödenmesi gereken **IMEI Kayıt ve Kullanım İzin Harcı**'nı alıyor. Telefon hediye olsa da bu harç maktu (sabit) bir tutardır ve cihazın bedeliyle ilgili değildir; sadece hatla kullanma izni verildiği için alınır.\n\nNeden?\n*   **Harcın Doğası:** Bu para bir \"gelir vergisi\" veya \"KDV\" değildir. Harçlar Kanunu kapsamında, yurt dışından getirilen ve Türkiye'de mobil şebeke (hat) ile kullanılacak tüm cihazlar için ödenmesi zorunlu olan bir **maktu harçtır**.\n*   **Hediye Durumu:** Telefonu amcanızdan bedavaya aldığınız için vergi matrahı sıfır olsa bile, bu harç tutarı cihazın fiyatından bağımsızdır. Cihaz Türkiye'de hatla kullanılmak isteniyorsa bu harç ödenmelidir.\n*   **Tutar:** Harçlar Kanunu ve her yıl yapılan yeniden değerleme oranıyla (2026 için güncel had) artan maktu tutar uygulanır. Hafızamda 2026 yılına ait kesin rakam bulunmamaktadır; bu nedenle size net bir TL tutarı veremiyorum. Ancak idare, bu harçta genellikle yüksek tutarlar talep edebilmektedir.\n\nNe yapmalısınız?\n*   **Ödeme:** Telefonu Türkiye'de hatla kullanmak istiyorsanız, ilgili yetkili kurumdan (genellikle İletişim Kurumu veya gümrük/telekom operatörleri üzerinden) bu harç tutarını ödemeniz gerekir.\n*   **Bekleme:** Eğer telefonunuzu şu an için hatla kullanmayacaksanız ve sadece saklayacaksanız, bu harç ödenmez. Ancak cihazı satarsanız veya hediye ederseniz, alıcı tarafında yine aynı şartlar geçerli olabilir.\n\nDikkat:\n*   Bu işlem bir \"vergi\" değil, yasal bir \"izin harcı\"dır. İade talebinde bulunmak için telefonun tamamen kullanılmayacağına dair güçlü bir kanıt (örneğin cihazın hiç açılmadığı ve hat takılmadığına dair resmi belge) sunmanız gerekir; aksi takdirde idare bu harçta ısrar edecektir.\n*   Eğer telefonunuzda IMEI numarası yoksa veya kayıt yapılmazsa, operatörler hattı aktif etmez ve cihazınız şebekeye dahil olamaz.\n\nReferanslar: Harçlar Kanunu, İletişim Kurumu ilgili yönetmelikleri.",
+      "references": [
+        ": Harçlar Kanunu, İletişim Kurumu ilgili yönetmelikleri."
+      ],
+      "error": null,
+      "elapsed_seconds": 17.95,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "IMEI/kullanim izin harci",
+        "Harclar Kanunu",
+        "YDO",
+        "Maktu/vergi degil hediye bedeli"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "G20",
+      "category": "Kripto kazanç",
+      "question": "2025'te Bitcoin'den büyük bir vurgun yaptım, tüm parayı Türk bankasındaki hesabıma çektim. Ertesi gün Maliye beni arayıp vergi ister mi?",
+      "expected": "Kripto kazanc vergilemesinde mevzuat belirsizligi, gercek kisi/ticari faaliyet ayrimi ve banka hareketlerinin izlenebilirligi anlatilmali.",
+      "answer": "Kısa cevap: Hayır, Maliye sizi \"ertesi gün\" arayamaz ve hemen vergi alımı başlatmaz. Ancak bu işlem (Bitcoin satışından elde edilen kazanç) Gelir Vergisi Kanunu'na göre beyan edilebilir bir gelir niteliğindedir ve 2026 Mart ayında vereceğiniz beyanda mutlaka yer almalıdır.\n\n**Neden?**\n*   **Vergi Takibi Süreci:** Maliye Bakanlığı, vergi mükelleflerini anlık olarak takip eden bir \"vergici\" değildir. Vergi idaresi, genellikle yıllık beyanname verildiği dönem (Mart/April) veya belirli risk analizi çalışmaları sonucunda inceleme yapar. Anlık bir telefonla vergi tahsilatı başlatılması yasal prosedür dışıdır.\n*   **Gelir Niteliği:** Bitcoin'i satıp TL'ye çevirdiğiniz an, elde ettiğiniz kâr (satış bedeli - maliyet) Gelir Vergisi Kanunu mükerrer 20/B kapsamında \"menkul kıymet veya kripto para birimi ticareti\" olarak değerlendirilir. Bu kazançlar vergilendirilir.\n*   **Beyan Zamanı:** 2025 yılında elde ettiğiniz bu gelir, 2026 yılındaki yıllık Gelir Vergisi Beyannamesi (Nisan ayı) ile beyan edilmelidir. Eğer bu geliri beyan etmezseniz, Maliye bunu \"beyanname üzerinden tespit\" veya \"risk analizi\" yoluyla bulabilir ve gecikme zammı/ceza kesintileriyle birlikte tahsilat yapabilir.\n\n**Ne yapmalısınız?**\n*   **Beyanname Verin:** 2026 yılı Gelir Vergisi Beyannamesi verirken, Bitcoin satışından elde ettiğiniz net kârı (satış bedeli - alım maliyeti) beyannameye ekleyin.\n*   **Maliyet Kanıtı:** Eğer Bitcoin'leri daha önce düşük fiyattan almışsanız, o zamanın piyasa fiyatını veya alım tutarını kanıtlayıcı belgelerinizi (borsadan alınan ekran görüntüleri, transfer kayıtları vb.) saklayın. Vergi dairesi size \"bu parayı nerede ve ne fiyattan aldınız?\" diye sorabilir.\n*   **Dikkat:** Eğer bu işlemi gizli tutmaya çalışırsanız ve Maliye bunu tespit ederse (örneğin banka hareketleri üzerinden), sadece vergi değil, ayrıca gecikme zammı ve idari para cezası ile karşılaşabilirsiniz.\n\n**Dikkat**\nMaliye \"ertesi gün\" arayarak vergi istemez; ancak beyanname vermediğiniz için size gelen tebligatlar (uyarı mektubu veya tahsilat emri) gelebilir. Bu süreçte pasif kalmak riskli olabilir.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 19.4,
+      "score": 41.2,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [
+        "Kripto/bitcoin",
+        "Banka/denetim"
+      ],
+      "missing": [
+        "Belirsizlik/mevzuat",
+        "Gercek kisi/ticari ayrim"
+      ],
+      "forbidden_hits": []
+    }
+  ]
+}
