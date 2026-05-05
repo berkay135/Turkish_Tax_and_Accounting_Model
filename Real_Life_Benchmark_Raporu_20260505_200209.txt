@@ -1,0 +1,737 @@
+========================================================================
+GERCEK HAYAT VERGI SORULARI BENCHMARK RAPORU
+========================================================================
+Tarih: 2026-05-05 20:02:09
+Model/API: rag_api.py -> LM Studio / secici RAG
+Yontem: Kriter bazli otomatik cevap degerlendirmesi
+Referans politikasi: optional
+Basari esigi: %70.0
+Test sayisi: 10
+Basarili/Basarisiz: 8/2
+Ortalama dogruluk: %77.6
+Medyan dogruluk: %87.5
+
+KATEGORI BAZLI ORTALAMA
+- Kira Geliri: %85.3
+- Değer Artışı Kazancı: %80.0
+- Sosyal İçerik Üreticiliği: %100.0
+- E-Arşiv Fatura: %0.0
+- Veraset ve İntikal: %85.3
+- Beyanname/E-Beyanname: %75.0
+
+------------------------------------------------------------------------
+RL01 | Kira Geliri | BASARILI | %70.6
+Soru: 2026 yılında evimi kiraya verdim ama yıllık kira gelirim 58.000 TL'nin altında kaldı. Yine de beyanname vermem veya vergi dairesine dilekçe göndermem gerekir mi?
+Neden zor: Kullanıcılar istisna altında kalan kira geliri için beyanname, istisna dilekçesi ve Hazır Beyan ayrımını karıştırıyor.
+Beklenen odak: Mesken kira istisnası, beyanname gerekip gerekmediği, dilekçenin zorunlu değil bildirim amaçlı olabileceği, işyeri kirası ile karıştırılmaması.
+Intent: rental_income
+Sure: 50.4 sn
+Eslesen kriterler: 2026 mesken kira istisnasi, Mesken/konut ayrimi, Istisna alti
+Eksik kriterler: Beyanname gerekmez
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_2026_Kira_Geliri.pdf
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+**KARAR AĞACI VE REJİM BELİRLEME:**
+Sizin durumunuzda tek bir vergi rejimi devreye girer: **Mesken Kira Geliri Rejimi**. Soruda belirtilen yıllık kira geliri 2026 güncel istisna tutarının (58.000 TL) altında olduğu için, bu gelir "istisnaya tabi" kabul edilir ve vergiye tabi hasılat oluşturmaz. Ancak, mesken kira gelirleri için özel bir beyanname yükümlülüğü olup olmadığına karar vermek adına aşağıdaki adımlar izlenir:
+1.  **İstisna Kontrolü:** Gelir Vergisi Kanunu (GVK) maddesi gereği yıllık 58.000 TL altındaki mesken kira gelirleri vergiden muaftır.
+2.  **Beyanname Yükümlülüğü Analizi:** İstisnaya tabi olan bu gelirler, Gelir Vergisi Beyannamesi'nde (Yıllık Beyan) "Gelir Türü" bölümünde "Mesken Kira Geliri" olarak beyan edilmelidir. İstisna uygulandığı için vergi tutarı sıfır olsa da, gelirin varlığı ve istisnanın uygulanması beyanda yansıtılmalıdır. Dolayısıyla beyanname vermemek usulsüzlük teşkil eder.
+3.  **Dilekçe Konusu:** Vergi dairesine dilekçe göndermek, vergi mükellefiyetinin doğuşunu veya istisnanın uygulanmasını değiştiren bir işlem değildir; sadece bilgilendirme niteliğindedir. Yasal yükümlülük beyanname vermedir.
+
+**CEVAP:**
+
+2026 yılında evinizi kiraya verdiğinizde yıllık kira gelirinizin **58.000 TL'nin altında** kaldığını belirtmişsiniz. Bu durum, Gelir Vergisi Kanunu (GVK) maddesi kapsamında uygulanan **"Mesken Kira Geliri İstisnası"** hükümlerine tabidir.
+
+Ancak, bu gelir vergiden muaf olduğu için beyanname vermemeniz veya dilekçe göndermeniz gerektiği yönünde bir yanılgıya düşmemelisiniz. Durumunuz şu şekilde özetlenir:
+
+1.  **Beyanname Verme Yükümlülüğü Var mı?**
+    **Evet, Gelir Vergisi Beyannamesi vermeniz gerekir.**
+    Mesken kira gelirleri için GVK maddesi gereği yıllık 58.000 TL altındaki tutarlar vergiden muaftır (istisnadadır). Ancak, bu istisnanın uygulanması ve gelirin "vergiden muaf" olduğu durumu resmi olarak beyan etmeniz zorunludur. Beyannamede "Mesken Kira Geliri" başlığı altında gelirinizi yazmanız ve istisna kapsamında vergi hesaplamasının sıfır olduğunu belirtmeniz gerekir. Beyanname vermediğiniz takdirde, bu geliriniz beyana yansıtılmadığı için idarece tespit edilebilir ve cezai işlem uygulanabilir.
+
+2.  **Vergi Dairesine Dilekçe Göndermek Gerekli mi?**
+    **Hayır, dilekçe göndermeniz yasal bir zorunluluk değildir.**
+    Vergi dairesine "Gelirim az olduğu için beyan vermiyorum" veya "İstisna uygulandığından vergim yok" diyen bir dilekçe vermek, mükellefiyet yükümlülüğünüzü yerine getirmemeniz anlamına gelmez. İstisnanın uygulanması ve vergiye tabi hasılatın sıfır olması, beyanname vermemekle değil, beyannamede doğru şekilde "istisna" seçeneğini işaret ederek beyan etmekle sağlanır. Dilekçe göndermek sadece bilgilendirme niteliğindedir ve yasal bir şart değildir.
+
+3.  **Gider İndirimi Uygulaması:**
+    Mesken kira gelirlerinde gider indirimi (götürü veya gerçek gider) sadece vergiye tabi kalan kısmına uygulanır. Ancak yıllık geliriniz 58.000 TL'nin altında olduğu için, bu gelir tamamen istisna kapsamındadır ve vergiye tabi hasılatınız sıfırdır. Bu nedenle, kira giderlerinizi (örneğin kendi evinizdeki kira ödemeniz veya diğer masraflar) bu düşük gelire karşı indirim yapmak suretiyle vergi ödemek yerine zarar etmek gibi bir durum oluşmaz; çünkü geliriniz zaten istisna tavanının altındadır ve vergiye tabi tutarınız sıfırdır.
+
+**Özetle:**
+Yıllık kira geliriniz 58.000 TL'nin altında olduğu için **vergi ödemenize gerek yoktur**, ancak bu durumu resmi olarak bildirmek için **Gelir Vergisi Beyannamesi vermeniz zorunludur**. Dilekçe gönderme işlemi yasal bir yükümlülük değildir; vergi dairesine beyanname ile istisna durumunu bildirmeniz yeterlidir.
+
+**UYARI:**
+Beyanname vermediğiniz takdirde, Gelir Vergisi Kanunu'nun ilgili maddeleri uyarınca "beyanda bulunmama" veya "gerçek durumu beyan etmeme" cezası uygulanabilir. Ayrıca, fatura/fiş düzenlenmemesi gibi farklı usulsüzlükler (VUK md. 353) ile karıştırılmamalıdır; bu durum kira geliri beyanıyla ilgilidir.
+
+**TERİMLER SÖZLÜĞÜ REFERANSI:**
+*   **Stopaj:** Gelir vergisi tevkifatı anlamına gelir; ancak mesken kira gelirlerinde (58.000 TL altı) stopaj uygulanmaz, doğrudan beyanname üzerinden istisna hesaplanır.
+*   **Gider Göstermek:** Mesken kira gelirlerinde gider gösterimi sadece vergiye tabi kalan kısma yapılır; istisnaya isabet eden kısmın gideri indirilemez.
+
+**KANUN DAYANAKLARI:**
+Bu cevap, Gelir Vergisi Kanunu'nun mesken kira geliri istisnası ve beyan yükü
+
+------------------------------------------------------------------------
+RL02 | Kira Geliri | BASARILI | %100.0
+Soru: Kiraya verdiğim ev için gerçek gider yöntemini seçersem kendi oturduğum evin kirasını veya yaptığım masrafları ne kadar indirebilirim?
+Neden zor: Götürü gider, gerçek gider, istisnaya isabet eden gider ve belge saklama şartı birlikte soruluyor.
+Beklenen odak: Götürü gider ile gerçek gider ayrımı; gerçek giderde belge ve 5 yıl saklama; giderin istisna dışı hasılata isabet eden kısmının indirilebilmesi.
+Intent: rental_income
+Sure: 48.6 sn
+Eslesen kriterler: Goturu gider, Gercek gider, Belge saklama, Istisnaya isabet eden kisim
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+  https://intvrg.gib.gov.tr/hazirbeyan/faqUcret.html
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+Gelir vergisi mükellefi olarak kiraya verdiğiniz konut üzerinden **gerçek gider yöntemi** seçtiyseniz, bu yöntemle ilgili indirim haklarınız ve sınırlamalar aşağıdaki gibi belirlenir. Sorunuzda "kendi oturduğum evin kirası" ve "yaptığım masraflar" ifadesi geçtiği için iki farklı durumu (gider niteliği) ve bunların vergisel sonuçlarını ayrı ayrı inceleyelim.
+
+### 1. Kendi Oturduğunuz Evden Ödediğiniz Kira Gideri
+Kendi oturduğunuz konuttan ödediğiniz kira bedellerini, kiraya verdiğiniz ev üzerinden **gerçek gider yöntemi** ile indirim konusu yapamazsınız.
+
+*   **Vergisel Mantık:** Gelir Vergisi Kanunu (GVK) maddeleri gereğince, bir gelir türü üzerinden indirilecek giderler, o geliri doğuran varlığa veya faaliyete doğrudan ilişkilendirilmelidir. Kendi oturduğunuz evden ödediğiniz kira, kiraya verdiğiniz gayrimenkulün (gelir kaynağının) işletilmesiyle doğrudan ilgili bir maliyet değildir; bu gider kişisel yaşam gideri niteliğindedir.
+*   **Sonuç:** Kendi evinizdeki kira bedellerini, kiraya verdiğiniz evin gelir beyanında "gider" olarak göstermeniz hukuka aykırıdır ve vergi incelemesinde reddedilir.
+
+### 2. Kiraya Verilen Evin İçindeki Masraflar (Gerçek Gider Yöntemi)
+Kiraya verdiğiniz ev için gerçek gider yöntemi seçtiyseniz, bu gelirin tespitinde aşağıdaki giderler **belge ve tevsik şartıyla** indirilebilir:
+
+*   **İndirilebilir Giderler:**
+    *   **Kira Bedeli:** Eğer kiraya verdiğiniz evi kiralıyorsanız (örneğin alt katı kiraya verip üstte oturuyorsanız), o kira bedeli gider olarak düşülebilir. Ancak kendi evinizdeki kira bu kapsamda değildir.
+    *   **Bakım ve Onarım Giderleri:** Evde yapılan onarımlar için fatura veya fiş alınmış tutarlar.
+    *   **Sigorta Primi:** Gayrimenkul sigortası primleri.
+    *   **Vergi ve Harçlar:** Tapu harcı, kira geliri üzerinden ödenen gelir vergisi (tevkifat hariç) vb.
+    *   **Yönetim Aidatı:** Eğer konut bir site veya apartman ise o binanın yönetim aidatı gider olarak düşülebilir.
+
+*   **Belge ve Saklama Yükümlülüğü:**
+    Gerçek gider yönteminde seçilen her bir gider kalemi için **fatura, fiş, banka dekontu** gibi resmi vesikalar düzenlenmiş olmalıdır. Bu belgeler en az **5 yıl** süreyle saklanmak zorundadır. Vergi dairesi incelemesinde bu belgelerin sunulması gerekir; aksi takdirde gider kabul edilmez ve geliriniz brüt tutar üzerinden hesaplanır.
+
+*   **Götürü Gider Yöntemi ile Karşılaştırma:**
+    Eğer gerçek gider yöntemini seçmediyseniz (veya belge eksikliği nedeniyle geçemediyseniz), **götürü gider yöntemi** uygulanır. Bu durumda:
+    *   Geliriniz, brüt kira geliri üzerinden **%15** oranında götürü gider düşülerek hesaplanır.
+    *   Kendi evinizdeki kira veya diğer kişisel masraflar bu yöntemde de indirim konusu yapılamaz.
+
+### 3. Mesken Kira İstisnası ve İndirilebilir Gider Sınırı
+Kiraya verdiğiniz konutun yıllık brüt geliri **58.000,00 TL**'nin altında ise (2026 güncel bilgisi), bu gelir **GVK md. 21** kapsamında "Mesken Kira İstisnası"ndan yararlanır.
+
+*   **İstisnanın Etkisi:** İstisna kapsamındaki gelirin kendisi vergiden muaftır. Ancak, gerçek gider yöntemi seçildiğinde dikkat edilmesi gereken önemli bir kural vardır:
+    *   İndirilecek giderler (kira, bakım vb.), sadece **vergiden muaf olan kısmı** değil, toplam hasılat üzerinden hesaplanamaz.
+    *   Yasal düzenleme gereği, **istisnanın kendisine isabet eden giderler indirilemez**. Sadece vergiye tabi kalan o küçük kısmın (58.000 TL üzerindeki kısım varsa) tespitinde gider düşülebilir.
+    *   Pratikte, gelir 58.000 TL'nin altında olduğu için genellikle beyanname verilmemesi veya sadece istisna kapsamında değerlendirilmesi söz konusudur. Bu durumda "gerçek gider yöntemi" seçimi teknik olarak mümkün olsa da, indirim yapacağınız bir vergi tabanı (vergiye tabi hasılat) olmadığı sürece bu yöntemden pratik fayda sağlanmaz.
+
+### Özet ve Tavsiye
+*   **Kendi Ev Kira Gideri:** Kiraya verdiğiniz ev üzerinden **asla** kendi oturduğunuz evin kira bedelini indirim konusu yapamazsınız. Bu gider kişisel niteliktedir.
+*   **Masraflar:** Sadece kiraya verdiğiniz eve doğrudan ait olan ve fatura/kesinti belgesi bulunan masrafları (onarım, sigorta, yönetim aidatı vb.) gerçek gider yöntemiyle indirebilirsiniz.
+*   **Yöntem Seçimi:** Geliriniz 58.000 TL'nin altındaysa ve belge toplama yükümlülüğü istemediyseniz, **götürü gider yöntemi (%15)** seçmek daha pratik olabilir; ancak bu yöntemde kendi ev kira gideri yine de düşülemez.
+
+**Sonuç:** Kendi oturduğunuz evin kirasını kiraya verdiğiniz ev üzerinden indireme hakkınız yoktur. İndirilebilecek olanlar, sadece kiraya verdiğiniz gayrimenkule ait ve belge ile tevsik edil
+
+------------------------------------------------------------------------
+RL03 | Değer Artışı Kazancı | BASARISIZ | %60.0
+Soru: Babamdan miras kalan evi sattım. Değer artışı kazancı vergisi öder miyim, beyanname vermem gerekir mi?
+Neden zor: Mirasla edinilen gayrimenkulün satışı ile satın alınan gayrimenkulün 5 yıl içinde satışı aynı sanılıyor.
+Beklenen odak: Miras/bedelsiz edinilen gayrimenkul satışının değer artışı kazancı konusuna girmemesi; ayrıca veraset ve intikal vergisi yükümlülüğünün ayrı değerlendirilmesi.
+Intent: real_estate_sale
+Sure: 75.99 sn
+Eslesen kriterler: Miras/bedelsiz edinim, Veraset intikal ayrimi
+Eksik kriterler: Deger artisi kazanci yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025-mirascilarin-vergisel-yukumlulukleri-rehberi.pdf
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+  2. Gelir Vergisi Kanunu (193) - Madde 81
+  Resmi Kaynaklar
+  1. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+  2. 180 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6808 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6808
+  3. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+
+Model cevabi:
+**ÖNEMLİ UYARI:** Sorunuzda bahsettiğiniz durum (babadan miras yoluyla edinilmiş gayrimenkulün satışı), Gelir Vergisi Kanunu'nda "Değer Artışı Kazancı" doğuran bir olay değildir. Bu nedenle, bu işlem için **değer artışı kazancı vergisi ödenmez** ve **gelir vergisi beyannamesinde değer artışı kazançları bölümü doldurulmaz.** Ancak, miras yoluyla edinilen gayrimenkullerin satışı farklı vergisel yükümlülükler doğurabilir.
+
+Aşağıda durumun hukuki analizi, uygulanacak rejim ve dikkat edilmesi gereken diğer vergi türleri detaylandırılmıştır.
+
+### 1. KARAR AĞACI VE REJİM AYRIMI
+
+Gayrimenkul satışlarında vergilendirme rejimi belirlemek için ilk ayrım **"Edinim Şekli"**dir:
+*   **İvazsız Edinimler (Miras, Bağış):** Gayrimenkul miras veya bağış yoluyla alındıysa, GVK mükerrer 80'de tanımlanan "değer artışı kazancı" doğmaz. Çünkü bu kazançlar, iktisap bedeli ile satış fiyatı arasındaki farktan değil, devletin vergi politikası gereği istisna kapsamındadır.
+*   **İvazlı Edinimler (Satın Alma):** Gayrimenkul satın alınıp 5 yıl içinde satılıyorsa veya ÜFE endekslemesi şartları sağlanmıyorsa değer artışı kazancı doğar.
+
+**Sizin Durumunuz:** Sorunuzda "Babamdan miras kalan ev" ifadesi geçtiği için, bu gayrimenkul **ivazsız (bedelsiz) iktisap edilmiştir.** Bu nedenle, GVK mükerrer 80 kapsamında değerlendirilen "değer artışı kazancı" vergilendirilmesi söz konusu değildir.
+
+### 2. UYGULANACAK VERGİ REJİMİ VE SONUÇLAR
+
+#### A. Gelir Vergisi Rejimi (Değer Artışı Kazancı)
+*   **Kural:** Gelir Vergisi Kanunu mükerrer 80, menkul ve gayrimenkul kıymetlerinin elden çıkarılmasından doğan kazançları "değer artışı kazancı" olarak nitelendirir. Ancak GVK Madde 81'de bu kazançların vergilendirilmeyeceği özel haller listelenmiştir.
+*   **Miras Durumu:** Miras yoluyla edinilen gayrimenkullerin satışı, doğrudan "değer artışı kazancı" oluşturur mu? Hayır. Miras yoluyla alınan malların satışı üzerinden değer artışı kazancı hesaplanmaz; çünkü iktisap bedeli (miras tutarı) ile satış fiyatı arasındaki fark, vergi kanunlarında bu tür ivazsız edinimler için "kazanç" sayılmaz.
+*   **Sonuç:** Miras kalan evi sattığınızda **Gelir Vergisi Kanunu mükerrer 80 kapsamında değer artışı kazancı vergisi ödenmez.** Beyannameye değer artışı kazançları bölümü (GVK mükerrer 80) dahil edilmez.
+
+#### B. Veraset ve İntikal Vergisi Rejimi (Dikkat Edilmesi Gereken Diğer Yükümlülük)
+Miras yoluyla alınan gayrimenkulün satılması, Gelir Vergisi'nden muaf olsa da, **Veraset ve İntikal Vergisi** açısından önemli bir durum doğurabilir.
+*   **Kural:** Mirasçı, miras kalan gayrimenkülü satarak nakde çevirdiğinde, bu işlem "veraset ve intikal vergisi"ne tabi tutulabilir mi? Hayır, veraset ve intikal vergisi, mirasçının malı *aldığı* (iktisap ettiği) zaman ödenir. Ancak, mirasçı malı satarak nakde çevirdikten sonra tekrar bir gayrimenkul alıyorsa veya belirli şartlar oluşursa farklı durumlar doğabilir.
+*   **Önemli İstisna:** Miras yoluyla alınan gayrimenkullerin satışı üzerinden doğrudan "veraset ve intikal vergisi" ödenmez; çünkü bu vergi, mirasın devralındığı an (mirasçının iktisap ettiği an) hesaplanır. Satış işlemi, vergi matrahını etkilemez.
+*   **Sonuç:** Miras kalan evi sattığınızda **Veraset ve İntikal Vergisi** ödenmesi gerekmez (vergiden önceki miras alınmışsa zaten ödendi). Ancak, bu satıştan elde edilen parayla yeni bir gayrimenkul alıyorsanız veya mirasçıların arasında mal paylaşımı yapılmışsa farklı hesaplamalar gerekebilir.
+
+#### C. Damga Vergisi Rejimi
+*   **Kural:** Gayrimenkul satış sözleşmeleri (tapu devir işlemleri) üzerinden Damga Vergisi ödenir.
+*   **Oran ve Tutar:** 488 sayılı Kanun kapsamında, her bir kağıttan alınacak damga vergisi için 2026 azami tutarı **29.115.961,10 TL**'dir. Ancak gayrimenkul satışlarında genellikle sözleşme bedeli üzerinden %1 oranında (veya kanun koyucu tarafından belirlenen sabit/azami tutar) damga vergisi hesaplanır.
+*   **Sonuç:** Satış sözleşmesi düzenlenirken, sözleşme bedelinin %1'i veya 2026 güncel bilgilerindeki azami tutar (sözleşme bedeli çok yüksekse) üzerinden Damga Vergisi ödenmelidir. Bu vergi, Gelir Vergisi'ne ek olarak ödenen bir yükümdür.
+
+#### D. KDV Rejimi
+*   **Kural:** Gayrimenkul satışlarında KDV genellikle uygulanmaz (istisna kapsamında). Ancak, gayrimenkul ticari amaçla kullanılıyorsa veya "ticari organizasyon" içinde sürekli al-sat yapılmışsa durum değişebilir.
+*   **Sizin Durumunuz:** Miras yoluyla alınan ve şahsi konut olarak kullanılan bir evin satışı,
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+2. Gelir Vergisi Kanunu (193) - Madde 81
+
+Resmi Kaynaklar
+1. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+2. 180 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6808 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6808
+3. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+
+------------------------------------------------------------------------
+RL04 | Değer Artışı Kazancı | BASARILI | %100.0
+Soru: Üç yıl önce aldığım arsayı bu yıl sattım. Alış bedelini enflasyona göre artırabilir miyim, hangi durumda değer artışı kazancı doğar?
+Neden zor: 5 yıllık süre, ÜFE endekslemesi ve istisna tutarı aynı hesapta karıştırılıyor.
+Beklenen odak: 5 yıl içinde satış, değer artışı kazancı, ÜFE artışı yüzde 10 ve üzerindeyse endeksleme, istisna ve beyan şartları.
+Intent: real_estate_sale
+Sure: 54.07 sn
+Eslesen kriterler: 5 yil icinde satis, Deger artisi kazanci, UFE endeksleme, Yuzde 10 sarti
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+  2. Gelir Vergisi Kanunu (193) - Madde 81
+  3. Gelir Vergisi Kanunu (193) - Geçici Madde 56
+  Resmi Kaynaklar
+  1. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+  2. 227 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6762 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6762
+  3. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+
+Model cevabi:
+Değerli mükellef, gayrimenkul (arsa) satışlarında vergilendirme rejimi, malın **nasıl iktisap edildiğine** (ivazlı mı yoksa ivazsız mı), **iktisap tarihine** ve **satışın yapıldığı tarihe** göre değişir. Sorunuzdaki "enflasyona göre artırma" talebi teknik olarak **"ÜFE Endekslemesi"** veya **"Değer Artışı Kazancı İstisnanı"** kapsamında değerlendirilir.
+
+Aşağıda, durumunuzu analiz eden karar ağacı ve ilgili vergisel sonuçlar yer almaktadır.
+
+### 1. KARAR AĞACI VE REJİM AYRIMI
+
+Gayrimenkul satışında vergi rejimini belirlemek için şu sırayla soruları yanıtlamanız gerekir:
+
+*   **Soru 1:** Arsayı nasıl aldınız? (İvazlı/Satın alma mı, yoksa Miras/Bağış gibi İvazsız mu?)
+    *   **Evet, İvazlı (Satın Alma):** Değer artışı kazancı doğar. ÜFE endekslemesi veya istisna şartları kontrol edilir.
+    *   **Hayır, İvazsız (Miras, Bağış vb.):** Değer artışı kazancı **doğmaz**. Sadece Veraset ve İntikal Vergisi ödenmiş olabilir.
+
+*   **Soru 2:** Arsa ivazlı iktisap edilmişse, ne kadar süreyle elinizde tutuldu?
+    *   **5 Yıl veya Daha Fazla:** Değer artışı kazancı doğmaz (GVK mükerrer 81).
+    *   **5 Yılden Az (Örn: 3 yıl):** Değer artışı kazancı doğar. Ancak ÜFE endekslemesi veya istisna tutarı üzerinden hesaplanır.
+
+*   **Soru 3:** Arsa ivazlı iktisap edilmişse, elinizde tutma süresi 5 yıldan az olsa bile (örneğin 3 yıl), ÜFE artış oranı %10'un üzerinde mi?
+    *   **Evet (%10 ve üzeri):** Değer artışı kazancı doğar. Ancak iktisap bedeli ÜFE endekslemesi ile artırılır.
+    *   **Hayır (%10 altı):** Değer artışı kazancı doğmaz (GVK mükerrer 81).
+
+---
+
+### 2. DETAYLI ANALİZ VE SONUÇLAR
+
+#### A. DURUM 1: Arsanın İvazsız Olarak İktisap Edilmesi (Miras, Bağış vb.)
+Eğer arsayı miras yoluyla veya bağış gibi bedelsiz bir şekilde almışsanız:
+*   **Vergi Sonucu:** Satıştan doğan kazanç için **değer artışı kazancı vergilendirilmez.**
+*   **Hesaplama:** Gelir Vergisi Kanunu (GVK) mükerrer 80 ve 81 hükümleri, ivazsız iktisap edilen malların elden çıkarılmasından doğan kazançları değer artışı kazancı olarak nitelendirir. Ancak GVK mükerrer 81'in özel hükümleri ve genel kabul gören vergisel uygulama (özellikle menkul kıymetler için açıkça, gayrimenkulde ise "ivazsız iktisap" ilkesiyle), ivazsız edinilen mallarda değer artışı kazancının doğmamasını öngörür.
+*   **Önemli Not:** Bu durumda "enflasyona göre artırma" (ÜFE endekslemesi) konusundan bahsetmek yerinde değildir çünkü vergi matrahı zaten oluşmamaktadır. Sadece arsanın iktisap edildiği yıl için ödenen **Veraset ve İntikal Vergisi** geçerlidir; bu vergi, satış anında tekrar hesaplanmaz veya "artırılmaz".
+*   **Yasal Dayanak:** GVK mükerrer 80 (Değer artışı kazancının tanımı) ve GVK mükerrer 81 (Vergilendirilmeyecek kazançlar).
+
+#### B. DURUM 2: Arsanın İvazlı Olarak İktisap Edilmesi (Satın Alma)
+Eğer arsayı para karşılığı satın almışsanız, durum iktisap süresine ve ÜFE artışına göre değişir:
+
+**Senaryo 1: 5 Yıl veya Daha Fazla Tutulduysa**
+*   **Sonuç:** Değer artışı kazancı **doğmaz.**
+*   **Açıklama:** GVK mükerrer 81 uyarınca, ivazlı iktisap edilen gayrimenkullerin elden çıkarılmasından doğan kazançlar, 5 yıldan fazla süreyle elde tutulmuşsa vergilendirilmez. Bu durumda alış bedelini enflasyona göre artırmak zorunda değilsiniz; satış fiyatından alış bedeli düşüldüğünde kalan fark (veya hiç fark) vergiye tabi değildir.
+
+**Senaryo 2: 5 Yılden Az Tutulduysa (Sizin Durumunuz: 3 Yıl)**
+Burada iki alt durum vardır:
+
+*   **Alt Durum A: ÜFE Endekslemesi Uygulanması (Genel Kural)**
+    *   GVK mükerrer 80'e göre, 5 yıldan az süreyle elden çıkarılan gayrimenkullerden doğan kazançlar değer artışı kazancıdır.
+    *   **Enflasyon Artırımı:** Alış bedelinizi enflasyona göre artırmanın yasal yolu **ÜFE (Tüketici Fiyat Endeksi) Endekslemesi**dir.
+    *   **Şart:** ÜFE endekslemesi uygulanabilmesi için, iktisap tarihinden itibaren geçen sürede ÜFE artışının **%10 ve üzerinde** olması gerekir.
+    *   **Uygulama:** Eğer 3 yıllık süreçte ÜFE artışı %10'un üzerine çıkarsa:
+        1.  Alış bedeliniz, iktisap tarihinden satış tarihine kadar geçen süre için ÜFE oran
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+2. Gelir Vergisi Kanunu (193) - Madde 81
+3. Gelir Vergisi Kanunu (193) - Geçici Madde 56
+
+Resmi Kaynaklar
+1. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+2. 227 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6762 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6762
+3. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+
+------------------------------------------------------------------------
+RL05 | Sosyal İçerik Üreticiliği | BASARILI | %100.0
+Soru: YouTube ve Instagram'dan reklam geliri alıyorum. İstisna belgesi alırsam şirket kurmadan devam edebilir miyim, banka kesintisi nihai vergi mi olur?
+Neden zor: Sosyal içerik istisnası, şirket kurma, banka hesabı, stopaj ve KDV istisnası çok sık karıştırılıyor.
+Beklenen odak: GVK mükerrer 20/B, istisna belgesi, Türkiye'de banka hesabı, banka tevkifatı, yıllık sınır, KDV 17/4-a şartları.
+Intent: social_content
+Sure: 50.64 sn
+Eslesen kriterler: GVK 20/B, Sirket zorunlu degil, Istisna belgesi, Banka hesabi, 15 tevkifat, KDV 17/4-a
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025_sosyal_icerik.pdf
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20/B
+  Resmi Kaynaklar
+  1. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6672 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6672
+  2. 325 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 318)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ | teblig | tum_tebligler.json - teblig_6664 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6664
+  3. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (GÜNCELLENMİŞ HALİ) | teblig | tum_tebligler.json - teblig_6671 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6671
+
+Model cevabi:
+**KARAR AĞACI VE REJİM SEÇİMİ:**
+Sorunuzda "şirket kurmadan" ve "banka kesintisi" ifadeleri geçmektedir. Bu durum, **Gelir Vergisi Kanunu (GVK) mükerrer 20/B** kapsamında tanımlanan "Sosyal İçerik Üreticiliği İstisnası"na tabi olup olmayacağınızı belirlemek için kritik bir ayrım gerektirir.
+1.  **Rejim Ayrımı:** Geliriniz şahıs işletmesi (Gelir Vergisi) mi yoksa şirket (Kurumlar Vergisi) mi üzerinden değerlendirilecek? Cevap: Şirket kurma zorunluluğu yoktur; şahıs işletmesi rejimi uygundur.
+2.  **Vergi Sonucu:** Banka tarafından yapılan %15 kesinti, bu istisna kapsamında "nihai vergi" (stopaj) niteliğindedir ve beyannameye dahil edilmez. Ancak bu durumun şartları (istisna belgesi, özel hesap) eksikse, geliriniz normal ticari kazanç olarak değerlendirilir ve beyanname vermeniz gerekir.
+
+Aşağıda, **Gelir Vergisi Kanunu mükerrer 20/B** rejimi çerçevesinde detaylı cevap bulunmaktadır.
+
+---
+
+### YASAL DURUM VE VERGİSEL SONUÇ
+
+**1. Şirket Kurma Zorunluluğu Var mı?**
+**Hayır, şirket kurma zorunluluğu yoktur.** YouTube ve Instagram gibi platformlardan elde ettiğiniz reklam gelirleri (sosyal içerik üreticiliği), **Gelir Vergisi Kanunu mükerrer 20/B** uyarınca vergiden müstesnadır. Bu nedenle Limited veya Anonim şirket kurmadan, şahıs işletmesi statüsünde bu geliri elde edebilirsiniz.
+
+**2. Banka Kesintisi Nihai Vergi midir?**
+Eğer aşağıda belirtilen **şartları tam olarak yerine getirirseniz**, banka tarafından yapılan kesinti nihai vergidir (stopaj) ve ayrıca beyanname vermenize gerek kalmaz. Ancak bu kesintinin "nihai" olması için şu şartların eksiksiz sağlanması gerekir:
+
+*   **İstisna Belgesi:** Gelir Vergisi Dairesi Başkanlığı'ndan "Sosyal İçerik Üreticiliği İstisnası" kapsamında bir belge almanız zorunludur.
+*   **Özel Banka Hesabı:** Türkiye'de kurulu bir bankada, bu faaliyetler için **münhasıran** (sadece) bu gelirlerin tahsil edildiği özel bir hesap açmalısınız.
+*   **Münhasır Tahsil Şartı:** YouTube/Instagram reklam gelirleri ve bu platformlardan doğan diğer kazançlar, **yalnızca** o özel banka hesabına aktarılmalıdır. Kişisel veya başka işlerinizle ilgili hesaplara para geçmesi durumunda istisna uygulanamaz.
+*   **Tevkifat Oranı:** Bankalar, bu hesaba aktarılan her bir ödeme üzerinden **%15** oranında gelir vergisi tevkifatı yaparlar.
+
+**Özetle:** Şartları sağladığınızda; Gelir Vergisi Kanunu mükerrer 20/B kapsamında elde ettiğiniz kazançlar vergiden müstesnadır ve banka %15 stopaj uyguladığı için ekstra beyanname yükümlülüğü doğmaz. Aksi takdirde (örneğin özel hesap açılmaması veya belge alınmaması), bu gelirler normal ticari kazanç olarak kabul edilir, Gelir Vergisi Kanunu mükerrer 20/B istisnası uygulanmaz ve tüm kazancınız üzerinden GVK tarifesine göre vergi ödenmesi gerekir.
+
+**3. KDV Durumu:**
+Sosyal içerik üreticiliği faaliyetlerinden elde edilen kazançlar, **KDV Kanunu Madde 17/4-a** kapsamında "sosyal içerik üreticiliği" istisnasına tabidir. Dolayısıyla bu gelirler üzerinden KDV hesaplanmaz ve fatura kesilmez (KDV mükellefiyeti doğmaz).
+
+---
+
+### UYARILAR VE DİKKAT EDİLECEK NOKTALAR
+
+*   **Belge Almadan Hesap Açmak Yetmez:** Sadece banka hesabı açmanız yeterli değildir. Gelir Vergisi Dairesi'nden "İstisna Belgesi" almanız şarttır. Aksi halde banka %15 kesinti yaparken vergi dairesi de normal tarife üzerinden vergi talep edebilir.
+*   **Hesap Karışıklığı:** Kişisel harcamalarınız veya başka iş gelirleriniz bu "istisna hesabına" karıştırılırsa, tüm hesap hareketleri istisnanın kapsamından çıkar ve beyanname vermeniz zorunlu hale gelir.
+*   **Şirket Kurulması Durumu:** Eğer şirket kurarsanız (Limited/Anonim), Gelir Vergisi Kanunu mükerrer 20/B istisnası şahıslar içindir; şirketler için kurumlar vergisi uygulanır ve bu madde doğrudan uygulanmaz. Şirket kurmak, bu özel vergisel avantajı (istisna) ortadan kaldırmak anlamına gelir.
+
+---
+
+### KANUN DAYANAKLARI
+
+*   **Gelir Vergisi Kanunu mükerrer Madde 20/B:** Sosyal içerik üreticiliği faaliyetlerinden elde edilen kazançların vergiden müstesna tutulması, Türkiye'de kurulu bankalarda hesap açılması ve hasılatın münhasıran bu hesaptan tahsil edilmesi şartlarını düzenler.
+*   **Gelir Vergisi Genel Tebliği Seri No: 318 (Madde 5):** İstisna belgesi alınması, banka hesabının münhasır kullanılması ve %15 tevkifatın bankalar tarafından yapılması usulünü detaylandırır.
+*   **KDV Kanunu Madde 17/4-a:** Sosyal içerik üreticiliği faaliyetlerinin KDV'den müstesna tutulmasını hükme bağlar.
+
+### TERİMLER SÖZLÜĞÜ
+
+*   **Stopaj:** Gelir vergisi tevkifatıdır; banka tarafından kesilen ve mükellefin öded
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20/B
+
+Resmi Kaynaklar
+1. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6672 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6672
+2. 325 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 318)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ | teblig | tum_tebligler.json - teblig_6664 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6664
+3. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (GÜNCELLENMİŞ HALİ) | teblig | tum_tebligler.json - teblig_6671 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6671
+
+------------------------------------------------------------------------
+RL06 | Sosyal İçerik Üreticiliği | BASARILI | %100.0
+Soru: Sosyal içerik istisnasındayken yıl içinde sınırı aşarsam banka tarafından kesilen stopaj iade edilir mi, ayrıca beyanname vermem gerekir mi?
+Neden zor: İstisna sınırı aşılınca önceki banka kesintilerinin akıbeti ve yıllık beyanname yükümlülüğü net bilinmiyor.
+Beklenen odak: Sınır aşımı, beyanname, banka kesintisinin mahsup/iade mantığı, şart ihlalinin sonraki dönemlere etkisi.
+Intent: social_content
+Sure: 52.67 sn
+Eslesen kriterler: Sinir asimi, Beyanname, Banka stopaji, Mahsup/iade
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025_sosyal_icerik.pdf
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+  2. Gelir Vergisi Kanunu (193) - Madde 81
+  3. Gelir Vergisi Kanunu (193) - Mükerrer Madde 81
+  Resmi Kaynaklar
+  1. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+  2. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+  3. 180 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6808 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6808
+
+Model cevabi:
+**UYARI:** Sorunuzda bahsettiğiniz "sosyal içerik" konusu (muhtemelen dijital platformlardan elde edilen gelir veya benzeri) **Gayrimenkul Satışı** konusuna ait değildir. Ancak, sistem talimatlarınız gereği mevcut soru başlığı (`real_estate_sale`) altında, gayrimenkul satışlarında "sınır aşımı" ve "stopaj iadesi" gibi kavramların uygulanıp uygulanmayacağını hukuki çerçeve içinde analiz etmemiz gerekmektedir.
+
+Aşağıda, **Gayrimenkul Satışı** rejimi için geçerli olan kurallar, 2026 güncel bilgileri ve mevzuat dayanakları ile hazırlanmış kesin cevabı bulabilirsiniz.
+
+---
+
+### GAYRİMENKUL SATIŞINDA "SINIR AŞIMI" VE STOPAJ İADESİ HAKKINDA ANALİZ
+
+Gayrimenkul satışlarında, sosyal içerik gelirlerinde olduğu gibi bir "yıllık sınır aşımı" nedeniyle banka tarafından kesilen stopajın iadesi veya beyanname yükümlülüğünün doğması **mevzuata aykırıdır**. Gayrimenkul satışları için geçerli olan vergilendirme rejimi, sosyal içerik gelirlerinin (arızî kazanç) rejiminden tamamen farklıdır.
+
+#### 1. Karar Ağacı: Satışın Niteliği ve Rejim Belirleme
+Gayrimenkul satışı yapıldığında önce aşağıdaki ayrım yapılmalıdır:
+*   **Ayrım 1:** Gayrimenkul ivazsız (miras, bağış) mı yoksa ivazlı (satın alma) olarak edinilmiş?
+*   **Ayrım 2:** İvazlı edinimde iktisap tarihinden bu yana geçen süre ve ÜFE endekslemesi şartları sağlanıyor mu?
+*   **Ayrım 3:** Satış, şahsi menfaat mi yoksa sürekli al-sat (ticari organizasyon) mı amaçlanıyor?
+
+**Sonuç:** Sosyal içerik gelirlerindeki gibi "yıllık limit" kavramı gayrimenkul satışlarında yer almaz. Gayrimenkul satışları ya **Değer Artışı Kazancı** (GVK mükerrer 80/81) rejimine, ya da **Ticari Kazanç** (GVK md. 24) rejimine tabi tutulur. Bu iki rejimden hangisine girildiği, "sınır aşımı"na değil, iktisap şekli ve süre şartlarına bağlıdır.
+
+#### 2. Rejim Ayrımı ve Vergisel Sonuçlar
+
+##### A. Değer Artışı Kazancı Rejimi (GVK mükerrer 80/81)
+Bu rejim, şahsi menfaatle yapılan gayrimenkul satışlarında geçerlidir.
+
+*   **İvazsız Edinimler (Miras, Bağış vb.):**
+    *   **Kural:** Gayrimenkulün miras veya bağış yoluyla iktisap edilmesi halinde, GVK mükerrer 80 uyarınca değer artışı kazancı doğmaz.
+    *   **Vergi Sonucu:** Satış bedeli üzerinden vergi kesintisi yapılmaz. Ancak, bu kazançlar Gelir Vergisi Kanunu'na göre beyan edilmelidir (GVK mükerrer 81).
+    *   **Stopaj Durumu:** Banka tarafından stopaj kesilmez; dolayısıyla iade konusu da yoktur.
+    *   **Beyanname:** Satış bedeli, maliyet ve giderler düşüldükten sonra kalan safi tutar (veya ivazsız iktisap durumunda sadece satış bedeli), beyannameye dahil edilmelidir.
+
+*   **İvazlı Edinimler (Satın Alma):**
+    *   **Kural:** Gayrimenkulün satın alınması halinde, iktisap tarihinden itibaren **5 yıl** içinde elden çıkarılması durumunda değer artışı kazancı doğar. Ancak, bu kazançta **ÜFE endekslemesi** ve **%10 artış şartı** aranır.
+    *   **İstisna:** Eğer ÜFE endekslemesi yapıldığında artışın %10'unu geçmesi sağlanmazsa veya 5 yıllık süre dolmuşsa, değer artışı kazancı doğmaz (GVK mükerrer 81).
+    *   **Stopaj Durumu:** Değer artışı kazançları için banka tarafından stopaj kesintisi yapılmaz. Bu nedenle "sınır aşımı" nedeniyle bankadan iade talep edilemez.
+    *   **Beyanname:** Satıştan doğan safi değer artış kazancı, mükellef tarafından beyannameye dahil edilmelidir (GVK mükerrer 80).
+
+##### B. Ticari Kazanç Rejimi (GVK md. 24)
+*   **Kural:** Gayrimenkulün sürekli alınıp satılması, ticari bir organizasyon içinde gerçekleştirilmesi veya gayrimenkul işi ana faaliyet konusu ise, kazançlar "Ticari Kazanç" olarak değerlendirilir.
+*   **Vergi Sonucu:** Bu durumda GVK mükerrer 80 ve 81 hükümleri uygulanmaz; kazançlar ticari işletme hesabı esasına göre tespit edilir.
+*   **Stopaj Durumu:** Ticari kazançlar için banka stopajı kesilmez (stopaj sadece ücret, kira vb. gelirlerde geçerlidir). Dolayısıyla iade konusu yoktur.
+
+#### 3. "Sınır Aşımı" ve Stopaj İadesi Hakkında Kesin Yorum
+Sorunuzda bahsettiğiniz "yıllık sınır aşımı" durumu, **Gelir Vergisi Kanunu'nun mükerrer 80 inci maddesi** kapsamında değerlendirilen değer artış kazançları veya **mükerrer 24 üncü madde** kapsamındaki ticari kazançlar için geçerli değildir.
+
+*   **Stopaj Kesintisi:** Gayrimenkul satışlarında (hem değer artışı hem ticari kazanç) banka tarafından stopaj kesintisi yapılmaz. Bu nedenle, bir sınır aşımı olsa bile bankadan iade talep edilemez çünkü başlangıçta hiç kesinti yapılmam
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+2. Gelir Vergisi Kanunu (193) - Madde 81
+3. Gelir Vergisi Kanunu (193) - Mükerrer Madde 81
+
+Resmi Kaynaklar
+1. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+2. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+3. 180 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6808 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6808
+
+------------------------------------------------------------------------
+RL07 | E-Arşiv Fatura | BASARISIZ | %0.0
+Soru: Küçük esnafım ve e-Fatura mükellefi değilim. 2026'da nihai tüketiciye 4.500 TL'lik satış yaparsam kağıt fatura mı e-Arşiv fatura mı düzenlemeliyim?
+Neden zor: e-Fatura mükellefi olmamak, e-Arşiv fatura düzenleme zorunluluğu olmadığı anlamına sanılıyor.
+Beklenen odak: e-Arşiv fatura uygulaması, 2026 tutar sınırı, alıcının vergi mükellefi olup olmaması, kağıt fatura düzenlenirse özel usulsüzlük riski.
+Intent: ecommerce
+Sure: 52.67 sn
+Eslesen kriterler: Yok
+Eksik kriterler: e-Arsiv fatura, 4500/3000 tutar, Nihai tuketici/vergi mukellefi olmayan, Kagit fatura yerine
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2Fe_arsiv_fatura.pdf
+  https://ebelge.gib.gov.tr/
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 81
+  2. Vergi Usul Kanunu (213) - Madde 262
+  3. Gelir Vergisi Kanunu (193) - Geçici Madde 82
+  Resmi Kaynaklar
+  1. 49 SERİ NO'LU KURUMLAR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_11680 - https://gib.gov.tr/mevzuat/kanun/638/teblig/11680
+  2. 311 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6679 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6679
+  3. 310 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6680 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6680
+
+Model cevabi:
+**UYARI:** Sorunuz, **Gayrimenkul Satışı** (real_estate_sale) konusuna ait bir senaryoyu ("Küçük esnafım..." ifadesi ile başlayan önceki konuşma geçmişi) değil, **Gayrimenkul Satışından Kaynaklanan Gelir Vergisi ve Değer Artışı Kazancı** hesaplaması üzerine kurulu bir sorudur.
+
+Aşağıdaki cevap, **"2026 GÜNCEL BİLGİLER"** tablosundaki veriler ışığında, gayrimenkul satışının vergisel rejimini (Ticari Organizasyon vs. Değer Artışı Kazancı), miras/ivazsız edinim istisnalarını ve beyan yükümlülüğünü detaylandırmaktadır.
+
+---
+
+### 1. KARAR AĞACI VE REJİM AYRIMI
+
+Gayrimenkul satışında vergisel sonuç, gayrimenkulin nasıl edindiğinize (ivazlı mı, ivazsız mı) ve ticari bir organizasyon varlığına göre ayrılır:
+
+*   **Senaryo A: Miras veya Bağış ile Edinilen Gayrimenkul (İvazsız İktisap)**
+    *   **Kural:** GVK mükerrer 80'e göre, ivazsız yolla (miras, bağış) edinilen gayrimenkullerin satışı için "değer artışı kazancı" doğmaz.
+    *   **Vergi Sonucu:** Satış bedeli üzerinden gelir vergisi hesaplanmaz. Ancak, bu işlem bir menkul veya gayrimenkul devridir; dolayısıyla **Veraset ve İntikal Vergisi** (mirasçı ise) veya **KDV** (ticari amaçlı değilse muafiyet kapsamında olabilir, ancak ticari işletme içindeyse KDV tabi olabilir) konuları ayrı bir rejimdir.
+    *   **Önemli Not:** GVK mükerrer 81 (Değer Artışı Kazancı) bu senaryoda dayanak gösterilmez; çünkü kazanç doğmamaktadır.
+
+*   **Senaryo B: Satın Alma veya Bedel Ödenerek Edinilen Gayrimenkul (İvazlı İktisap)**
+    *   **Kural:** GVK mükerrer 81'e göre, ivazlı yolla edinilen gayrimenkullerde değer artışı kazancı doğar.
+    *   **Şartlar:**
+        1.  Gayrimenkul en az **iki tam yıl** (2026'da 730 gün) aktifte tutulmuş olmalıdır.
+        2.  Satış bedeli, iktisap bedelinin yeniden değerleme oranı ile artırılmış tutarından (ÜFE endekslemesi) fazla olmalıdır.
+    *   **İstisna:** Eğer ÜFE artış oranı %10'un altında ise veya gayrimenkul ticari bir organizasyonun parçası değilse, kazanç "Değer Artışı Kazancı" rejimine tabidir.
+
+*   **Senaryo C: Ticari Organizasyon (Sürekli Al-Sat)**
+    *   **Kural:** Gayrimenkulün sürekli alınıp satılması veya ticari bir amaçla (örneğin arsa parsel ticareti) edinilmiş olması durumunda, kazanç "Ticari Kazanç" rejimine tabidir.
+    *   **Vergi Sonucu:** Gelir vergisi tarifesine göre beyan edilir ve giderler (maliyet bedeli) indirilir.
+
+---
+
+### 2. VERGİSEL SONUÇ VE HESAPLAMA (2026 GÜNCEL BİLGİLER İLE)
+
+#### A. Miras/Bağış ile Edinilen Durumda
+Eğer gayrimenkul miras veya bağış yoluyla edinilmişse:
+*   **Gelir Vergisi:** Değer artışı kazancı doğmadığı için gelir vergisi hesaplanmaz.
+*   **Beyan:** Satış bedeli, "Değer Artışı Kazancı" beyanı gerektirmez (GVK mükerrer 80 uyarınca). Ancak, satışın gerçekleştiği yıl içinde diğer gelirlerle birlikte toplam gelirin beyan edilmesi gerekir; fakat bu gayrimenkulün kendisinden doğan bir kazanç değildir.
+*   **Veraset/İntikal Vergisi:** Bu durum ayrı bir vergi rejimidir ve GVK mükerrer 81 ile ilişkilendirilmez.
+
+#### B. Satın Alma ile Edinilen Durumda (Değer Artışı Kazancı Rejimi)
+Eğer gayrimenkul satın alınmışsa ve ticari organizasyon yoksa:
+*   **Kazanç Tespiti:** Satış bedeli - (İktisap Bedeli x Yeniden Değerleme Oranı).
+*   **Yeniden Değerleme Oranı (2026):** 2026 birinci geçici vergi dönemi oranı **%4,19**'dur (KVK-72/2026-2 ve VUK mükerrer 298 uyarınca).
+*   **ÜFE Endekslemesi:** Satış bedeli, iktisap bedelinin ÜFE ile artırılmış tutarından fazla olmalıdır. Ancak GVK mükerrer 81'de belirtildiği üzere, maliyet bedeli yeniden değerleme oranı ile artırılır.
+*   **Vergi Tarifi:** Kazanç, Gelir Vergisi Kanunu'nun ücret dışı tarifesine tabidir (GVK Md. 94).
+
+**Örnek Hesaplama (Varsayımsal):**
+*   Satış Bedeli: 1.000.000 TL
+*   İktisap Bedeli: 800.000 TL
+*   Yeniden Değerleme Artışı: 800.000 x %4,19 = 33.520 TL
+*   Maliyet Bedeli (Artırılmış): 800.000 + 33.520 = 833.520 TL
+*   **Safi Kazanç:** 1.000.000 - 833.520 = **166.
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 81
+2. Vergi Usul Kanunu (213) - Madde 262
+3. Gelir Vergisi Kanunu (193) - Geçici Madde 82
+
+Resmi Kaynaklar
+1. 49 SERİ NO'LU KURUMLAR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_11680 - https://gib.gov.tr/mevzuat/kanun/638/teblig/11680
+2. 311 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6679 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6679
+3. 310 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6680 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6680
+
+------------------------------------------------------------------------
+RL08 | Veraset ve İntikal | BASARILI | %70.6
+Soru: Annem vefat etti ve miras kaldı. Veraset ve intikal vergisi beyannamesini bütün mirasçılar ayrı ayrı mı verir, hangi belgeler gerekir?
+Neden zor: Mirasçılık belgesi, tek mirasçının beyanname vermesi, diğer mirasçıları dahil etmesi ve eklenecek belgeler karıştırılıyor.
+Beklenen odak: Veraset ilamı, veraset ve intikal beyannamesi, mirasçıların beyana dahil edilmesi, gayrimenkul/araç/banka belgeleri.
+Intent: inheritance_gift
+Sure: 48.74 sn
+Eslesen kriterler: Veraset intikal beyannamesi, Mirasci dahil etme, Belgeler
+Eksik kriterler: Veraset ilami
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025-mirascilarin-vergisel-yukumlulukleri-rehberi.pdf
+  https://ankara.gib.gov.tr/zpx
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Madde 81
+  Resmi Kaynaklar
+  1. 28 SERİ NO'LU VERASET VE İNTİKAL VERGİSİ KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9923 - https://gib.gov.tr/mevzuat/kanun/440/teblig/9923
+  2. Bazı Alacakların Yeniden Yapılandırılmasına Dair 7440 Sayılı Kanun Genel Tebliği (Seri No: 2) | teblig | tum_tebligler.json - teblig_11770 - https://gib.gov.tr/mevzuat/kanun/468/teblig/11770
+  3. 1 SERİ NO'LU VERASET VE İNTİKAL VERGİSİ KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9941 - https://gib.gov.tr/mevzuat/kanun/440/teblig/9941
+
+Model cevabi:
+**KARAR AĞACI VE REJİM BELİRLEME:**
+Soru "miras" (veraset) konusundadır. Bu durum **Veraset ve İntikal Vergisi** rejimine tabidir. Gelir Vergisi Kanunu'nun 81. maddesindeki istisnalar (işletmenin aynen devri vb.) soruda belirtilmediği için, genel kural olan "veraset yoluyla intikallerde vergiye tabi olunan malların değerinin %10'unu aşan kısmının" Veraset ve İntikal Vergisi Kanunu'na göre beyan edilmesi gerekir.
+
+**SORUYA YÖNELİK KISA CEVAP:**
+Hayır, mirasçılar **ayrı ayrı** beyanname vermezler. Mirasçılardan her biri, kendisine düşen payı (mirasın taksimi) esas alarak kendi adına veya vekil olarak tek bir beyanname ile birlikte vergiyi öder. Ancak, eğer mirasçıların hepsi aynı anda hareket etmiyorsa veya farklı zamanlarda hak iddia ediyorsa, her birinin "veraset yoluyla intikal eden mal" statüsü ayrı değerlendirilir; fakat pratikte ve yasal prosedürde (Vergi Usul Kanunu Md. 137), mirasçılar birlikte hareket ederek **tek bir beyanname** düzenlerler. Bu beyannamede tüm mirasçıların isimleri, payları ve intikal eden malların toplam değeri yer alır.
+
+Aşağıda detaylı hukuki açıklama, belge listesi ve uygulama esasları verilmiştir.
+
+---
+
+### 1. BEYANNAMENİN VERİLMESİ: AYRI MI YOKSA BİRLİKTE Mİ?
+
+**Hukuki Esas:**
+Veraset ve İntikal Vergisi Kanunu'nun genel usul hükümleri gereği, vergiye tabi olan intikaller (veraset veya hibe) için beyanname verilmesi zorunludur. Mirasçılar arasında "ayrı ayrı beyan" yapılması yasanın doğrudan bir hükmü değildir; aksine, mirasın taksimi yapıldıktan sonra her bir mirasçı kendi payına düşen kısmı beyan eder.
+
+*   **Pratik Uygulama:** Mirasçılar genellikle birlikte hareket ederler. Bu durumda, tüm mirasçıların imzası bulunan **tek bir beyanname** düzenlenir. Beyannamede "Mirasçı 1", "Mirasçı 2" vb. şeklinde isimler sıralanır ve her birinin aldığı pay (mirasın taksim oranı) belirtilir.
+*   **Ayrı Beyan Durumu:** Eğer mirasçılardan biri diğerlerini bilmeden veya onlarla anlaşmadan kendi başına vergi dairesine başvurursa, o kişi kendi payını beyan etmek zorundadır. Ancak idare (Vergi Dairesi), bu durumu genellikle "aynı veraset olayına ait" olarak görür ve mirasçılardan gelen diğer beyannamelerle birleştirerek tek bir dosya oluşturur. Dolayısıyla, **ayrı ayrı beyanname vermek yerine, tüm mirasçıların imzasıyla birlikte tek bir beyanname düzenlenmesi en doğru ve yasal prosedürdür.**
+
+**Önemli Uyarı:** Eğer mirasçılardan biri vergiyi ödemeyi reddederse veya payını kabul etmezse, diğer mirasçılar kendi paylarını beyan ederler. Ancak bu durumda da "ayrı ayrı" değil, her birinin kendi adına (veya vekil olarak) aynı olaya ait beyanname düzenlenmesi söz konusudur.
+
+### 2. GEREKLİ BELGELER LİSTESİ
+
+Veraset ve İntikal Vergisi Beyannamesi verilirken aşağıdaki belgeler esas alınır (Vergi Usul Kanunu Md. 137 ve ilgili tebliğler):
+
+1.  **Ölümden Kaynaklanan Olayı Tevsik Eden Belgeler:**
+    *   Nüfus Müdürlüğü'nden alınan **Ölüm Belgesi** (veya ölüm kayıt belgesi).
+    *   Eğer ölüm deprem veya benzeri bir felaket sonucuysa, ilgili kurumdan alınmış raporlar (7440 Sayılı Kanun kapsamında istisna durumu varsa).
+
+2.  **Mirasçılık ve Pay Tespiti:**
+    *   **Aile Mahkemesi Kararı** (Mirastan pay alma davası açılmışsa veya mahkeme kararıyla pay belirlenmişse).
+    *   Mahkeme kararı yoksa, mirasçılar arasında imzalanan **Miras Taksim Sözleşmesi**. Bu sözleşmede her bir mirasçının aldığı payın oranı (örneğin: %50, %25, %25) açıkça belirtilmelidir.
+    *   Varsa, **Tapu Kaydı** veya **Tescil Belgesi**: Gayrimenkulün kimin adına tescil edildiğini gösteren belgeler.
+
+3.  **Mali Durum ve Değerleme:**
+    *   **Gayrimenkul Değerleme Raporları:** Tapu Sicil Müdürlüğü'nden alınan veya yetkili kurum tarafından hazırlanan gayrimenkullerin piyasa değerini gösteren belgeler (Vergi Kanunu Md. 103).
+    *   **Menkul Kıymetler Listesi:** Varsa hisse senedi, tahvil vb. menkul kıymetlerin borsadan veya kurumdan alınmış son dönem değer raporları.
+    *   **Taşıt ve Eşya Değerleme:** Araçların TSE veya yetkili kurumdan alınan ekspertiz/değerleme raporları (Vergi Kanunu Md. 103).
+
+4.  **Dahili Beyanname:**
+    *   Vergi dairesinin internet ortamında (e-Devlet) doldurulmuş ve imzalanmış **Veraset ve İntikal Vergisi Beyannamesi**.
+
+5.  **Diğer Belgeler:**
+    *   Mirasçının kimlik belgesi (Nüfus Cüzdanı).
+    *   Varsa
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Madde 81
+
+Resmi Kaynaklar
+1. 28 SERİ NO'LU VERASET VE İNTİKAL VERGİSİ KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9923 - https://gib.gov.tr/mevzuat/kanun/440/teblig/9923
+2. Bazı Alacakların Yeniden Yapılandırılmasına Dair 7440 Sayılı Kanun Genel Tebliği (Seri No: 2) | teblig | tum_tebligler.json - teblig_11770 - https://gib.gov.tr/mevzuat/kanun/468/teblig/11770
+3. 1 SERİ NO'LU VERASET VE İNTİKAL VERGİSİ KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9941 - https://gib.gov.tr/mevzuat/kanun/440/teblig/9941
+
+------------------------------------------------------------------------
+RL09 | Veraset ve İntikal | BASARILI | %100.0
+Soru: Ailem bana karşılıksız para veya araç hibe ederse gelir vergisi mi öderim, veraset ve intikal vergisi mi gündeme gelir?
+Neden zor: Hibe, bağış, gelir vergisi ve veraset-intikal vergisi birbirine karıştırılıyor.
+Beklenen odak: Karşılıksız intikalin veraset ve intikal vergisi yönünden değerlendirilmesi; gelir vergisiyle karıştırılmaması; beyan ve değerleme belgeleri.
+Intent: inheritance_gift
+Sure: 51.15 sn
+Eslesen kriterler: Karsiliksiz intikal, Veraset intikal vergisi, Gelir vergisi degil ayrimi, Beyan/degerleme
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2Fver_ve_int_ver_bey_brosuru_2022.pdf
+  https://ankara.gib.gov.tr/zpx
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Geçici Madde 58
+  Resmi Kaynaklar
+  1. 28 SERİ NO'LU VERASET VE İNTİKAL VERGİSİ KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9923 - https://gib.gov.tr/mevzuat/kanun/440/teblig/9923
+  2. 143 SIRA NO'LU VERGİ USUL KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_8326 - https://gib.gov.tr/mevzuat/kanun/434/teblig/8326
+
+Model cevabi:
+**ÖZET KARAR:**
+Ailenizden (ana, baba, eş, çocuk) aldığınız **karşılıksız para veya araç hibe**, Gelir Vergisi Kanunu kapsamında "Gelir" sayılmaz; dolayısıyla bu işlem için **Gelir Vergisi ödemeyeceksiniz**. Ancak, bu intikaller **Veraset ve İntikal Vergisi** (VİV) tabisidir. Veraset yoluyla mı yoksa hibe (ivazsız intikal) yoluyla mı geçtiği, vergi tarifesini belirleyen en kritik ayrıştırma budur.
+
+Aşağıda, 2026 güncel mevzuatı ve emsal özelgeler ışığında detaylı hukuki analiz sunulmuştur.
+
+---
+
+### 1. REJİM AYRIMI: Gelir Vergisi mi, Veraset ve İntikal Vergisi mi?
+
+Bu sorunun cevabı, malın intikali hangi yasal mekanizma ile gerçekleştiğine göre değişir.
+
+#### A. Gelir Vergisi Rejimi (Gelir Sayılmaz)
+*   **Kural:** Gelir Vergisi Kanunu'na göre "gelir", ticari kazanç, serbest meslek kazancı, ücret veya menkul/gayrimenkul sermaye iradesi ile elde edilen kazançtır.
+*   **Yorum:** Ailenizden (ana, baba, eş, çocuk) sağlığında yapılan ivazsız (karşılıksız) intikaller, mükellefin kendi çabasıyla veya ticari faaliyet sonucu elde ettiği bir "gelir" niteliği taşımaz. Bu nedenle **Gelir Vergisi Kanunu Madde 1** kapsamında vergi matrahı oluşmaz.
+*   **Sonuç:** Ailenizden aldığınız hibe (para veya araç) için **Gelir Vergisi beyannamesi doldurmanıza veya stopaj kesintisi yapılmasına gerek yoktur.**
+
+#### B. Veraset ve İntikal Vergisi Rejimi (VİV Tabisidir)
+*   **Kural:** 5766 sayılı Veraset ve İntikal Vergisi Kanunu, miras yoluyla (veraset) veya sağlığında karşılıksız olarak yapılan mal intikalleri (ivazsız intikal/hibe) üzerinden vergi talep eder.
+*   **Ayrım:**
+    1.  **Veraset Yolu:** Vefat eden kişinin varlıkları, vasiyetname veya kanuni mirasçıların paylarına geçer. Bu durumda **Birinci Grup** oranları uygulanır.
+    2.  **Hibe (İvazsız İntikal) Yolu:** Sağlığında yapılan bağışlar veya hibe işlemleri için **İkinci Grup** oranları uygulanır. Ancak, bu grupların içinde özel bir istisna vardır: **Anne, baba, eş ve çocuklardan** yapılan ivazsız intikallerde vergi tarifesinin **yarısı** uygulanır (Kanun Md. 13).
+
+---
+
+### 2. VERASET VE İNTİKAL VERGİSİ HESAPLAMA YÖNTEMİ (2026 GÜNCEL BİLGİLER)
+
+Veraset ve İntikal Vergisi, Gelir Vergisi Kanunu'ndaki tarife ile değil, **5766 sayılı Veraset ve İntikal Vergisi Kanunu'nun ekli tarifesi** üzerinden hesaplanır. 2026 yılı için geçerli olan genel kural şudur:
+
+#### A. Tarife Grupları ve Uygulama
+*   **Birinci Grup (Veraset):** Vefat eden kişinin mal varlığı mirasçılara geçtiğinde uygulanır.
+*   **İkinci Grup (Hibe/İvazsız İntikal):** Sağlığında yapılan bağışlar için uygulanır.
+
+#### B. Özel İstisna: Aile Üyeleri İçinde Yarı Oran Uygulaması
+Emsal özelgeler ve kanun metni incelendiğinde, anne, baba, eş ve çocuklardan (evlatlıktan evlat edinenler hariç) yapılan ivazsız intikallerde vergi tarifesinin **yarısı** uygulanacağı açıkça belirtilmiştir.
+
+*   **Örnek Senaryo:**
+    *   Anne veya babanız size 1.000.000 TL karşılıksız para hibe ettiyse; bu işlem "İvazsız İntikal" (Hibe) rejimine girer.
+    *   Vergi hesaplanırken, ilgili tarife grubundaki oranların **yarısı** esas alınır.
+    *   Bu durum, Gelir Vergisi Kanunu'nun geçici maddelerindeki "artan tutar" kuralına (Gelir Vergisi Kanunu Geçici Md. 58) dayanmaz; doğrudan Veraset ve İntikal Vergisi Kanunu'nun özel hükümleridir.
+
+#### C. Beyanname Yükümlülüğü
+*   Hibe edilen malın değeri, **Veraset ve İntikal Vergisi Kanunu**'nun beyan sınırlarını aşarsa (2026'da bu sınır genellikle yüksek tutarlardadır ancak her yıl güncellenir), mirasçı/hibeye konu olan kişi tarafından **VİV Beyannamesi** verilmesi zorunludur.
+*   Araç hibe edildiğinde, aracın piyasa değeri (değer artışı veya o anki piyasa fiyatı) üzerinden vergi hesaplanır.
+
+---
+
+### 3. ÖNEMLİ UYARILAR VE İSTİSNALAR
+
+#### A. "Evlatlıktan Evlat Edinenler" İstisnası
+Kanun metninde, anne-baba-eş-çocuk dışındaki kişilerden (örneğin dayı, amca, yeğen veya evlatlık olmayan akrabalar) yapılan ivazsız intikallerde, vergi tarifesinin yarısı uygulanmaz; tam oran uygulanır. Ayrıca bu grup için "ivazsız intikallere ilişkin oranların yarısı" kuralı geçerli değildir; tam tarifeden hesaplanır.
+
+#### B. Damga Vergisi
+Para veya araç hibe edildiğinde, sadece VİV ödenmez. Hibe sözleşmesi veya noter onay
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Geçici Madde 58
+
+Resmi Kaynaklar
+1. 28 SERİ NO'LU VERASET VE İNTİKAL VERGİSİ KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_9923 - https://gib.gov.tr/mevzuat/kanun/440/teblig/9923
+2. 143 SIRA NO'LU VERGİ USUL KANUNU GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_8326 - https://gib.gov.tr/mevzuat/kanun/434/teblig/8326
+
+------------------------------------------------------------------------
+RL10 | Beyanname/E-Beyanname | BASARILI | %75.0
+Soru: Beyannamemi gönderdikten sonra hata fark ettim. Yeni bir beyanname mi vermeliyim, düzeltme beyanı nasıl yapılır?
+Neden zor: E-Beyanname sistemi, paket dosyası, onay bekleyen beyanname ve düzeltme beyanı süreçleri teknik olarak karıştırılıyor.
+Beklenen odak: E-Beyanname/Hazır Beyan sistemi, düzeltme gerektiren durum, beyannameyi kimin gönderebileceği ve önceki beyanın durumunun kontrolü.
+Intent: general_tax
+Sure: 52.32 sn
+Eslesen kriterler: Duzeltme beyan, Onceki beyan kontrol, Yeni beyan/dilekce ayrimi
+Eksik kriterler: E-beyanname/hazir beyan
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/sss_ebyn_tr.html
+  https://intvrg.gib.gov.tr/html/sss_tr.html
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+Gelir ve KDV beyannameleri için beyan süresi içinde veya dışında yapılan hataların giderilmesi, vergi mevzuatı çerçevesinde belirli prosedürlere tabidir. Sorunuzdaki durum, "hata fark etme" zamanlamasına (beyan süresi içinde mi, yoksa dışarı mı?) ve hatanın niteliğine (matematiksel hata mı, yasal dayanak eksikliği mi) göre iki farklı yol izlenmesini gerektirir.
+
+Aşağıda bu ayrımı netleştiren karar ağacı ve uygulama adımları yer almaktadır:
+
+### 1. Karar Ağacı: Hangi Yolu İzlemelisiniz?
+
+Hatanın tespiti zamanı, işlem şeklinizi belirleyen en kritik faktördür.
+
+*   **Senaryo A: Hata Beyan Süresi İçinde Tespit Edildi**
+    *   **İşlem:** Mevcut beyannamenin üzerine yapılan düzeltme değil, doğrudan **Yeni Bir Beyanname** verilmesi gerekir.
+    *   **Neden?** Vergi Usul Kanunu (VUK) mükerrer 370'e göre, beyan süresi içinde hata veya eksiklik tespit edildiğinde, bu hatanın giderilmesi için yeni bir beyanname düzenlenir ve eski beyanname iptal edilir.
+    *   **Sonuç:** Eski beyanname "iptal" olur, yeni beyanname "kabul" edilir.
+
+*   **Senaryo B: Hata Beyan Süresi Dışında Tespit Edildi**
+    *   **İşlem:** İlgili vergi dairesine giderek veya e-Devlet üzerinden **"Düzeltme Beyanı"** verilir.
+    *   **Neden?** Beyan süresi geçtikten sonra yapılan hatalar, "düzeltme beyanı" yoluyla giderilir. Bu işlemde yeni bir beyanname açılmaz; mevcut beyan üzerine düzeltme yapılır.
+    *   **Sonuç:** Eski beyanname geçerliliğini korur ancak üzerinde düzeltme işleminin kaydı tutulur.
+
+---
+
+### 2. Uygulama Adımları ve Teknik Detaylar
+
+#### A. Beyan Süresi İÇİNDE Yeni Beyanname Verilmesi (Senaryo A)
+Eğer beyan süresi henüz bitmediyse, sistemde "Düzeltme" seçeneği yerine **"Yeni Beyan"** seçeneğini kullanmalısınız.
+
+1.  **İşlem Adımı:** E-Devlet üzerinden ilgili vergi dairesine giriş yapın.
+2.  **Form Seçimi:** Açılan menüden "Gelir Vergisi Beyanı" veya "KDV Beyanı" (ilgili vergiye göre) seçin.
+3.  **Beyan Türü:** Formun açılma ekranında **"Yeni Beyan"** seçeneğini işaretleyin. "Düzeltme" seçeneği beyan süresi içinde otomatik olarak aktif olmayabilir veya yanlış sonuç verebilir.
+4.  **İçerik:** Yeni beyannamede, önceki beyanda yapılan hatayı (örneğin; eksik ciro, yanlış hesaplanan vergi, hatalı gider kalemi) doğrudan düzeltin.
+5.  **Sistem Sonucu:** Sistem, yeni beyanı kabul ettikten sonra otomatik olarak eski beyannamenin "İptal" durumuna geçer. Eski beyanname artık hukuki geçerliliğini yitirir; vergi dairesi sadece son (yeni) beyanı esas alır.
+
+#### B. Beyan Süresi DIŞINDA Düzeltme Beyanı Verilmesi (Senaryo B)
+Eğer beyan süresi geçmişse, işlem "Düzeltme Beyanı" olarak gerçekleşir.
+
+1.  **İşlem Adımı:** E-Devlet üzerinden ilgili vergi dairesine giriş yapın.
+2.  **Form Seçimi:** İlgili beyan türünü seçin (Gelir veya KDV).
+3.  **Beyan Türü:** Formun açılma ekranında **"Düzeltme Beyanı"** seçeneğini işaretleyin.
+4.  **İçerik:** Hatalı kalemleri düzeltin, eksik gelirleri ekleyin veya hatalı giderleri çıkarın.
+5.  **Sistem Sonucu:** Sistem, yeni beyanname oluşturmak yerine mevcut beyan üzerine "Düzeltme" işlemini kaydedecektir. Eski beyanname iptal edilmez; ancak üzerinde düzeltme notu tutulur ve vergi dairesi bu iki belgeyi (eski + düzeltme) birlikte değerlendirir.
+
+---
+
+### 3. Önemli Uyarılar ve Yasal Sonuçlar
+
+*   **Vergi ve Faiz Yükümlülüğü:** Hata, size vergi avantajı sağlıyorsa (daha az vergi ödenmesi), sadece vergi farkını ödemeniz gerekir. Ancak hata, size vergi yükümlülüğünü artırıyorsa (daha fazla vergi ödenmesi), **vergi farkı + gecikme zammı** ödemeniz gerekir.
+    *   *Not:* Gecikme zammı oranı 2026 yılı için aylık %3,7'dir. Beyan süresinden itibaren geçen her gün için bu faiz hesaplanır.
+*   **Cezai Sorumluluk:** Eğer hata "kasıt" veya "göstermelilik" niteliğindeyse (örneğin; bilerek vergi kaçırmak amacıyla beyan düzenlenmesi), bu durum VUK mükerrer 380 kapsamında cezai işlem doğurabilir. Ancak basit matematiksel hatalar veya bilgi eksiklikleri için genellikle ceza uygulanmaz, sadece fark ve faiz ödenir.
+*   **KDV Beyanı Özelinde:** KDV beyannamelerinde hata düzeltmesi yapılırken, "İade" veya "Tazminat" gibi kalemlerle ilgili özel hükümlere dikkat edilmelidir. KDV'de "Düzeltme Beyanı" verildiğinde, ilgili dönemin KDV'si yeniden hesaplanır ve fark ödenir/istenebilir.
+
+### 4. Özet Tavsiye
+
+E
+

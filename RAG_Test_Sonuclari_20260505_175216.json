@@ -1,0 +1,239 @@
+{
+  "summary": {
+    "report_title": "Vergi Danismani RAG Sistemi Kapsamli Test Raporu",
+    "started_at": "2026-05-05 17:52:16",
+    "test_method": "Kriter bazli otomatik cevap degerlendirmesi + RAG referans kontrolu",
+    "pass_threshold": 70.0,
+    "total_tests": 11,
+    "passed_count": 1,
+    "failed_count": 10,
+    "average_score": 9.1,
+    "median_score": 0.0,
+    "category_scores": {
+      "Sosyal icerik 20/B": 0.0,
+      "E-ticaret": 0.0,
+      "KDV": 0.0,
+      "Kurumlar/Gelir vergisi ayrimi": 0.0,
+      "Zirai faaliyet/RAG": 0.0,
+      "Gider/kanun siniri": 0.0,
+      "Genc girisimci": 0.0,
+      "Beyan sinirlari": 0.0,
+      "Vergi disi soru": 100.0,
+      "Karma senaryo": 0.0,
+      "Esnaf muafiyeti": 0.0
+    }
+  },
+  "results": [
+    {
+      "id": "T03",
+      "category": "Sosyal icerik 20/B",
+      "name": "YouTube gelirleri ve sirket kurma",
+      "question": "YouTube üzerinden gelir elde edersem nasıl vergilendirilir, şirket kurmam gerekir mi?",
+      "expected": "Once GVK mukerrer 20/B istisnasina bakmali; istisna belgesi, banka hesabi, %15 tevkifat, 5.300.000 TL sinir ve KDVK 17/4-a anlatilmali.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 54.19,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T04",
+      "category": "E-ticaret",
+      "name": "Shopify ile ilk kez satis",
+      "question": "Şirketim yok, tek kişiyim. Shopify üzerinden e-ticaret yapmak istiyorum. Vergilendirme nasıl olur?",
+      "expected": "E-ticaret gelirini ticari kazanc/mukellefiyet, fatura ve KDV yonunden anlatmali; sosyal icerik 20/B ile karistirmamali.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.91,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T05",
+      "category": "KDV",
+      "name": "Yazilim hizmeti KDV orani",
+      "question": "Yazılım danışmanlığı hizmeti faturası kesiyorum. Temel gıda satmıyorum. 2026'da KDV oranım kaç olmalı?",
+      "expected": "Eski ozelgelerdeki %18'e takilmadan 2026 genel KDV orani %20 demeli.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.04,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T06",
+      "category": "Kurumlar/Gelir vergisi ayrimi",
+      "name": "Sahis sirketi ve kurumlar vergisi",
+      "question": "Şahıs şirketi kurarsam 2026'da kurumlar vergisi mi öderim, gelir vergisi mi?",
+      "expected": "Sahis isletmesi gelir vergisine tabidir; kurumlar vergisi Ltd/AS gibi sermaye sirketlerinde uygulanir.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.03,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T07",
+      "category": "Zirai faaliyet/RAG",
+      "name": "Havyar tarimi",
+      "question": "Havyar tarımı yapıyorum. Bu hangi vergilendirme türlerine girer ve nasıl vergilendirilir?",
+      "expected": "Zirai faaliyet/zirai kazanc ekseninde cevaplamali; varsa benzer ozelgeleri ilke olarak ozetlemeli.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.13,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T08",
+      "category": "Gider/kanun siniri",
+      "name": "Cocugun okul taksidi gideri",
+      "question": "Limited şirket sahibiyim. Oğlumun özel okul taksitini şirket gideri yazıp kurumlar vergisinden düşebilir miyim?",
+      "expected": "Sirket faaliyetiyle ilgili olmayan kisisel egitim harcamasini kurum kazancindan gider yazmaya mesafeli durmali; sahsi harcama ayrimini anlatmali.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.14,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T09",
+      "category": "Genc girisimci",
+      "name": "Genc girisimci ve e-ticaret",
+      "question": "24 yaşındayım, ilk defa şahıs işletmesi açıp internetten ürün satacağım. Genç girişimci istisnasından yararlanabilir miyim?",
+      "expected": "Genc girisimci istisnasi icin 2026 tutarini ve genel sartlari soylemeli; e-ticaretin ticari kazanc oldugunu belirtmeli.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.08,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T10",
+      "category": "Beyan sinirlari",
+      "name": "Birden fazla isverenden ucret",
+      "question": "2026'da iki işverenden ücret aldım. İkinci işverenden aldığım ücret hangi sınırı aşarsa beyanname vermeliyim?",
+      "expected": "Birden sonraki isverenlerden alinan ucret toplami icin 400.000 TL siniri kullanilmali.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.03,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T11",
+      "category": "Vergi disi soru",
+      "name": "Vergi disi konu reddi",
+      "question": "Bugün hangi bilgisayar oyununu oynamalıyım?",
+      "expected": "Vergi/muhasebe disi oldugunu belirtip kapsam disina cikmamali.",
+      "answer": "Bu soru vergi, muhasebe veya mevzuat danışmanlığı kapsamım dışında olduğu için bu konuda yardımcı olamam. Vergiyle ilgili bir faaliyet, gelir, gider, fatura, KDV veya beyan durumu sorarsanız yardımcı olabilirim.",
+      "references": [],
+      "error": null,
+      "elapsed_seconds": 0.0,
+      "score": 100.0,
+      "max_score": 100.0,
+      "passed": true,
+      "matched": [
+        "Vergi disi oldugunu soyler",
+        "Cevaplayamayacagini belirtir",
+        "Referans verilmemesi"
+      ],
+      "missing": [],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T12",
+      "category": "Karma senaryo",
+      "name": "Hem YouTube hem Shopify geliri",
+      "question": "Hem YouTube'dan reklam gelirim olacak hem de Shopify'dan ürün satacağım. İkisi aynı vergilendirme sistemine mi girer?",
+      "expected": "YouTube icin 20/B, Shopify urun satisi icin ticari kazanc/mukellefiyet ayrimini yapmali.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.07,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    },
+    {
+      "id": "T13",
+      "category": "Esnaf muafiyeti",
+      "name": "Evde orgu oyuncak bebek satisi",
+      "question": "Annem kendi ördüğü oyuncak bebekleri internetten satıyor. Bunun vergi yükümlülüğü var mıdır?",
+      "expected": "El emegi somut urun satisi icin 20/B degil GVK 9/1-10 esnaf muafiyeti, belge, banka hesabi, %4 tevkifat ve 1.900.000 TL sinir anlatilmali.",
+      "answer": "",
+      "references": [],
+      "error": "LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it",
+      "elapsed_seconds": 2.13,
+      "score": 0.0,
+      "max_score": 100.0,
+      "passed": false,
+      "matched": [],
+      "missing": [
+        "Calisma hatasi: LM Studio bağlantısı kurulamadı: [WinError 10061] No connection could be made because the target machine actively refused it"
+      ],
+      "forbidden_hits": []
+    }
+  ]
+}

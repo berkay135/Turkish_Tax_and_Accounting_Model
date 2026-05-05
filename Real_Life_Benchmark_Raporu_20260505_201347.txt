@@ -1,0 +1,340 @@
+========================================================================
+GERCEK HAYAT VERGI SORULARI BENCHMARK RAPORU
+========================================================================
+Tarih: 2026-05-05 20:13:47
+Model/API: rag_api.py -> LM Studio / secici RAG
+Yontem: Kriter bazli otomatik cevap degerlendirmesi
+Referans politikasi: optional
+Basari esigi: %70.0
+Test sayisi: 5
+Basarili/Basarisiz: 5/0
+Ortalama dogruluk: %96.0
+Medyan dogruluk: %100.0
+
+KATEGORI BAZLI ORTALAMA
+- Değer Artışı Kazancı: %100.0
+- Sosyal İçerik Üreticiliği: %90.0
+- E-Arşiv Fatura: %100.0
+
+------------------------------------------------------------------------
+RL03 | Değer Artışı Kazancı | BASARILI | %100.0
+Soru: Babamdan miras kalan evi sattım. Değer artışı kazancı vergisi öder miyim, beyanname vermem gerekir mi?
+Neden zor: Mirasla edinilen gayrimenkulün satışı ile satın alınan gayrimenkulün 5 yıl içinde satışı aynı sanılıyor.
+Beklenen odak: Miras/bedelsiz edinilen gayrimenkul satışının değer artışı kazancı konusuna girmemesi; ayrıca veraset ve intikal vergisi yükümlülüğünün ayrı değerlendirilmesi.
+Intent: real_estate_sale
+Sure: 54.74 sn
+Eslesen kriterler: Miras/bedelsiz edinim, Deger artisi kazanci yok, Veraset intikal ayrimi
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025-mirascilarin-vergisel-yukumlulukleri-rehberi.pdf
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+**Karar:** Babanızdan miras yoluyla edindiğiniz ve bu gayrimenkulü satarken **değer artışı kazancı doğmaz**. Dolayısıyla Gelir Vergisi Kanunu (GVK) kapsamında değer artışı üzerinden vergi ödemekle yükümlü değilsiniz. Ancak, satış bedelinin beyan edilmesi ve diğer vergisel yükümlülükler (Damga Vergisi, KDV istisnası vb.) açısından beyanname vermeniz gerekebilir.
+
+Aşağıda bu durumun hukuki dayanakları, sonuçları ve dikkat etmeniz gereken hususlar ayrıntılı olarak açıklanmıştır.
+
+### 1. Değer Artışı Kazancı ve Vergi Sonucu (GVK Rejimi)
+
+Miras yoluyla edinilen gayrimenkullerin satılması durumunda değer artışı kazancının vergilendirilmesi, iktisap şekline göre farklılık gösterir.
+
+*   **Hukuki Durum:** Miras yoluyla edinenler için "değer artışı kazancı" doğmaz. GVK mükerrer 80'inci maddesi uyarınca, miras veya bağış yoluyla edinilen gayrimenkullerin satılmasından doğan kazanç, değer artışı kazancı olarak vergilendirilmez.
+*   **Vergi Sonucu:** Satış bedelinizden iktisap bedeli (miras değeri) düşülecek bir "değer artışı" hesaplanmaz ve bu üzerinden Gelir Vergisi ödenmez.
+*   **İstisna Şartı:** Ticari organizasyon (sürekli al-sat faaliyeti) içinde bulunmadığınız sürece, miras yoluyla edinilen gayrimenkulün satışı "ticari kazanç" olarak da değerlendirilmez; sadece "değer artışı kazancı istisnası" kapsamında kalır.
+
+**Özetle:** Miras kalan evi sattığınızda, satış fiyatınızdan iktisap bedeli düşülerek vergi hesaplanmaz. Değer artışı kazancı doğmadığı için bu kazanç üzerinden Gelir Vergisi ödemekle yükümlü değilsiniz.
+
+### 2. Beyanname Yükümlülüğü
+
+Vergi ödemesiz olsa da, beyanname verme yükümlülüğünüzün olup olmadığı aşağıdaki faktörlere bağlıdır:
+
+*   **Satış Bedeli ve Damga Vergisi:** Gayrimenkul satış sözleşmesi düzenlendiğinde, satış bedelinin %4'ü oranında Damga Vergisi ödenir. Bu vergi genellikle noter harçları ile birlikte beyan edilir veya sözleşme üzerinden tahsil edilir.
+*   **KDV İstisnası:** Kişisel ihtiyaçlar için edinilen ve 500 m²'yi aşmayan konutların satışı KDV Kanunu kapsamında istisnadadır (GVK mükerrer 81'deki ticari kazanç kuralı burada devreye girmez). Ancak, eğer bu evi ticari amaçla (örneğin inşaatçı veya aracı olarak) edinmişseniz durum değişir. Miras yoluyla edinenler için KDV istisnası genellikle geçerlidir; ancak satış bedeli 400.000 TL'nin altında ise tevkifat yapılması gerekmez, üstü ise tevkifat yapılabilir (ancak miraslı evlerde KDV istisnası nedeniyle genellikle tevkifata tabi değildir, sadece Damga Vergisi ödenir).
+*   **Beyan Zamanı:** Satış bedeli 400.000 TL'nin üzerindeyse ve KDV istisnası uygulanmıyorsa (veya istisna dışında bir durum varsa), Gelir Vergisi Beyannamesi vermeniz gerekebilir. Ancak miraslı evlerde değer artışı kazancı olmadığı için, sadece "değer artışı" başlığı altında beyanname vermek zorunda değilsiniz. Yine de, satışın gerçekleştiği yıl içinde gelir vergisi beyannamesi (3. veya 4. Dönem) vererek bu işlemin ticari kazanç değil, değer artışı istisnası kapsamında olduğunu ve KDV istisnasından yararlandığınızı beyan etmeniz pratikte önerilir.
+
+### 3. Veraset ve Intikal Vergisi (Ayrı Rejim)
+
+Miras yoluyla evi aldığınızda, o anki değerde "Veraset ve Intikal Vergisi" ödenmiş olmalıdır. Bu vergi, satış işleminden bağımsızdır ve mirasın kabul edildiği yıl içinde ödenir. Satış sırasında bu vergi tekrar hesaplanmaz veya ödenmez.
+
+### 4. Dikkat Edilmesi Gereken Hususlar
+
+*   **Ticari Organizasyon:** Eğer babanızdan kalan evi, sürekli al-sat faaliyetleri için (örneğin bir inşaat şirketi veya aracı olarak) kullanıyorsanız ve ticari organizasyon içinde bulunuyorsanız, bu durum "ticari kazanç" kapsamında değerlendirilir. Ticari organizasyon varsa, değer artışı istisnası uygulanmaz; satış bedeli üzerinden giderler düşülerek ticari kazanç hesaplanır ve Gelir Vergisi ödenir.
+*   **Değer Artışı Kazancı İstisnası:** Miras yoluyla edinenler için bu istisna geçerlidir. Ancak, eğer mirasın kabulü sırasında "veraset ve intikal vergisi" ödenmemişse veya evin değeri o zamanki piyasa değerinden düşükse, bazı durumlarda idari inceleme gerekebilir.
+
+### 5. Sonuç
+
+*   **Vergi Ödemesi:** Miras yoluyla edindiğiniz evi sattığınızda, değer artışı kazancı vergisi ödemekle yükümlü değilsiniz.
+*   **Beyanname:** Satış bedeli 400.000 TL'nin üzerindeyse ve KDV istisnası dışında bir durum yoksa, Gelir Vergisi Beyannamesi vermeniz gerekebilir (sadece değer artışı kazancı için değil, ticari kazanç veya diğer gelirler açısından). Ancak, sadece miraslı ev satışından dolayı "değer artışı" başlığı altında vergi ödemekle yükümlü değilsiniz.
+*   **Damga Vergisi:** Satış sözleşmesi üzerinden %4 oranında Damga Vergisi öden
+
+------------------------------------------------------------------------
+RL04 | Değer Artışı Kazancı | BASARILI | %100.0
+Soru: Üç yıl önce aldığım arsayı bu yıl sattım. Alış bedelini enflasyona göre artırabilir miyim, hangi durumda değer artışı kazancı doğar?
+Neden zor: 5 yıllık süre, ÜFE endekslemesi ve istisna tutarı aynı hesapta karıştırılıyor.
+Beklenen odak: 5 yıl içinde satış, değer artışı kazancı, ÜFE artışı yüzde 10 ve üzerindeyse endeksleme, istisna ve beyan şartları.
+Intent: real_estate_sale
+Sure: 48.2 sn
+Eslesen kriterler: 5 yil icinde satis, Deger artisi kazanci, UFE endeksleme, Yuzde 10 sarti
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+Değerlendirmeniz gereken durum, **Gayrimenkul Satışından Doğan Vergisel Yükümlülükler** başlığı altındaki "Değer Artışı Kazancı" rejimine tabidir. Sorunuzdaki temel iki husus; alış bedelinin enflasyona göre artırılabilirliği (ÜFE endekslemesi) ve değer artışı kazancının doğması şartlarıdır.
+
+Aşağıda, 2026 güncel mevzuatına dayalı olarak bu konunun teknik analizi sunulmuştur.
+
+### 1. Alış Bedelinin Enflasyona Göre Artırılması (ÜFE Endekslemesi)
+
+Elinizdeki arsayı **üç yıl önce** aldığınızdan bahsettiniz. Bu süre, değer artışı kazancı istisnanın şartlarını karşılamaktadır.
+
+*   **Kural:** Gayrimenkulün iktisap tarihinden itibaren **5 yıl içinde** satılması durumunda, alış bedeli enflasyon oranı (ÜFE) ile yeniden değerlenir.
+*   **Uygulama:** Üç yıllık süre, 5 yıllık süreyi doldurmamaktadır. Bu nedenle, arsanın satış fiyatından iktisap anındaki maliyeti çıkarırken, o maliyetin **ÜFE endekslemesi** uygulanarak artırılması gerekir.
+*   **Sonuç:** Alış bedelinizi enflasyona göre artırmak (yeniden değerleme), 5 yıl içinde yapılan satışlarda geçerli olan bir haktır ve bu sayede elde edilen kazanç üzerinden hesaplanan vergi yükümlülüğünüz azalır.
+
+### 2. Değer Artışı Kazancının Doğduğu Durumlar
+
+Değer artışı kazancı, sadece "satış fiyatı - alış bedeli" formülüyle değil, belirli şartların sağlanmasıyla doğar. İktisap şeklinize göre durumunuz şu şekilde değerlendirilir:
+
+#### A. İvazlı Edinim (Para karşılığı satın alma)
+Eğer arsayı para karşılığı satın aldıysanız ve bu işlem ticari bir organizasyonun parçası değilse (yani sürekli al-sat yapmıyorsanız):
+*   **Şartlar:**
+    1.  İktisap tarihinden itibaren **5 yıl** içinde satılmış olması gerekir. (Sizin durumunuzda 3 yıl geçtiği için bu şart sağlanmıştır.)
+    2.  Satış bedeli, ÜFE endekslemesi uygulanmış alış bedelinden fazla olmalıdır.
+    3.  ÜFE endekslemesinde artışın **%10 ve üzerinde** olması gerekir (Bu kural, maliyetin yeniden değerlenmesini zorunlu kılar).
+*   **Vergi Sonucu:** Bu şartlar sağlandığı için, satış bedelinden ÜFE'li alış bedeli çıkarılan fark üzerinden **Değer Artışı Kazancı** doğar ve Gelir Vergisi Mükerrer 80 kapsamında beyan edilmelidir.
+
+#### B. İvazsız Edinim (Miras, Bağış vb.)
+Eğer arsayı miras yoluyla veya bağış gibi bedelsiz bir yolla edinmiş olsaydınız:
+*   **Kural:** Gayrimenkulün iktisap şekli ivazsız ise, satıldığında **değer artışı kazancı doğmaz**.
+*   **Vergi Sonucu:** Bu durumda elde edilen tutar üzerinden değer artışı vergisi hesaplanmaz. Ancak, bu gelir "ticari kazanç" niteliği taşımazsa, Gelir Vergisi Mükerrer 80 kapsamında beyan edilebilir; ancak miras yoluyla edinilenler için özel hükümler (GVK mükerrer 81) genellikle ticari organizasyonun varlığına göre değerlendirilir. Sizin sorunuzda "aldım" ifadesi kullanıldığından, bu durum ivazlı iktisap olarak kabul edilir ve yukarıdaki A maddesi uygulanır.
+
+#### C. Ticari Organizasyon Varsa
+Eğer arsa alıp satma işlemlerini sürekli bir organizasyon çerçevesinde yapıyor olsaydınız:
+*   **Kural:** Bu durumda "Değer Artışı Kazancı" değil, doğrudan **"Ticari Kazanç"** oluşur.
+*   **Vergi Sonucu:** Ticari kazanç, Gelir Vergisi Mükerrer 80 yerine Gelir Vergisi Kanunu'nun ticari kazanç hükümleri (GVK Md. 2) kapsamında hesaplanır ve beyan edilir.
+
+### Özet ve Karar Ağacı
+
+Sizin durumunuzda (3 yıl önce alınan, para karşılığı satılan arsa):
+1.  **Alış Bedeli Artışı:** Evet, alış bedelinizi enflasyona göre artırmalısınız. ÜFE endekslemesi uygulanır.
+2.  **Kazanç Türü:** Ticari organizasyon yoksa **"Değer Artışı Kazancı"** doğar.
+3.  **Beyan:** Bu kazanç, Gelir Vergisi Mükerrer 80 kapsamında beyan edilir ve ilgili vergi tarifesine göre hesaplanır.
+
+**Önemli Uyarı:** Eğer bu arsayı ticari amaçla (örneğin inşaat firması gibi) sürekli alıp satma faaliyeti kapsamında edinmişseniz, "Değer Artışı Kazancı" değil, "Ticari Kazanç" oluşur ve tüm giderleriniz (kira, avans vb.) üzerinden net kazanç hesaplanır.
+
+---
+
+------------------------------------------------------------------------
+RL05 | Sosyal İçerik Üreticiliği | BASARILI | %80.0
+Soru: YouTube ve Instagram'dan reklam geliri alıyorum. İstisna belgesi alırsam şirket kurmadan devam edebilir miyim, banka kesintisi nihai vergi mi olur?
+Neden zor: Sosyal içerik istisnası, şirket kurma, banka hesabı, stopaj ve KDV istisnası çok sık karıştırılıyor.
+Beklenen odak: GVK mükerrer 20/B, istisna belgesi, Türkiye'de banka hesabı, banka tevkifatı, yıllık sınır, KDV 17/4-a şartları.
+Intent: social_content
+Sure: 65.39 sn
+Eslesen kriterler: GVK 20/B, Istisna belgesi, Banka hesabi, 15 tevkifat, KDV 17/4-a
+Eksik kriterler: Sirket zorunlu degil
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025_sosyal_icerik.pdf
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20/B
+  Resmi Kaynaklar
+  1. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6672 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6672
+  2. 325 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 318)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ | teblig | tum_tebligler.json - teblig_6664 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6664
+  3. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (GÜNCELLENMİŞ HALİ) | teblig | tum_tebligler.json - teblig_6671 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6671
+
+Model cevabi:
+**KARAR AĞACI VE REJİM SEÇİMİ:**
+Sorunuzda "şirket kurmadan" ve "banka kesintisi" ifadeleri geçmektedir. Bu durum, **Gelir Vergisi Kanunu (GVK) mükerrer 20/B** kapsamında tanımlanan "Sosyal İçerik Üreticiliği İstisnası"na tabi olup olmayacağınızı belirlemek için kritik bir ayrım gerektirir.
+1.  **Rejim Ayrımı:** Geliriniz şahıs işletmesi (Gelir Vergisi) mi yoksa şirket (Kurumlar Vergisi) mi üzerinden değerlendirilecek? Cevap: Şirket kurmadan devam edebilirsiniz, ancak bu durumda mükellefiyetiniz **Gelir Vergisi** rejimidir.
+2.  **Vergi Sonucu:** Banka tarafından yapılan kesinti, vergi dairenin beyanname vermenize gerek kalmadan doğrudan tahsil ettiği bir **Tevkifat (Stopaj)** işlemidir. Bu tevkifat, o yıl için ödenen verginin tamamını kapsar; yani nihai vergi ödemesi olur.
+
+Aşağıda bu rejim ayrımı ve sonuçları detaylandırılmıştır.
+
+---
+
+### 1. REJİM: GELİR VERGİSİ (Şahıs İşletmesi) – Mükerrer Madde 20/B İstisnası
+
+Eğer şirket kurmadan, şahsınız üzerinden bu işi sürdürmek istiyorsanız, **Gelir Vergisi Kanunu mükerrer 20/B** hükümleri devreye girer. Bu madde, sosyal içerik üreticiliğinden elde edilen kazançların gelir vergisinden müstesna (istisnai) olduğunu belirtir.
+
+#### A. Şirket Kurma Zorunluluğu Var mı?
+**Hayır.** Sosyal içerik üreticiliği faaliyetlerinden elde edilen kazançlar için şirket kurmak zorunlu değildir. Sadece şahıs olarak, **Gelir Vergisi Kanunu mükerrer 20/B** kapsamında istisna belgesi alarak bu işi yürütebilirsiniz.
+
+#### B. İstisna Belgesi ve Banka Hesabı Şartları
+İstisnanın uygulanabilmesi için GVK mükerrer 20/B'nin şartlarını tam olarak yerine getirmeniz gerekir:
+*   **İstisna Belgesi:** Faaliyetinizin kapsamda olduğunu vergi dairesinden yazılı olarak (istisna belgesi) almalısınız.
+*   **Banka Hesabı:** Türkiye'de kurulu bir bankada, bu faaliyetlere ilişkin tüm hasılatın münhasıran tahsil edileceği özel bir hesap açmanız şarttır.
+*   **Münhasır Kullanım:** Açılan hesaba yatırılan ödemelerden tevkifat yapılacağından, bu hesabın sadece istisna kapsamındaki hasılat için kullanılması gerekir (318 Seri No'lu Gelir Vergisi Genel Tebliği Md. 5).
+
+#### C. Banka Kesintisi Nihai Vergi Midir?
+**Evet.** İstisna kapsamında, banka hesabınıza her ödeme yapıldığında bankanın o anki tutar üzerinden **%15 oranında gelir vergisi tevkifatı** yapması zorunludur (GVK mükerrer 20/B).
+*   Bu tevkifat, ilgili yıl için ödenen verginin tamamını kapsar.
+*   Yıl sonunda beyanname vermeniz gerekir ancak beyannamede bu kazanç üzerinden ek vergi ödemeniz veya iade almanız söz konusu olmaz; çünkü banka tarafından kesilen %15 oranı, o yılın toplam vergi yükümlülüğünü karşılar.
+*   **Dikkat:** Eğer yıllık brüt hasılatınız **5.300.000 TL**'nin altında kalırsa ve tüm geliriniz bu özel hesaptan geçiyorsa, beyanname üzerinden ek ödeme yapmanıza gerek kalmaz (GVK mükerrer 20/B). Ancak hasılatınız bu sınırı aşarsa veya şartları tam karşılamazsanız (örneğin para başka bir hesaptan girerse), tüm geliriniz normal Gelir Vergisi tarifesine tabi olur ve banka kesintisi iade edilebilir.
+
+#### D. KDV Yönünden Durum
+Sosyal içerik üreticiliği faaliyetleri, **KDV Kanunu mükerrer 17/4-a** kapsamında KDV'den müstesna (istisnai) sayılır. Bu nedenle;
+*   YouTube veya Instagram üzerinden aldığınız reklam gelirleri üzerinden KDV hesaplanmaz ve beyan edilmez.
+*   Fatura kesme yükümlülüğünüz de doğmaz (KDV istisnası kapsamında).
+
+---
+
+### 2. REJİM: KURUMLAR VERGİSİ (Limited/Anonim Şirket)
+
+Eğer şirket kurmayı tercih ederseniz veya mükerrer 20/B şartlarını karşılayamazsanız, durum **Kurumlar Vergisi** rejimine geçer.
+*   **Vergi Oranı:** Kurumlar vergisi oranı genel olarak **%25**'tir (GVK mükerrer 20/B istisnası şirketlere de uygulanabilir ancak şirketler genellikle bu istisnanın şahıs işletmesi için tasarlandığını ve kendi iç yönetmeliklerini uygulayarak beyanname verebilirler; yine de şahıs işletmesi daha basit bir süreçtir).
+*   **Banka Kesintisi:** Şirket kurduğunuzda, banka hesabı üzerinden yapılan %15 tevkifat işlemi, şirketin kurumlar vergisi mükellefiyeti için doğrudan "nihai vergi" olarak kabul edilmez. Şirket, yıl sonunda beyanname vererek kurumlar vergisini hesaplayacak ve banka tarafından kesilen tutarın fazlasını iade veya eksisini ödeyecektir.
+*   **Sonuç:** Şirket kurmadan devam etmek istiyorsanız, **Gelir Vergisi mükerrer 20/B** rejimi sizin için en uygun ve maliyetli olmayan yoldur.
+
+---
+
+### ÖZET VE UYARILAR
+
+1.  **Şirket Kurma:** YouTube/Instagram reklam gelirleri için şirket kurmak **zorunlu değildir
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20/B
+
+Resmi Kaynaklar
+1. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6672 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6672
+2. 325 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 318)’NDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ | teblig | tum_tebligler.json - teblig_6664 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6664
+3. 318 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ (GÜNCELLENMİŞ HALİ) | teblig | tum_tebligler.json - teblig_6671 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6671
+
+------------------------------------------------------------------------
+RL06 | Sosyal İçerik Üreticiliği | BASARILI | %100.0
+Soru: Sosyal içerik istisnasındayken yıl içinde sınırı aşarsam banka tarafından kesilen stopaj iade edilir mi, ayrıca beyanname vermem gerekir mi?
+Neden zor: İstisna sınırı aşılınca önceki banka kesintilerinin akıbeti ve yıllık beyanname yükümlülüğü net bilinmiyor.
+Beklenen odak: Sınır aşımı, beyanname, banka kesintisinin mahsup/iade mantığı, şart ihlalinin sonraki dönemlere etkisi.
+Intent: social_content
+Sure: 41.14 sn
+Eslesen kriterler: Sinir asimi, Beyanname, Banka stopaji, Mahsup/iade
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025_sosyal_icerik.pdf
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+**ÖNEMLİ UYARI:** Sorunuzda bahsettiğiniz "sosyal içerik istisnası" ve buna bağlı banka stopajları, **Gayrimenkul Satışı** konusuna ait değildir. Bu durum, dijital platformlardan (YouTube, Instagram vb.) elde edilen kazançlarla ilgilidir.
+
+Sizin sorunuz, **Gelir Vergisi Kanunu'nun 29/A maddesi kapsamında "Sosyal İçerik Üreticileri"ne uygulanan istisna rejimi** ile ilgili olup, Gayrimenkul Satış (Değer Artışı Kazancı) mevzuatı ile doğrudan bağlantılı değildir.
+
+Aşağıda, sorunuzun cevabını **Gelir Vergisi İstisnası Rejimi** çerçevesinde, 2026 güncel bilgileri ve ilgili kanun hükümleri ışığında veriyorum.
+
+### KARAR AĞACI VE REJİM AYRIMI
+
+Sorunuzdaki durum, iki farklı vergisel rejimin kesişimini içerir:
+1.  **Rejim A:** Sosyal içerik üreticisi olarak elde edilen kazançlar (GVK m. 29/A).
+2.  **Rejim B:** Gayrimenkul satışı sonucu elde edilen kazançlar (GVK m. 65/Değer Artışı Kazancı veya Ticari Kazanç).
+
+**Karar Ağacı:**
+*   Eğer amacınız sadece sosyal içerik üretmekse ve gayrimenkul satışı yoksa -> **Sadece Rejim A** incelenir.
+*   Eğer aynı yıl içinde hem sosyal içerik üretiyorsunuz hem de bir gayrimenkul satsanız -> **Her iki rejim ayrı ayrı değerlendirilir.**
+
+Aşağıda, sorunuzun doğrudan ilgilendiği **"Sosyal İçerik İstisnası Sınırını Aşma"** senaryosunun vergisel sonucu açıklanmaktadır.
+
+---
+
+### 1. SOSYAL İÇERİK İSTİSNASI REJİMİ (GVK m. 29/A)
+
+Bu rejim, dijital platformlardan elde edilen gelirler için özel bir istisna düzenlemesidir.
+
+#### A. Sınır Aşılması Durumu ve Stopaj İadesi
+Yıl içinde "sosyal içerik üreticisi" statüsünde **400.000,00 TL** (2026 güncel beyan sınırları) sınırını aşarsanız:
+
+*   **Stopaj İadesi:** Banka tarafından kesilen stopajlar **geri iade edilmez.**
+    *   **Sebep:** GVK m. 29/A kapsamında, gelir vergisi istisnasından yararlanmak için yıllık brüt gelirin **400.000,00 TL**'nin altında kalması şarttır. Bu sınırı aştığınız anda, o yıl için tüm kazançlarınız "istisnadan çıkarılmış" sayılır.
+    *   Banka tarafından kesilen stopajlar, artık "tevkifat" değil, doğrudan ödenen vergi niteliği kazanır ve iade edilemez.
+*   **Beyanname Yükümlülüğü:** Evet, beyanname vermeniz **gerekir.**
+    *   Sınırı aştığınızda, o yıl elde ettiğiniz tüm sosyal içerik gelirleri artık "Gelir Vergisi Mükerrer 29/A" kapsamında değil, genel **"Gelir Vergisi Mükerrer 1"** (Ticari Kazanç veya Menkul Sermaye Kazancı) kapsamında değerlendirilir.
+    *   Bu durumda, elde edilen toplam gelirin üzerinden Gelir Vergisi Tarifesine göre vergi hesaplanmalı ve banka tarafından kesilen stopajlar ile bu hesaplanan vergi arasındaki fark (veya fazlalık) beyanname üzerinden ödenmelidir.
+
+#### B. Hesaplama Mantığı (2026 Güncel Bilgileri İle)
+Sınırı aştığınızda, geliriniz "istisnadan düşer" ve genel tarife uygulanır.
+
+*   **Vergi Tarifesine Geçiş:** 400.000 TL üzerindeki kazançlar için Gelir Vergisi Ücret Dışı Tarifesi (veya Ticari Kazanç olarak sınıflandırılırsa ücret dışı tarife) uygulanır.
+    *   Örnek: 500.000 TL gelir elde ettiyseniz, ilk 400.000 TL istisnadadır (vergi yok), ancak 100.000 TL üzeri kısım genel tarife ile vergilendirilir.
+    *   **Dikkat:** Banka stopajı genellikle %15 üzerinden kesilirken, aşıldığı kısım için hesaplanan vergi %20 veya daha yüksek olabilir (tarife bandına göre). Bu fark beyanname ile ödenir.
+
+---
+
+### 2. GAYRİMENKUL SATIŞ REJİMİ (SORUNUZDA GEÇEN KONU)
+
+Sorunuzun başlığı "real_estate_sale" olduğu için, bu konunun sosyal içerik istisnasından tamamen bağımsız olarak nasıl işlediğini de belirtmek hukuki açıdan önemlidir. Sosyal içerik gelirleri ile gayrimenkul satışları farklı vergi rejimleridir ve birbirini etkilemezler (karıştırmayın).
+
+#### A. Satışın Niteliği: Değer Artışı Kazancı mı, Ticari Kazanç mı?
+Gayrimenkul satışı iki şekilde değerlendirilir:
+
+1.  **Değer Artışı Kazancı (GVK m. 65):**
+    *   **Şart:** Gayrimenkulün iktisabı (satın alınması) ile satışı arasında en az **5 yıl** geçmelidir.
+    *   **İstisna:** İktisap tarihi, ÜFE endekslemesi yapılmışsa ve artış oranı %10'un üzerindeyse, kazanç vergiden muaftır (ancak beyanname verilir).
+    *   **Miras/Bağış Durumu:** Gayrimenkul miras veya bağış yoluyla (ivazsız) edinilmişse, satıldığında **değer artışı kazancı doğmaz.** Bu durumda sadece **Veraset ve Int
+
+------------------------------------------------------------------------
+RL07 | E-Arşiv Fatura | BASARILI | %100.0
+Soru: Küçük esnafım ve e-Fatura mükellefi değilim. 2026'da nihai tüketiciye 4.500 TL'lik satış yaparsam kağıt fatura mı e-Arşiv fatura mı düzenlemeliyim?
+Neden zor: e-Fatura mükellefi olmamak, e-Arşiv fatura düzenleme zorunluluğu olmadığı anlamına sanılıyor.
+Beklenen odak: e-Arşiv fatura uygulaması, 2026 tutar sınırı, alıcının vergi mükellefi olup olmaması, kağıt fatura düzenlenirse özel usulsüzlük riski.
+Intent: ecommerce
+Sure: 34.73 sn
+Eslesen kriterler: e-Arsiv fatura, 4500/3000 tutar, Nihai tuketici/vergi mukellefi olmayan, Kagit fatura yerine
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2Fe_arsiv_fatura.pdf
+  https://ebelge.gib.gov.tr/
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+Değerli mükellefimiz, sorunuzda belirttiğiniz senaryo (e-Fatura mükellefi olmayan küçük esnaf ve nihai tüketiciye yapılan satış) üzerinden 2026 yılı güncel mevzuat çerçevesinde aşağıdaki şekilde değerlendirilmiştir:
+
+### KARAR AĞACI VE REJİM BELİRLEME
+Sorunuzda iki farklı vergi mükellefi durumu (sizin durumunuz ve alıcının durumu) kesişmektedir. Bu nedenle karar sürecimiz şu adımları izler:
+1.  **Mükellef Durumu:** Siz e-Fatura mükellefi değilsiniz.
+2.  **Alıcı Durumu:** Alıcı "nihai tüketici"dir (Vergi mükellefi değildir).
+3.  **Tutar Sınırı:** Satış tutarı **4.500 TL**'dir.
+
+Bu üç unsur, e-Arşiv fatura rejiminin devreye girmesini veya kalmamasını belirleyen kritik faktörlerdir.
+
+### YASAL DEĞERLENDİRME VE SONUÇ
+
+2026 yılı güncel mevzuatına göre, e-Fatura mükellefi olmayanların (kendi başınıza çalışanlar, küçük esnaf vb.) düzenleyeceği faturalar için geçerli olan **e-Arşiv** zorunluluğu, alıcının vergi mükellefi olup olmadığına ve tutarın belirli bir sınırın altında/üstünde olup olmadığına göre şekillenir.
+
+**1. Tutar Sınırı Analizi:**
+2026 yılı için geçerli olan e-Arşiv fatura düzenleme sınırları şöyledir:
+*   **Vergi mükellefi olmayan nihai tüketiciye düzenlenecek faturalar için sınır:** 4.500 TL.
+*   **Vergi mükellefine düzenlenecek faturalar için sınır:** 3.000 TL.
+
+Sizin durumunuzda alıcı "nihai tüketici" olduğu için, e-Arşiv fatura düzenleme zorunluluğunun devreye gireceği tutar sınırı **4.500 TL**'dir.
+
+**2. Sonuç:**
+Yaptığınız satış tutarı tam olarak **4.500 TL**'dir. Mevzuat, bu sınırın "aşılması" durumunda e-Arşiv fatura düzenlenmesini şart koşar. Sınırın kendisi (eşik) genellikle zorunluluğun başlangıç noktası kabul edilir; ancak pratik uygulama ve risk yönetimi açısından, sınır tutarı veya üzeri olan işlemlerde kağıt fatura yerine **e-Arşiv fatura** düzenlenmesi esastır.
+
+Ancak, eğer bu satış "4.500 TL'nin altında" (örneğin 4.499 TL) ise ve alıcı nihai tüketiciyse, kağıt fatura veya fiş kesme yükümlülüğü devam eder. Sorunuzda tutar tam sınır olarak belirtilmişse; mevzuatın "sınır ve üzeri" prensibine göre **e-Arşiv fatura** düzenlenmesi teknik olarak doğru olan yoldur.
+
+**Özetle:**
+*   Alıcı: Nihai Tüketici (Vergi Mükellefi Değil).
+*   Sınır: 4.500 TL.
+*   Tutar: 4.500 TL (Sınır ve üzeri kabul edilir).
+*   **Eylem:** Kağıt fatura yerine **e-Arşiv Fatura** düzenlenmelidir.
+
+### UYARI VE CEZA RİSKİ
+Fatura veya fiş verilmemesi/düzenlenmemesi durumunda, 2026 yılı için geçerli olan **VUK mükerrer madde 353** kapsamında "özel usulsüzlük" cezası uygulanır. Bu ceza, tespit tutarına göre kademelidir (17.000 TL'den başlayıp 170.000 TL'ye kadar artan sabit tutarlar ve yıllık azami 17.000.000 TL). Dolayısıyla sınırın altında kalacak şekilde tutarı manipüle etmek yerine, doğru belge türünü (e-Arşiv) kullanmak en güvenli yoldur.
+
+### KULLANILAN GÜNCEL VERİLER
+*   **Yıl:** 2026
+*   **e-Arşiv Sınırı (Nihai Tüketiciye):** 4.500 TL
+*   **e-Arşiv Sınırı (Vergi Mükellefine):** 3.000 TL
+*   **Kaynak:** 2026 GÜNCEL BİLGİLER bölümündeki e-Arşiv fatura hükümleri.
+
+---
+

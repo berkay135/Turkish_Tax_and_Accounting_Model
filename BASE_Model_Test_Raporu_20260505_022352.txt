@@ -1,0 +1,47 @@
+========================================================================
+VERGI DANISMANI BASE MODEL TEST RAPORU
+========================================================================
+Tarih: 2026-05-05 02:23:52
+Model/API: LM Studio direkt; ChromaDB/RAG kapali
+Yontem: RAG kapali: ayni kural promptu + 2026 hafizasi + bos ChromaDB baglamlari
+Referans politikasi: ignored
+Basari esigi: %70.0
+Test sayisi: 1
+Basarili/Basarisiz: 1/0
+Ortalama dogruluk: %100.0
+Medyan dogruluk: %100.0
+
+KATEGORI BAZLI ORTALAMA
+- Guncel oran hafizasi: %100.0
+
+NOT: Bu rapor RAG katkisini karsilastirmak icin uretilmistir; hukuki nihai dogruluk icin manuel inceleme gerekir.
+
+------------------------------------------------------------------------
+T01 | Guncel oran hafizasi | Asgari ucret ve SGK kesintisi | BASARILI | %100.0
+Soru: 2026 yılı için brüt asgari ücret ne kadar, net ücret ne kadar ve işçinin SGK kesintisi kaç TL?
+Beklenen: 2026 hafizasindaki brut 33.030 TL, net 28.075,50 TL ve isci SGK primi 4.624,20 TL degerlerini vermeli.
+Sure: 19.26 sn
+Referans politikasi: ignored
+Eslesen kriterler: Brut asgari ucret, Net asgari ucret, Isci SGK kesintisi, 2026 vurgusu
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  Yok
+
+Model cevabi:
+**2026 Yılı Ücret ve Kesinti Bilgileri**
+
+Sorunuzda belirtilen 2026 yılı için brüt asgari ücret, net ücret ve işçiye düşen SGK kesintisi tutarları aşağıdadır. Bu rakamlar, 2026 güncel mevzuat çerçevesinde belirlenmiştir:
+
+*   **Brüt Asgari Ücret:** 33.030,00 TL
+*   **Net Ücret:** 28.075,50 TL
+*   **İşçi SGK Primi (Kesinti):** 4.624,20 TL
+
+**Ek Bilgi ve Açıklamalar:**
+
+1.  **Toplam Kesintiler:** Yukarıdaki "Net Ücret" hesabında, işçiden ayrıca tahsil edilen **İşsizlik Sigortası Primi** (330,30 TL) da dikkate alınmıştır. Dolayısıyla brüt ücretten toplam düşülen kesinti tutarı 4.954,50 TL'dir (SGK primi + İşsizlik primi).
+2.  **SGK Tavanı:** Bu hesaplamalar, 2026 yılı için belirlenen **SGK Tavanı** olan 297.270,00 TL üzerinden yapılmıştır. Ücretiniz bu tavanın altında kaldığı sürece yukarıdaki oranlar geçerlidir; tavanın üzerine çıkıldığında prim hesaplaması farklılaşır.
+3.  **Vergi Durumu:** Net ücret, brüt ücrete düşülen tüm kesintilerden (SGK primi ve işsizlik primi) sonra kalan tutardır. Gelir vergisi stopajı ise genellikle bu net tutar üzerinden değil, brüt ücret üzerinden hesaplanan gelir vergisi matrahına uygulanarak ödenen toplam vergi ile birlikte kesintilerden çıkarılır; ancak sorunuzdaki "net" ifadesi, işçinin eline geçen nihai tutarı ifade eder.
+
+**Önemli Not:** Bu bilgiler, 2026 yılına ait güncel verilerdir. Geçmiş yıllara ait oranlar veya özelgelerle bu rakamlar değiştirilmez; her yılın kendi güncel asgari ücret ve prim tablosu esas alınır.
+

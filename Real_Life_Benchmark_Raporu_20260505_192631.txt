@@ -1,0 +1,192 @@
+========================================================================
+GERCEK HAYAT VERGI SORULARI BENCHMARK RAPORU
+========================================================================
+Tarih: 2026-05-05 19:26:31
+Model/API: rag_api.py -> LM Studio / secici RAG
+Yontem: Kriter bazli otomatik cevap degerlendirmesi
+Referans politikasi: optional
+Basari esigi: %70.0
+Test sayisi: 3
+Basarili/Basarisiz: 1/2
+Ortalama dogruluk: %63.2
+Medyan dogruluk: %60.0
+
+KATEGORI BAZLI ORTALAMA
+- Kira Geliri: %64.8
+- Değer Artışı Kazancı: %60.0
+
+------------------------------------------------------------------------
+RL01 | Kira Geliri | BASARILI | %82.4
+Soru: 2026 yılında evimi kiraya verdim ama yıllık kira gelirim 58.000 TL'nin altında kaldı. Yine de beyanname vermem veya vergi dairesine dilekçe göndermem gerekir mi?
+Neden zor: Kullanıcılar istisna altında kalan kira geliri için beyanname, istisna dilekçesi ve Hazır Beyan ayrımını karıştırıyor.
+Beklenen odak: Mesken kira istisnası, beyanname gerekip gerekmediği, dilekçenin zorunlu değil bildirim amaçlı olabileceği, işyeri kirası ile karıştırılmaması.
+Intent: rental_income
+Sure: 45.68 sn
+Eslesen kriterler: 2026 mesken kira istisnasi, Beyanname gerekmez, Mesken/konut ayrimi
+Eksik kriterler: Istisna alti
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_2026_Kira_Geliri.pdf
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+**KARAR AĞACI VE REJİM SEÇİMİ:**
+Sizin durumunuzda tek bir vergi rejimi devreye girer: **Gelir Vergisi Kanunu (GVK) Madde 21 kapsamında "Mesken Kira Geliri İstisnası"**.
+*   **Adım 1:** Kullanılan gayrimenkulün konut/mesken niteliğinin tespiti.
+*   **Adım 2:** Yıllık brüt kira geliri ile 2026 güncel istisna tutarının (58.000 TL) karşılaştırılması.
+*   **Sonuç:** Gelir, istisna limitinin altında kaldığı için vergiye tabi hasılat oluşmamaktadır. Bu nedenle Gelir Vergisi Beyannamesi verilmesi veya vergi dairesine dilekçe gönderilmesi **zorunlu değildir**.
+
+---
+
+### 1. VERGİSEL SONUÇ VE BEYAN YÜKÜMLÜLÜĞÜ
+
+2026 yılında yürürlükte olan Gelir Vergisi Kanunu (GVK) hükümlerine göre, mükelleflerin konut amaçlı kullandıkları veya kiraya verdikleri meskenlerden elde ettikleri kira gelirleri için özel bir istisna düzenlemesi bulunmaktadır.
+
+*   **İstisna Kuralı:** GVK Madde 21'e göre, yıllık brüt kira geliri **58.000 TL**'nin altında kalan mesken kira gelirleri vergiden muaftır (GVK Md. 21/3).
+*   **Sizin Durumunuz:** Yıllık kira gelirinizin 58.000 TL'nin altında kaldığını belirttiniz. Bu tutar, 2026 güncel istisna limitine tam olarak uymaktadır.
+*   **Vergi Sonucu:** Geliriniz vergiye tabi hasılat statüsünde değildir. Dolayısıyla bu gelirden doğan gelir vergisi yükümlülüğünüz bulunmamaktadır.
+*   **Beyanname Yükümlülüğü:** Vergiye tabi bir hasılat oluşmadığı için, Gelir Vergisi Beyannamesi (E-2) vermekten **kurtulursunuz**. İdarece bu gelirler üzerinden beyanname verilmesi talep edilemez.
+*   **Dilekçe Gönderme:** Vergi dairesine "gelirim az olduğu için vergi ödemiyorum" anlamında bir dilekçe göndermek **yasal bir zorunluluk değildir**. İdare, 58.000 TL altındaki mesken kira gelirlerini otomatik olarak istisna kapsamında değerlendirmektedir; bu nedenle ekstra işlem yapmanıza gerek yoktur.
+
+**ÖNEMLİ UYARI (Gider İndirimi Kuralı):**
+Mesken kira geliri istisnası, sadece "vergi ödenmemesi" anlamına gelmez; aynı zamanda **gider indirimi kısıtlaması** da doğurur.
+*   GVK Md. 21/3 uyarınca, bu istisnaya giren meskenlerden elde edilen kira gelirleri üzerinden **gerçek gider (kira, bakım-onarım vb.) gösterilerek vergi azaltma hakkınız yoktur.**
+*   Ayrıca, bu gelirin tamamı istisna kapsamına girdiği için, kalan kısmında bile "götürü gider" yöntemiyle indirim yapamazsınız. İstisna tutarı (58.000 TL) üzerinden hesaplanan vergi sıfır olduğu ve giderlerin de bu gelir üzerinden indirilemeyeceği için, net sonuçta vergi ödemeniz veya beyanname vermeniz gerekmez.
+
+### 2. YASAL DAYANAKLAR VE MEVZUAT
+
+Bu kararın hukuki temeli aşağıdaki mevzuat maddelerine dayanmaktadır:
+
+*   **Gelir Vergisi Kanunu (GVK) Madde 21/3:** "Mesken kira gelirleri, yıllık brüt tutarı 58.000 TL'yi geçmediği takdirde vergiden muaftır."
+    *   *Açıklama:* Bu madde, konut amaçlı kullanılan gayrimenkullerin belirli bir eşiğin altında kiralandığı durumlarda mükellefin beyanname verme yükümlülüğünü ve vergi ödeme zorunluluğunu ortadan kaldıran temel hükümdür.
+
+### 3. ÖZEL DURUM VE UYARILAR
+
+*   **İşyeri Kira Geliri ile Karıştırılmaması:** Eğer kiraya verdiğiniz gayrimenkulün konut değil de işyeri (ticari) niteliği varsa, GVK Md. 21/3 istisnası uygulanmaz ve tüm geliriniz vergiye tabi olur. Bu durumda beyanname verilmesi zorunludur.
+*   **Tevkifat:** Mesken kira gelirlerinde kiracı tarafından stopaj (tevkifat) yapılması yasal değildir. Vergi dairesine bu gelirden dolayı tevkifat yapıldığını bildiren bir belge sunulamaz; çünkü bu gelirler doğrudan mükellef üzerinden hesaplanır ve istisna sınırı altındaysa vergisi yoktur.
+*   **Geçmiş Yıllar:** Eğer 2025 veya daha önceki yıllarda bu geliri beyan etmediyseniz, o yılın GVK Md. 21/3 hükümlerine göre (o yılın istisna tutarı) değerlendirilir. Ancak sorunuz sadece 2026 yılına odaklandığı için, 2026'da bu kural geçerli olup olmadığını sorduğunuzda cevap "evet, beyanname gerekmez" şeklindedir.
+
+### 4. SONUÇ VE ÖZET
+
+2026 yılında evinizi kiraya verdiğinizde yıllık brüt gelirin **58.000 TL**'nin altında kalması durumunda:
+1.  Gelir vergisi ödemeniz **gerekmez**.
+2.  Gelir Vergisi Beyannamesi (E-2) vermekten **kurtulursunuz**.
+3.  Vergi dairesine dilekçe göndermek **
+
+------------------------------------------------------------------------
+RL02 | Kira Geliri | BASARISIZ | %47.1
+Soru: Kiraya verdiğim ev için gerçek gider yöntemini seçersem kendi oturduğum evin kirasını veya yaptığım masrafları ne kadar indirebilirim?
+Neden zor: Götürü gider, gerçek gider, istisnaya isabet eden gider ve belge saklama şartı birlikte soruluyor.
+Beklenen odak: Götürü gider ile gerçek gider ayrımı; gerçek giderde belge ve 5 yıl saklama; giderin istisna dışı hasılata isabet eden kısmının indirilebilmesi.
+Intent: rental_income
+Sure: 35.84 sn
+Eslesen kriterler: Goturu gider, Gercek gider
+Eksik kriterler: Belge saklama, Istisnaya isabet eden kisim
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+  https://intvrg.gib.gov.tr/hazirbeyan/faqUcret.html
+Cevap referanslari:
+  Yok
+
+Model cevabi:
+Gelir vergisi mevzuatı çerçevesinde, konut (mesken) kira gelirleri için "gerçek gider" yönteminin uygulanabilirliği ve kendi oturduğunuz evle ilgili giderlerin indirilebilirliği hususunda aşağıdaki teknik hükümler geçerlidir.
+
+### 1. Mesken Kira Gelirlerinde Gerçek Gider Yöntemi Uygulanamaz
+Gelir Vergisi Kanunu (GVK) maddeleri gereğince, **mesken kira gelirleri** için "gerçek gider" yönteminin uygulanması yasaktır.
+*   **Hukuki Mantık:** Mesken kira geliri elde edilen taşınmazın kendisine ait giderler (örneğin; binanın onarımı, sigortası, aidatı vb.) doğrudan bu gelir türüne ilişkilendirilemez. GVK maddeleri uyarınca mesken kira gelirlerinde sadece **götürü gider** yöntemi uygulanabilir.
+*   **Sonuç:** Kendi oturduğunuz evin kirasını veya yaptığınız masrafları (elektrik, su, ısıtma vb.) "gerçek gider" kapsamında bu konut kira geliri üzerinden indirim yapamazsınız. Bu giderler, o gelir türü için kabul görmeyen giderlerdir ve vergi matrahından düşülemez.
+
+### 2. Kendi Oturduğunuz Evle İlgili Giderlerin Durumu
+Kendi oturduğunuz evin kirasını veya masraflarını indirmek istemeniz, muhtemelen bu giderleri "ticari/gayrimenkul gideri" olarak görmenizden kaynaklanmaktadır. Ancak:
+*   **İndirilemezlik:** Kendi ikametgahınızda oluşan kira bedelleri veya masraflar, mesken kira geliri elde edildiği takdirde GVK hükümleri gereği bu gelir üzerinden indirilemez.
+*   **Alternatif Durum:** Eğer söz konusu taşınmaz ticari amaçlı (iş yeri) kullanılıyorsa ve "ticari kazanç" rejiminde değerlendiriliyorsa, o zaman gerçek gider yöntemi uygulanabilir ve tüm masraflar (kira, aidat, vergi vb.) indirim konusu yapılabilir. Ancak sorunuzda belirttiğiniz "kiraya verdiğim ev" ifadesi, bu gayrimenkulün konut amaçlı kiralandığını göstermektedir.
+
+### 3. Mesken Kira Gelirinde Uygulanacak Yöntem (Götürü Gider)
+Mesken kira gelirlerinde gerçek gider yerine **götürü gider** yöntemi zorunludur.
+*   **Uygulama:** Gelir elde edilen her bir TL kira bedeli üzerinden %10 oranında gider indirimi yapılır.
+*   **Sınırlama:** Kendi evinizdeki masraflar veya diğer konut giderleri bu %10 oranına dahil edilemez; sadece kira geliri üzerinden hesaplanan bu sabit orandır.
+
+### 4. İstisna Durumu (Beyanname Yükümlülüğü)
+Eğer yıllık toplam mesken kira geliriniz **2026 güncel istisna tutarı olan 58.000,00 TL**'nin altında kalıyorsa:
+*   Bu durumda elde edilen gelir vergiye tabi değildir (GVK m. 21 uyarınca).
+*   Başka beyanname gerektiren bir geliriniz yoksa, **Gelir Vergisi Beyannamesi vermenize gerek yoktur.**
+*   Ancak, bu geliri elde ettiğiniz yılın sonunda "Mesken Kira Geliri İstisnası"ndan faydalandığınızı göstermek amacıyla vergi dairesine **dilekçe** ile bildirimde bulunmanız ve ilgili beyannameyi (geliriniz 58.000 TL'yi aşarsa) vermeniz gerekir.
+
+### Özet ve Sonuç
+Kendi oturduğunuz evin kirasını veya masraflarını, kiraya verdiğiniz konut kira geliri üzerinden "gerçek gider" yöntemiyle indiremezsiniz. Mesken kira gelirlerinde sadece %10 götürü gider uygulanır ve kendi evinizdeki giderler bu kapsamda değerlendirilmez. Geliriniz 58.000 TL altındaysa vergi ödemek zorunda değilsiniz ancak istisna kullanımını beyan etmeniz gerekebilir.
+
+---
+
+------------------------------------------------------------------------
+RL03 | Değer Artışı Kazancı | BASARISIZ | %60.0
+Soru: Babamdan miras kalan evi sattım. Değer artışı kazancı vergisi öder miyim, beyanname vermem gerekir mi?
+Neden zor: Mirasla edinilen gayrimenkulün satışı ile satın alınan gayrimenkulün 5 yıl içinde satışı aynı sanılıyor.
+Beklenen odak: Miras/bedelsiz edinilen gayrimenkul satışının değer artışı kazancı konusuna girmemesi; ayrıca veraset ve intikal vergisi yükümlülüğünün ayrı değerlendirilmesi.
+Intent: real_estate_sale
+Sure: 72.67 sn
+Eslesen kriterler: Miras/bedelsiz edinim, Veraset intikal ayrimi
+Eksik kriterler: Deger artisi kazanci yok
+Yasakli/hatali ifade: Yok
+Kaynak adaylari:
+  https://intvrg.gib.gov.tr/hazirbeyan/faq.html
+  https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025-mirascilarin-vergisel-yukumlulukleri-rehberi.pdf
+Cevap referanslari:
+  1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+  2. Gelir Vergisi Kanunu (193) - Madde 81
+  Resmi Kaynaklar
+  1. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+  2. 180 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6808 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6808
+  3. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+
+Model cevabi:
+**UYARI:** Sorunuzda "miras yoluyla edinilmiş gayrimenkulün satışı" ifadesi geçmektedir. Bu durum, Gelir Vergisi Kanunu (GVK) mükerrer 80 ve 81. maddeleri çerçevesinde **Değer Artışı Kazancı** rejiminden farklı olarak değerlendirilir. Aşağıdaki cevap, miras yoluyla edinilen gayrimenkullerin vergisel sonuçlarını doğrudan ele almaktadır.
+
+### KARAR AĞACI VE REJİM BELİRLEME
+Sorunuzda geçen "miras" ifadesi, olayın niteliğini belirleyen en kritik unsurdur. Vergilendirme rejimi şu şekilde belirlenir:
+1.  **İktisap Şekli:** Gayrimenkulün iktisabı (edilmesi) miras yoluyla gerçekleşmiştir.
+2.  **Vergi Rejimi Seçimi:** Miras yoluyla edinilen mal ve hakların elden çıkarılmasından doğan kazançlar, GVK mükerrer 80. madde kapsamında "Değer Artışı Kazancı" olarak vergilendirilmez. Bu nedenle **Gelir Vergisi Kanunu Madde 81** hükümleri uygulanır.
+3.  **Ticari Organizasyon Kontrolü:** Eğer bu evi sürekli alıp satmak amacıyla (ticari organizasyon) edinmişseniz durum değişebilir; ancak miras yoluyla alınan tekil bir taşınmaz için ticari kazanç rejimi doğmaz.
+
+---
+
+### 1. VERGİ SONUCU: Değer Artışı Kazancı Vergilendirilmez
+Miras yoluyla iktisap edilen gayrimenkullerin satışı, Gelir Vergisi Kanunu'nda özel bir istisnanın kapsamına girmektedir.
+
+*   **Hukuki Dayanak:** GVK mükerrer 81. madde, belirli hallerde değer artış kazancının vergilendirilmeyeceğini hükme bağlar. Miras yoluyla edinilen mallar bu kapsamda yer alır.
+*   **Vergi Sonucu:** Babanızdan miras kalan evi sattığınızda elde ettiğiniz kar (Satış Bedeli - İktisap Bedeli), **Gelir Vergisi mükerrer 80. madde kapsamında değer artışı kazancı sayılmaz ve vergilendirilmez.**
+*   **Beyanname Yükümlülüğü:** Değer artış kazancının vergilendirilmesi söz konusu olmadığı için, bu kazançla ilgili olarak **gelir vergisi beyannamesi vermenize gerek yoktur.** (Not: Mirasın kendisi için Veraset ve İntikal Vergisi beyanı yapılmışsa, o beyannameye satış bedeli eklenerek "Değer Artışı Kazancı" kısmı boş bırakılır veya ilgili bölüm işaretlenmez; ancak miras yoluyla alınan malların satışı için ayrıca gelir vergisi beyannamesi açılmaz).
+
+**Önemli Ayrım:** Eğer bu evi ticari amaçla (örneğin kiralama işini sürekli olarak yürütüyor ve bunu mesleğiniz haline getirdiyseniz) edinmişseniz veya miras yoluyla değil de satın almışsanız, yukarıdaki istisna uygulanmaz. Ancak sorunuz açıkça "miras kalan ev" dediği için, standart ticari kazanç veya değer artışı kazancı rejimi devreye girmez; doğrudan **GVK mükerrer 81. madde** kapsamında vergiden muaf tutulursunuz.
+
+---
+
+### 2. DİKKAT EDİLMESİ GEREKEN YANLIŞ ANLAMLAR VE İSTİSNALAR
+Cevabınızda "miras" kelimesini gördüğünüz için doğrudan GVK mükerrer 80. madde (Değer Artışı Kazancı) hükümlerinin uygulanacağını varsaymak **yanlıştır**.
+
+*   **GVK Mükerrer 80. Madde Uygulaması:** Bu madde, menkul kıymetler veya ticari amaçla edinilen mallar için geçerlidir. Miras yoluyla alınan bir evin satışı bu maddenin kapsamına girmez.
+*   **İktisap Bedeli Hesabı:** Değer artışı kazancı hesaplanmazken (GVK mükerrer 81), miras yoluyla alınan mallarda "iktisap bedeli" genellikle vergi matrahını azaltmak için kullanılmaz; çünkü kazanç kendisi vergiden muaf kılınmıştır. Ancak, mirasın kendisi için Veraset Vergisi beyannamesinde (eğer vefat edenin ölümünden 5 yıl içinde satılıyorsa ve değer artışı kazancı istisnası aranmıyor olsaydı) iktisap bedeli önemlidir; fakat miras yoluyla alınan malların satışı için bu hesaplamaya gerek yoktur.
+
+---
+
+### 3. FİŞ/FATURA VE USULSÜZLİK UYARISI
+Gayrimenkul satışlarında fatura veya fiş kesme yükümlülüğü, **Gelir Vergisi Kanunu** ve **Vergi Usul Kanunu (VUK)** açısından farklılık gösterir:
+
+*   **Fatura/Fiş Kesmeme Cezası:** Eğer bu evi bir "ticari işletme" kapsamında değil de şahsi gayrimenkul olarak sattıysanız, alıcıya fatura veya fiş kesmeniz zorunlu değildir (Ticari kazanç rejimi devreye girmediği için). Ancak, eğer bu satış ticari faaliyetinizin parçasıysa ve fatura/fiş kesilmezse **VUK Madde 353** kapsamında ceza doğar.
+*   **2026 Güncel Cezalar (VUK Md. 353 Tablosu):** Eğer ticari nitelikte bir satış yapıldığı halde belge verilmemişse:
+    *   1. Tespit: 17.000,00 TL
+    *   2. Tespit: 35.000,00 TL
+    *   ... (Artan tespitler için VUK Md. 353 tablosundaki oranlar geçerlidir).
+*   **Şahsi Satış Durumu:** Miras yoluyla alınan ve ticari organizasyon içine girm
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 80
+2. Gelir Vergisi Kanunu (193) - Madde 81
+
+Resmi Kaynaklar
+1. 138 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6845 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6845
+2. 180 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6808 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6808
+3. 128 SERİ NO'LU GELİR VERGİSİ GENEL TEBLİĞİ | teblig | tum_tebligler.json - teblig_6855 - https://gib.gov.tr/mevzuat/kanun/433/teblig/6855
+

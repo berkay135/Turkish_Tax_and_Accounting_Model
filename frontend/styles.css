@@ -363,6 +363,25 @@ button {
   overflow-wrap: anywhere;
 }
 
+.message-text strong {
+  font-weight: 800;
+}
+
+.message-text code {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 5px;
+  background: #f3f6fa;
+  font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  font-size: 0.92em;
+}
+
+.markdown-heading {
+  display: inline-block;
+  margin-top: 4px;
+  color: var(--text);
+}
+
 .typing {
   display: inline-flex;
   gap: 5px;

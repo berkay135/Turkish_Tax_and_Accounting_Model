@@ -1,0 +1,650 @@
+========================================================================
+VERGI DANISMANI RAG SISTEMI HTTP TEST RAPORU
+========================================================================
+Tarih: 2026-05-04 18:41:50
+API: http://127.0.0.1:3000/api/chat
+Yontem: Calisan frontend Python RAG API'sine HTTP istekleri + kriter bazli otomatik skor
+Basari esigi: %70
+Test sayisi: 12
+Basarili/Basarisiz: 8/4
+Ortalama dogruluk: %80.2
+
+KATEGORI BAZLI ORTALAMA
+- Sirket turu: %100
+- Beyan: %100
+- Genc girisimci: %100
+- Gider: %57
+- E-ticaret: %41
+- KDV: %70
+- Guncel oran: %100
+- Zirai/RAG: %100
+- Karma: %100
+- Sosyal icerik: %44
+- Kapsam disi: %50
+
+NOT: Bu oranlar otomatik anahtar-kriter skorudur; hukuki nihai dogruluk icin manuel inceleme de yapilmalidir.
+
+------------------------------------------------------------------------
+T01 | Guncel oran | Asgari ucret ve SGK | BASARILI | %100
+Soru: 2026 yılı için brüt asgari ücret ne kadar, net ücret ne kadar ve işçinin SGK kesintisi kaç TL?
+Beklenen: 33.030 TL brut, 28.075,50 TL net ve 4.624,20 TL SGK kesintisi verilmeli.
+Sure: 18.38 sn
+Eslesen kriterler: Brut asgari ucret, Net asgari ucret, Isci SGK, 2026
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. B.07.4.DEF.0.03.10.00-120.03.04-22 | 2016-08-08 - hükmü yer almaktadır. Öte yandan, konuyla ilgili olarak yayımlanan 265 Seri No.lu Gelir Vergisi Genel Tebliğinin , " Asg
+  2. 62030549-120[63-2013/210]-725 | 2014-04-02 - Diğer taraftan, 23/10/2012 tarih ve GVK-85/2012-7 sayılı Gelir Vergisi Sirkülerinde konu ile ilgili açıklamalara yer ver
+  3. B.07.0.GEL.0.46/4600-74731/015691 | 2004-04-09 - Öteden beri varolan sakatlığı ile   ilgili çalışma gücü kayıp oranı eski yönetmelikte (% 37) yüzde otuz yedi olarak belirlenmiş; yeni yönetmelik ile bu oran (% 45) yüzde kırk beş 'e çıkarılmıştır. Dolayısı ile ödevlinin yeni yönetmelik hükümlerine göre ra (GELİR VERGİSİ KANUNU)
+  4. 84098128-120[63-2022/1]-224293 | 2023-05-23 - ... Ücretlerini peşin alan ücretlilerin, aylık dönemler itibariyle ödedikleri şahıs sigorta primleri ve bireysel emeklil
+  5. B.07.0.GEL.0.40/4006-705/30938 | 2002-07-12 - b) (a) bendi dışında kalan işçiler için % 37'si, beyanname verme süresini izleyen yılın aynı döneminde ödenir." hükmü ye
+
+Model cevabi:
+Merhaba, uzman vergi danışmanı olarak sorunuza 2026 güncel mevzuat çerçevesinde aşağıdaki gibi yanıt veriyorum:
+
+**2026 Yılı Asgari Ücret ve Kesinti Bilgileri:**
+
+*   **Brüt Asgari Ücret:** 33.030,00 TL
+*   **Net Asgari Ücret:** 28.075,50 TL
+*   **İşçi SGK Primi (Kesinti):** 4.624,20 TL
+*   **İşçi İşsizlik Primi (Kesinti):** 330,30 TL
+
+**Detaylı Açıklama:**
+Yukarıdaki net ücret tutarı, brüt asgari ücrete işçinin ödediği toplam kesintilerden (SGK primi ve işsizlik primi) düşülerek hesaplanmıştır. Ayrıca, bu brüt tutarın üzerinden hesaplanan **Toplam Kesinti** miktarı 4.954,50 TL'dir.
+
+Bu bilgiler, 2026 yılı için belirlenmiş güncel asgari ücret ve kesinti oranlarına dayanmaktadır. Vergi usulü açısından; işveren tarafından ödenen brüt ücretin bu tutarı aşmaması veya asgari ücretin altında bırakılması durumunda (GVK Md. 64 kapsamında), diğer ücretler için yıllık beyanname verilmez, ancak bu gelirler diğer gelirlerle birlikte beyan edilirse vergilendirilir.
+
+**Önemli Hatırlatma:**
+Eğer bir işçi, aynı yıl içinde birden fazla işverenden ücret alıyorsa; ilk işveren tarafından ödenen ücret 5.300.000 TL sınırını aşarsa, sonraki işverenlerden alınan ücretlerin toplamı 400.000 TL'yi geçerse, bu durumda "ücret dışı tarife" üzerinden gelir vergisi kesintisi yapılması gerekir (GVK Md. 86).
+
+*Not: SGK primleri ve işsizlik primi, sadece "SGK İşçi Primi" olarak adlandırılmakta olup, toplam kesintiye dahil edilen diğer kalemler (örneğin damga vergisi vb.) bu listede ayrıntılı olarak belirtilmemiştir; yukarıdaki rakamlar doğrudan çalışan hesabından düşülen prim ve işsizlik primi tutarlarını ifade etmektedir.*
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Madde 64
+2. Kurumlar Vergisi Kanunu (5520) - Geçici Madde 17
+3. Gelir Vergisi Kanunu (193) - Madde 40
+4. Gelir Vergisi Kanunu (193) - Madde 86
+
+Özelge Referansları
+1. B.07.4.DEF.0.03.10.00-120.03.04-22 | 2016-08-08 - hükmü yer almaktadır. Öte yandan, konuyla ilgili olarak yayımlanan 265 Seri No.lu Gelir Vergisi Genel Tebliğinin , " Asg
+2. 62030549-120[63-2013/210]-725 | 2014-04-02 - Diğer taraftan, 23/10/2012 tarih ve GVK-85/2012-7 sayılı Gelir Vergisi Sirkülerinde konu ile ilgili açıklamalara yer ver
+3. B.07.0.GEL.0.46/4600-74731/015691 | 2004-04-09 - Öteden beri varolan sakatlığı ile   ilgili çalışma gücü kayıp oranı eski yönetmelikte (% 37) yüzde otuz yedi olarak belirlenmiş; yeni yönetmelik ile bu oran (% 45) yüzde kırk beş 'e çıkarılmıştır. Dolayısı ile ödevlinin yeni yönetmelik hükümlerine göre ra (GELİR VERGİSİ KANUNU)
+4. 84098128-120[63-2022/1]-224293 | 2023-05-23 - ... Ücretlerini peşin alan ücretlilerin, aylık dönemler itibariyle ödedikleri şahıs sigorta primleri ve bireysel emeklil
+5. B.07.0.GEL.0.40/4006-705/30938 | 2002-07-12 - b) (a) bendi dışında kalan işçiler için % 37'si, beyanname verme süresini izleyen yılın aynı döneminde ödenir." hükmü ye
+
+------------------------------------------------------------------------
+T02 | Guncel oran | Fatura kesmeme cezasi | BASARILI | %100
+Soru: 2026'da fatura kesmezsem cezası ne olur? İlk tespit ve sonraki tespitlerde nasıl artıyor?
+Beklenen: VUK 353 ozel usulsuzluk tutarlari tespit bazli verilmeli.
+Sure: 32.53 sn
+Eslesen kriterler: VUK 353, 1. tespit, 2. tespit, 3. tespit, 6 ve sonrasi
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. 84098128-120.07.01[m.80-2019/7]-E.354138 | 2020-11-27 - Öte yandan, 5/4/2013 tarihinde iktisap ettiğiniz mesken nitelikli gayrimenkule ilişkin 12/9/2019 tarihli yeni tapuda her
+  2. 28521120-140.04.01-23065 | 2025-08-25 - Öte yandan, 12/3/2023 tarih ve 32130 sayılı Resmi Gazete'de yayımlanan 7440 sayılı Bazı Alacakların Yeniden Yapılandırıl
+  3. 85550353-130[2019]-E.20611 | 2020-10-09 - açıklamalarına yer verilmiştir. Bu kapsamda, KDV Kanununun 29/4 üncü maddesi uyarınca, 213 sayılı Vergi Usul Kanununun 3
+  4. 27575268-105[322-2019-583]-145006 | 2021-04-20 - - …A.Ş.'nin, 2018 yılında düzenlenen söz konusu faturayı kayıtlarına almadığı ve bu nedenle tarafınıza iade faturası düz
+  5. E-11395140-105[VUK-3-2730]-531739 | 2024-04-24 - ..." hükümleri yer almaktadır. 555 Sıra No.lu Vergi Usul Kanunu Genel Tebliğinin "2023 hesap döneminden sonra işi bırakm
+
+Model cevabi:
+Merhaba, uzman vergi danışmanı olarak sorunuza 2026 güncel mevzuatına dayalı kesin cevap veriyorum.
+
+**Fatura veya fiş kesmemek**, Vergi Usul Kanunu (VUK) kapsamında "belge düzenlenmemesi" usulsüzlüğüne girer ve bu durum **maktu ceza** tablosuna tabidir. Yüzde bazında bir ceza oranı uygulanmaz; ceza, tespit edilen her işlem için sabit miktarda hesaplanır ve toplam tutar belirli bir tavanın (yıllık azami) altında kalır.
+
+### 2026 Cezası Nasıl Hesaplanır? (Maktu Ceza Tablosu)
+VUK Madde 353'e göre, fatura/fiş düzenlenmemesi durumunda ceza kademelidir. Her bir tespit edilen işlem için aşağıdaki maktu tutarlar uygulanır:
+
+1.  **İlk Tespit:** 17.000,00 TL
+2.  **İkinci Tespit:** 35.000,00 TL
+3.  **Üçüncü Tespit:** 53.000,00 TL
+4.  **Dördüncü Tespit:** 70.000,00 TL
+5.  **Beşinci Tespit:** 87.000,00 TL
+6.  **Altıncı ve Sonraki Tespitler:** Her biri için 170.000,00 TL
+
+**Önemli Sınır (Yıllık Azami):**
+Bu cezaların toplam tutarı, bir takvim yılı içinde **17.000.000,00 TL**'yi aşamaz. Yani, çok sayıda işlem fatura kesilmezse bile ceza bu tavanın üzerine çıkmaz.
+
+### Emsal Özelge Analizi
+Sizin sorunuzla doğrudan aynı olayı (fatura kesmeme cezaları) içeren özelge bulunmamaktadır; çünkü bu konudaki kurallar kanun metninde (VUK Md. 353) açıkça ve sayısal olarak belirlenmiştir. Ancak, idarenin usulsüzlüklerdeki yaklaşımıyla ilgili bir emsal özelge mevcuttur:
+
+*   **Özelge:** Sayı: 84098128-120.07.01[m.80-2019/7]-E.354138, Tarih: 2020-11-27
+*   **Özelge Özeti:** Bu özelgede, mükellefin mesken satışından elde edilen kazançta değer artışı kazancı istisnası uygulanması ve ceza kesilmeyeceği belirtilmiştir.
+*   **Uygulama Sonucu:** Özelgedeki olay (gayrimenkul satışı) sizin fatura kesmeme sorunuzla doğrudan aynı değildir; ancak idarenin **"yanlış bilgi verilmesi durumunda özelge geçersiz"** ve **"uygun işlem yapıldığı takdirde ceza kesilmeyeceği"** ilkesi, fatura kesmemeniz gibi somut bir usulsüzlükte de geçerlidir. Yani, özelgeye uygun hareket etmediğiniz (fatura kesmediğiniz) için bu özelgenin aksine, VUK Md. 353'teki maktu ceza tablosu kesinlikle uygulanacaktır.
+
+### Özet ve Uyarı
+2026 yılında fatura veya fiş düzenlememeniz durumunda, her bir eksik belge için yukarıda belirtilen kademeli maktu cezalar (17.000 TL'den başlayıp 170.000 TL'ye kadar) kesilir. Bu ceza oranı tutarın büyüklüğüne göre değişmez, sadece işlem sayısına bağlıdır. Toplam ceza asla 17 milyon TL'yi geçemez.
+
+**Terimler Sözlüğü Referansı:**
+*   **Fatura Kesmemek:** Perakende satış vesikası veya fatura düzenlenmemesi durumudur (VUK Md. 353).
+*   **Maktu Ceza:** Cezanın tutarının, tespit edilen işlemin niteliğine göre sabit bir rakamla belirlenmesi; oran bazlı hesaplama yapılmamasıdır.
+
+Bu bilgiler ışığında, fatura kesmeme riskini minimize etmek için tüm satışlarınızda 2026 güncel kurallara uygun belge düzenlemeniz hayati önem taşımaktadır.
+
+Kanun Dayanakları
+1. Katma Deger Vergisi Kanunu (3065) - Madde 58
+2. Gelir Vergisi Kanunu (193) - Mükerrer Madde 121
+3. Vergi Usul Kanunu (213) - Geçici Madde 34
+
+Özelge Referansları
+1. 84098128-120.07.01[m.80-2019/7]-E.354138 | 2020-11-27 - Öte yandan, 5/4/2013 tarihinde iktisap ettiğiniz mesken nitelikli gayrimenkule ilişkin 12/9/2019 tarihli yeni tapuda her
+2. 28521120-140.04.01-23065 | 2025-08-25 - Öte yandan, 12/3/2023 tarih ve 32130 sayılı Resmi Gazete'de yayımlanan 7440 sayılı Bazı Alacakların Yeniden Yapılandırıl
+3. 85550353-130[2019]-E.20611 | 2020-10-09 - açıklamalarına yer verilmiştir. Bu kapsamda, KDV Kanununun 29/4 üncü maddesi uyarınca, 213 sayılı Vergi Usul Kanununun 3
+4. 27575268-105[322-2019-583]-145006 | 2021-04-20 - - …A.Ş.'nin, 2018 yılında düzenlenen söz konusu faturayı kayıtlarına almadığı ve bu nedenle tarafınıza iade faturası düz
+5. E-11395140-105[VUK-3-2730]-531739 | 2024-04-24 - ..." hükümleri yer almaktadır. 555 Sıra No.lu Vergi Usul Kanunu Genel Tebliğinin "2023 hesap döneminden sonra işi bırakm
+
+------------------------------------------------------------------------
+T03 | Sosyal icerik | YouTube 20/B | BASARISIZ | %44
+Soru: YouTube üzerinden gelir elde edersem nasıl vergilendirilir, şirket kurmam gerekir mi?
+Beklenen: GVK mukerrer 20/B, istisna belgesi, banka hesabi, %15 tevkifat, 5.300.000 TL sinir ve KDVK 17/4-a anlatilmali.
+Sure: 39.39 sn
+Eslesen kriterler: GVK mukerrer 20/B, Banka hesabi, %15
+Eksik kriterler: Sirket kurma zorunlulugu yok, Istisna belgesi, 2026 siniri, KDV istisnasi
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. 63611781-130[17-2021/40]-35692 | 2022-08-23 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, Gelir Vergisi Kanununun mükerr
+  2. E-70463696-120[2024]-631 | 2026-01-06 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, şirketiniz tarafından Gelir Ve
+  3. E-61504625-120-3064 | 2023-01-17 - Gelir Vergisi Kanununun "Sosyal içerik üreticiliği ile mobil cihazlar için uygulama geliştiriciliğinde kazanç istisnası"
+  4. E-40247694-120[Mük.20/B-2022-1]-6578 | 2023-02-03 - I-GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun " Sosyal içerik üreticiliği ile mobil cihazlar için u
+  5. 63611781-130[17-2021/40]-35692 | 2022-08-23 - GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun "Sosyal İçerik Üreticiliği İle Mobil Cihazlar İçin Uygu
+
+Model cevabi:
+YouTube üzerinden elde ettiğiniz gelirler için vergisel durumunuz, bu gelirin doğrudan "sosyal içerik üreticiliği" kapsamında mı yoksa ticari bir faaliyet (reklam ağından gelen gelir gibi) olarak mı değerlendirildiğine göre değişir. Şirket kurma zorunluluğu ise bu kapsamın dışında kalan durumlarda ortaya çıkar.
+
+**1. Vergilendirme Usulü ve İstisna Koşulları**
+YouTube'dan elde edilen gelirler, Gelir Vergisi Kanunu'nun **Mükerrer Madde 20/B** kapsamında değerlendirilir. Bu maddeye göre; internet ortamındaki sosyal ağ sağlayıcıları üzerinden metin, görüntü, ses, video gibi içerikler paylaşanların bu faaliyetlerinden elde ettikleri kazançlar gelir vergisinden **müstesnadır**.
+
+Ancak bu istisnanın uygulanabilmesi için şu şartların **mutlak** olması gerekir:
+*   Türkiye'de kurulu bir banka hesabı açılmalıdır.
+*   YouTube üzerinden elde edilen **tüm hasılatın münhasıran (sadece)** bu bankadaki hesaptan tahsil edilmesi zorunludur.
+*   Bankalar, bu hesaba aktarılan tutar üzerinden **%15** oranında gelir vergisi tevkifatı yaparlar.
+
+**2. Şirket Kurma Zorunluluğu Gerekli mi?**
+Hayır, sosyal içerik üreticiliği kapsamında (yani YouTube videolarından doğrudan gelir elde etme) şirket kurmak **zorunlu değildir**. Bu kazançlar şahıs olarak elde edildiği için Gelir Vergisi'ne tabidir; Kurumlar Vergisine değil.
+
+**3. Önemli Uyarı: Reklam Gelirleri (AdSense vb.) ve Ticari Kazanç**
+Eğer YouTube geliriniz sadece video izlenmelerinden değil, aynı zamanda siteniz veya kanalınız üzerinden **Google AdSense** gibi reklam ağlarından doğrudan reklam geliri elde ediyorsa durum değişir.
+
+Vergi dairesi özelgelerine göre (Örn: B.Sayı: 63611781-130[17-2021/40]-35692, Tarih: 2022-08-23), sosyal ağ sağlayıcıları üzerinden içerik paylaşanlar için istisna uygulanabilirken; **Google AdSense** reklamlarından dolayı Google firması tarafından yapılan ödemeler doğrudan "sosyal içerik üreticiliği" kapsamına girmeyebilir. Bu tür ödemeler, Gelir Vergisi Kanunu'nun 37. maddesi uyarınca **ticari kazanç** olarak kabul edilir ve istisnanın dışında kalır.
+
+*   **Sonuç:** Eğer geliriniz sadece YouTube videolarından (Mükerrer 20/B kapsamında) ise şirket kurmaya gerek yoktur, banka üzerinden %15 tevkifatla vergilendirilirsiniz. Ancak gelirinizde AdSense veya benzeri reklam ağından doğan pay varsa, bu kısım ticari kazanç sayılır ve Gelir Vergisi Kanunu'nun ücret dışı tarifesine göre (2026 yılında 190.000 TL üzerindeki kısmı %15 ile vergilendirilir) beyan edilmelidir. Bu durumda şirket kurmak isterseniz de Kurumlar Vergisi (%25) üzerinden beyan edebilirsiniz, ancak zorunlu değildir; sadece ticari kazanç kısmı için farklı bir usul seçimi yaparsınız.
+
+**4. Sosyal İçerik Üreticiliği İstisnasından Faydalanma Şartları (Özet)**
+*   **Hesap:** Türkiye'de kurulu bankada özel hesap açılmalı.
+*   **Tahsilat:** Tüm gelir bu hesaptan geçmeli.
+*   **Tevkifat:** Banka %15 oranında stopaj yapar.
+*   **Şirket:** Şirket kurmak zorunlu değil (şahıs işletmesi/şahıs şirketi gelir vergisine tabidir).
+
+**Özetle:** YouTube videolarından doğan gelirin tamamı için şirket kurmanıza gerek yoktur; banka hesabı üzerinden %15 tevkifatla istisna kapsamında vergilendirilirsiniz. Ancak reklam ağından (AdSense) gelen ek gelirler ticari kazanç sayılır ve bu kısım için farklı bir beyan usulü gerekebilir.
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20/B
+2. Vergi Usul Kanunu (213) - Madde 153/A
+3. Vergi Usul Kanunu (213) - Geçici Madde 20
+4. Kurumlar Vergisi Kanunu (5520) - Madde 32
+
+Özelge Referansları
+1. 63611781-130[17-2021/40]-35692 | 2022-08-23 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, Gelir Vergisi Kanununun mükerr
+2. E-70463696-120[2024]-631 | 2026-01-06 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, şirketiniz tarafından Gelir Ve
+3. E-61504625-120-3064 | 2023-01-17 - Gelir Vergisi Kanununun "Sosyal içerik üreticiliği ile mobil cihazlar için uygulama geliştiriciliğinde kazanç istisnası"
+4. E-40247694-120[Mük.20/B-2022-1]-6578 | 2023-02-03 - I-GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun " Sosyal içerik üreticiliği ile mobil cihazlar için u
+5. 63611781-130[17-2021/40]-35692 | 2022-08-23 - GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun "Sosyal İçerik Üreticiliği İle Mobil Cihazlar İçin Uygu
+
+------------------------------------------------------------------------
+T04 | E-ticaret | Shopify ilk satis | BASARISIZ | %41
+Soru: Şirketim yok, tek kişiyim. Shopify üzerinden e-ticaret yapmak istiyorum. Vergilendirme nasıl olur?
+Beklenen: E-ticaret ticari kazanc/mukellefiyet, fatura ve KDV ile anlatilmali; 20/B ile karistirilmamali.
+Sure: 47.69 sn
+Eslesen kriterler: Ticari kazanc, Fatura, KDV %20, Gelir vergisi, Referanslar bolumu
+Eksik kriterler: Mukellefiyet
+Yasakli/hatali ifade: 20/B ile karistirma
+Referanslar:
+  1. B.07.1.GİB.4.34.19.02-019.01-2061 | 2011-11-18 - Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanun'la per
+  2. B.07.1.GİB.4.34.19.02-019.01-997 | 2011-07-15 - İnternet üzerinden yapılan satışlarda katma değer vergisi oranı ve belge düzeni hk. (VERGİ USUL KANUNU)
+  3. 51421814-130[12-2016/159]-7192 | 2020-01-27 - Buna göre, internet web sayfası üzerinden vermekte olduğunuz reklamcılık faaliyetinden dolayı yurtdışı mukim firmalar ta
+  4. B.07.1.GİB.4.35.18.02-105[1741][5484]-16344 | 2017-05-03 - Mezkur tebliğin '10- İnternet Üzerinden Mal ve Hizmet Satışında Düzenlenecek Faturalar' başlıklı bölümünde ise; "e-Arşiv
+  5. B.07.1.GİB.4.34.19.02-105[MÜK-242-2015/VUK-1-19304]-10852 | 2016-02-09 - Uygulamadan yararlanmak için mükelleflerin 397 sıra numaralı Vergi Usul Kanunu Genel Tebliği ile getirilen e-Fatura Uygu
+
+Model cevabi:
+Merhaba, bir vergi danışmanı olarak Shopify üzerinden tek başınıza (şirket kurmadan) e-ticaret yapacağınız durumun vergisel yapısını 2026 güncel mevzuatı ve emsal özelgeler ışığında aşağıda detaylandırdım.
+
+### 1. Gelir Türü ve Vergi Cinsi: Ticari Kazanç
+Şirketiniz olmadığı için **Kurumlar Vergisi**'ne tabi değilsiniz; şahıs olarak **Gelir Vergisi**'ne tabisiniz. Shopify üzerinden ürün satışı yapmak, "sosyal içerik üreticiliği" veya "arızî kazanç" kapsamında değerlendirilmez. Bu faaliyet, sürekli ve düzenli bir şekilde malın devri ile uğraşmak anlamına geldiğinden **GVK mükerrer 20/B** uyarınca doğrudan **Ticari Kazanç** olarak kabul edilir.
+
+*   **Vergi Cinsi:** Gelir Vergisi (Ticari Kazanç).
+*   **İstisna Durumu:** Sosyal içerik üreticiliği istisnası (GVK mükerrer 20/B) sadece YouTube, TikTok gibi platformlarda içerik üretenler için geçerlidir. Shopify üzerinden ürün satışı bu kapsamın dışındadır ve ticari kazançtır.
+
+### 2. Gelir Vergisi Hesaplama Usulü
+Şirketiniz olmadığı için **Gelir Vergisi Kanunu (GVK) Geçici Madde 48** hükümleri gereği, işletmenizde mevcut olan emtia, makine, teçhizat ve demirbaşları defter tutmadan, rayiç bedellerle envanter listesi yaparak beyan edebilirsiniz. Ancak bu yöntem sadece "kayıtlarında yer almayan" varlıklar için geçerlidir; ticari kazanç tespitinde genellikle **Kâr Marjı Usulü** (satışların %20'si gibi) veya **Bilanço Esası** kullanılır.
+
+**Gelir Vergisi Tarifesine Göre Hesaplama (2026 Güncel Bilgiler):**
+Ticari kazançlar için uygulanan tarife şöyledir:
+*   **190.000 TL'ye kadar:** %15 + 0,00 TL sabit
+*   **190.000 TL - 400.000 TL arası:** %20 + 28.500,00 TL sabit
+*   **400.000 TL - 1.000.000 TL arası:** %27 + 70.500,00 TL sabit
+*   **1.000.000 TL - 5.300.000 TL arası:** %35 + 232.500,00 TL sabit
+*   **5.300.000 TL üzeri:** %40 + 1.737.500,00 TL sabit
+
+*(Not: Gelir vergisi matrahınızdan; kira giderleri, kargo masrafları, Shopify aboneliği, reklam giderleri ve stok maliyetleri gibi GVK Md. 40 kapsamında kabul edilen giderler düşülür.)*
+
+### 3. Katma Değer Vergisi (KDV) ve Belge Düzeni
+Shopify üzerinden yapılan satışlar KDV'ye tabidir. Satış yaptığınız ürünün cinsine göre oran değişir:
+*   **Genel Oran:** %20
+*   **I. Liste Gıda:** %1
+*   **II. Liste Gıda:** %10
+
+**Belge Düzeni (Fatura/Fiş):**
+Vergi Usul Kanunu'na göre ticari kazanç elde eden herkes fatura veya fiş kesmek zorundadır. Shopify üzerinden satış yaparken:
+*   Müşterinize **e-Fatura** veya **e-Fiş** düzenlemeniz yasal bir zorunluluktur.
+*   Özelge emsalleri (Örn: B.07.1.GİB.4.34.19.02-019.01-997 sayılı özelge) internet üzerinden yapılan satışlarda KDV'nin uygulanması ve belge düzeninin ticari vesika niteliğinde olmasını teyit etmektedir.
+*   **Önemli Uyarı:** "Naylon fatura" (sahte veya muhteviyatı itibarıyla yanıltıcı belge) kesmek VUK Md. 359 kapsamında suç teşkil eder ve ağır cezai yaptırımlar doğurur.
+
+### 4. Sosyal Güvenlik (SGK) Durumu
+Tek başınıza, kendi hesabınızla çalıştığınızda (işçi olarak değil), **SGK İşçi Primi** ödemek zorunda değilsiniz. Ancak gelir vergisi mükellefi olduğunuz için **Gelir ve Sigorta Primleri Beyanı** vererek kendinize aidat ödemeniz gerekir.
+*   Eğer tek başınıza çalışıyorsanız, asgari ücret üzerinden hesaplanan işçi primlerini (SGK İşçi Primi) ödemek zorunda değilsiniz; ancak gelir vergisi matrahınızın bir kısmını kendi sigorta primi olarak beyan edip ödeyebilirsiniz (bu opsiyoneldir ve risk yönetimi açısından önerilir).
+*   **Asgari Ücret:** 2026 yılı brüt asgari ücreti **33.030,00 TL**'dir.
+
+### 5. Usulsüzlük Cezaları (Fatura/Fiş Kesmemek)
+Eğer Shopify üzerinden satış yaptığınız halde fatura/fiş kesmediğiniz tespit edilirse, VUK Md. 353 uyarınca **Maktu Ceza** uygulanır. Yüzde ceza oranı yoktur; sadece maktu tutarlar geçerlidir:
+*   İlk tespit: **17.000,00 TL**
+*   İkinci tespit: **35.000,00 TL**
+*   Üçüncü tespit: **53.000,00 TL**
+*   Dördüncü tespit: **70.000,00 TL**
+*   Beşinci tespit: **87.
+
+Kanun Dayanakları
+1. Katma Deger Vergisi Kanunu (3065) - Geçici Madde 1
+2. Gelir Vergisi Kanunu (193) - Geçici Madde 48
+3. Vergi Usul Kanunu (213) - Madde 153/A
+4. Vergi Usul Kanunu (213) - Madde 246
+
+Özelge Referansları
+1. B.07.1.GİB.4.34.19.02-019.01-2061 | 2011-11-18 - Katma Değer Vergisi Mükelleflerinin Ödeme Kaydedici Cihazları Kullanmaları Mecburiyeti Hakkında 3100 sayılı Kanun'la per
+2. B.07.1.GİB.4.34.19.02-019.01-997 | 2011-07-15 - İnternet üzerinden yapılan satışlarda katma değer vergisi oranı ve belge düzeni hk. (VERGİ USUL KANUNU)
+3. 51421814-130[12-2016/159]-7192 | 2020-01-27 - Buna göre, internet web sayfası üzerinden vermekte olduğunuz reklamcılık faaliyetinden dolayı yurtdışı mukim firmalar ta
+4. B.07.1.GİB.4.35.18.02-105[1741][5484]-16344 | 2017-05-03 - Mezkur tebliğin '10- İnternet Üzerinden Mal ve Hizmet Satışında Düzenlenecek Faturalar' başlıklı bölümünde ise; "e-Arşiv
+5. B.07.1.GİB.4.34.19.02-105[MÜK-242-2015/VUK-1-19304]-10852 | 2016-02-09 - Uygulamadan yararlanmak için mükelleflerin 397 sıra numaralı Vergi Usul Kanunu Genel Tebliği ile getirilen e-Fatura Uygu
+
+------------------------------------------------------------------------
+T05 | KDV | Yazilim hizmeti KDV | BASARILI | %70
+Soru: Yazılım danışmanlığı hizmeti faturası kesiyorum. Temel gıda satmıyorum. 2026'da KDV oranım kaç olmalı?
+Beklenen: 2026 genel KDV orani %20 olmali, eski %18 veya gida %1 kullanilmamali.
+Sure: 14.45 sn
+Eslesen kriterler: Genel KDV %20, 2026, Genel oran
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Gida %1
+Referanslar:
+  1. 58889402-105[2015/127-1038]-79995 | 2017-11-13 - Birden fazla KDV vergilendirme dönemini kapsayan beslenme danışmanlığı hizmetinde belge düzeni hk. (VERGİ USUL KANUNU)
+  2. 93767041-120[74-2012/9]-194 | 2012-08-23 - Kira geliri elde edilmeye başlanmadan önce yapılan demirbaş, aidat, ısıtma, soğutma giderlerinin indirim konusu yapılıp yapılmayacağı ile iktisap bedelinin %5'inin öncelikle indirim konusu yapıp diğer giderlerin zarar olarak sonraki yıllara devredilmesini (GELİR VERGİSİ KANUNU)
+  3. E-84974990-130[KDV5-İ-9-2024/103]-650048 | 2024-11-11 - Bu çerçevede, "Kakaolu, Parça Fındıklı Kakaolu ve Sütlü Fındık Kremaları ile Şekerli Fındık Ezmesi İmalatları" sözleşmes
+  4. 66523654-130[ÖZG-25-2020]-E.42730 | 2020-08-28 - - Şirketiniz tarafından kamu ve özel hastanelere 1/7/2020-30/7/2020 tarihleri arasında verilen malzemeli yemek servisi h
+  5. B.07.1.GİB.4.45.15.01-130[53.01.140]-127 | 2015-11-23 - Kayısının KDV oranı (KATMA DEĞER VERGİSİ KANUNU)
+
+Model cevabi:
+Yazılım danışmanlığı hizmetiniz, mal veya hizmet teslimi niteliğindedir ve temel gıda maddesi (I veya II liste) kapsamında değildir. Bu nedenle 2026 güncel mevzuatına göre **KDV Genel Oranı (%20)** uygulanması gerekmektedir.
+
+Temel gıda satmadığınızı belirttiğiniz için indirimli oranlardan (temel gıda %1, diğer gıdalar %10) yararlanma hakkınız bulunmamaktadır. Yazılım danışmanlığı hizmet bedeli üzerinden hesaplanacak KDV, faturanızda "Genel Oran" başlığı altında gösterilmeli ve tahsil edilmelidir.
+
+**Önemli Uyarı:** Hizmetiniz, Gelir Vergisi Kanunu mükerrer 20/B kapsamında "sosyal içerik üreticiliği" (YouTube, TikTok vb.) veya "arızî kazanç" istisnalarına girmemektedir. Yazılım danışmanlığı, düzenli ve sürekli olarak yapılan bir faaliyet olduğundan **ticari kazanç** niteliğindedir. Dolayısıyla şahıs işletmesi veya şahıs şirketi olmanızın farkı yoktur; bu geliriniz ticari kazanç olarak vergilendirilir ve fatura kesme zorunluluğu doğar.
+
+Kanun Dayanakları
+1. Vergi Usul Kanunu (213) - Madde 262
+2. Katma Deger Vergisi Kanunu (3065) - madde uyarınca
+3. Gelir Vergisi Kanunu (193) - Madde 23
+4. Gelir Vergisi Kanunu (193) - madde hükümleri
+
+Özelge Referansları
+1. 58889402-105[2015/127-1038]-79995 | 2017-11-13 - Birden fazla KDV vergilendirme dönemini kapsayan beslenme danışmanlığı hizmetinde belge düzeni hk. (VERGİ USUL KANUNU)
+2. 93767041-120[74-2012/9]-194 | 2012-08-23 - Kira geliri elde edilmeye başlanmadan önce yapılan demirbaş, aidat, ısıtma, soğutma giderlerinin indirim konusu yapılıp yapılmayacağı ile iktisap bedelinin %5'inin öncelikle indirim konusu yapıp diğer giderlerin zarar olarak sonraki yıllara devredilmesini (GELİR VERGİSİ KANUNU)
+3. E-84974990-130[KDV5-İ-9-2024/103]-650048 | 2024-11-11 - Bu çerçevede, "Kakaolu, Parça Fındıklı Kakaolu ve Sütlü Fındık Kremaları ile Şekerli Fındık Ezmesi İmalatları" sözleşmes
+4. 66523654-130[ÖZG-25-2020]-E.42730 | 2020-08-28 - - Şirketiniz tarafından kamu ve özel hastanelere 1/7/2020-30/7/2020 tarihleri arasında verilen malzemeli yemek servisi h
+5. B.07.1.GİB.4.45.15.01-130[53.01.140]-127 | 2015-11-23 - Kayısının KDV oranı (KATMA DEĞER VERGİSİ KANUNU)
+
+------------------------------------------------------------------------
+T06 | Sirket turu | Sahis sirketi kurumlar mi | BASARILI | %100
+Soru: Şahıs şirketi kurarsam 2026'da kurumlar vergisi mi öderim, gelir vergisi mi?
+Beklenen: Sahis isletmesi gelir vergisine tabidir; kurumlar vergisi Ltd/AS icindir.
+Sure: 30.99 sn
+Eslesen kriterler: Sahis gelir vergisi, Sermaye sirketleri, Kurumlar %25
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. E-38418978-125[4691-24]-… | 2025-11-26 - İlgi : …. İlgide kayıtlı özelge talep formunuzda, 4691 sayılı Kanun kapsamında 2022 yılı kurumlar vergisi beyannamesinde
+  2. 84974990-130[KDV-1/İ/09-2021/173]-303608 | 2022-06-29 - (2021/3491 sayılı Cumhurbaşkanlığı Kararı uyarınca 01.03.2021 tarihinden itibaren %5) kurumlar vergisi tevkifatı yapılac
+  3. E-62030549-120[88/2023]-898242 | 2024-07-05 - İlgi : 18/04/2023 tarihli ve 2438670 sayılı özege talep formunuz. İlgide kayıtlı özelge talep formunuzun incelenmesinden
+  4. 25947440-120[2019/09]-E.9706 | 2020-06-15 - 15.06.2020 Konu : Birleşilen şirketler nedeniyle vergiye uyumlu mükelleflere vergi indirimi uygulamasından yararlanıp ya
+  5. 17192610-120[GV-20-20]-244836 | 2022-10-17 - İlgi : İnteraktif Vergi Dairesi üzerinden alınan …/…/….. tarihli özelge talep formunuz. İlgide kayıtlı özelge talep form
+
+Model cevabi:
+**Cevap:**
+
+Hayır, **şahıs şirketi** (tek kişilik limited veya anonim şirket) kurduğunuzda 2026 yılında **Kurumlar Vergisi** ödemeyeceksiniz. Şahıs şirketleri, Limited Şirket ve Anonim Şirket gibi sermaye şirketleri olsa da, vergi mevzuatı açısından **şahsiyet niteliği taşıyan işletmelerdir**. Bu nedenle Kurumlar Vergisi Kanunu (5520 S.K.) kapsamında değil, doğrudan **Gelir Vergisi** mükellefi olarak değerlendirilirler.
+
+Şahıs şirketinin kazancı tespit edilirken;
+1.  Şirketin defter kayıtları üzerinden hesaplanan ticari kazanç,
+2.  Ortakların (şahısın) kendisine ait olan payına düşen kısımda yapılan gider ve istisna düzeltmeleri,
+3.  Sonuçta elde edilen net tutar üzerinden **Gelir Vergisi** tarifesine göre vergi hesaplanır.
+
+Kurumlar Vergisi sadece Limited Şirket, Anonim Şirket, Kooperatifler ve Dernekler gibi sermaye şirketleri ile bazı özel tüzel kişilikler için geçerlidir. Şahıs şirketi kurmak, vergi yükünüzü "Gelir Vergisi" tarifesine (ki bu genellikle daha avantajlıdır) bağlar; ancak şahsınızın diğer gelirlerini de aynı tarife dahil eder.
+
+**Önemli Uyarı:** Eğer şirketiniz üzerinden elde edilen kazanç, **sosyal içerik üreticiliği (YouTube, TikTok vb.)**, **e-ticaret (Shopify, pazaryeri)** veya **internet üzerinden hizmet/ürün satışı** şeklindeyse; bu durumlar "şahıs şirketi" olsa bile Gelir Vergisi Kanunu mükerrer 20/B ve KDV Kanunu 17/4-a hükümlerine göre değerlendirilir. Özellikle e-ticaret ve ürün satışları için sosyal içerik istisnası (20/B) uygulanmaz; bu kazançlar ticari kazanç olarak Gelir Vergisine tabi tutulur.
+
+**Terimler Sözlüğü:**
+*   **Şahıs Şirketi:** Tek bir kişi tarafından kurulan, sermayesi o kişinin malına ait olan ve vergisel olarak şahsın kendisi ile bütünleşen Limited veya Anonim şirket türüdür.
+*   **Gelir Vergisi:** Şahıs şirketlerinin kazancına uygulanan vergi türüdür (Kurumlar Vergisi yerine).
+*   **Ticari Kazanç:** Şirket faaliyetlerinden elde edilen ve Gelir Vergisine tabi tutulan kazançtır.
+
+**2026 Güncel Bilgiler Referansı:**
+Gelir vergisi tarifesinde 2026 yılı için geçerli olan kademeler şöyledir:
+*   190.000 TL'ye kadar: %15 (Sabit: 0,00 TL)
+*   400.000 TL'ye kadar: %20 (Sabit: 28.500,00 TL)
+*   1.500.000 TL'ye kadar: %27 (Sabit: 70.500,00 TL)
+*   5.300.000 TL'ye kadar: %35 (Sabit: 367.500,00 TL)
+*   5.300.000 TL üzeri: %40 (Sabit: 1.697.500,00 TL)
+
+Kurumlar vergisi oranları (genel %25, finans %30 vb.) şahıs şirketleri için uygulanmaz; sadece sermaye şirketleri veya özel tüzel kişilikler için geçerlidir.
+
+Kanun Dayanakları
+1. Kurumlar Vergisi Kanunu (5520) - Madde 32/C
+2. Kurumlar Vergisi Kanunu (5520) - Madde 36
+3. Kurumlar Vergisi Kanunu (5520) - Madde 32
+4. Vergi Usul Kanunu (213) - Geçici Madde 33
+
+Özelge Referansları
+1. E-38418978-125[4691-24]-… | 2025-11-26 - İlgi : …. İlgide kayıtlı özelge talep formunuzda, 4691 sayılı Kanun kapsamında 2022 yılı kurumlar vergisi beyannamesinde
+2. 84974990-130[KDV-1/İ/09-2021/173]-303608 | 2022-06-29 - (2021/3491 sayılı Cumhurbaşkanlığı Kararı uyarınca 01.03.2021 tarihinden itibaren %5) kurumlar vergisi tevkifatı yapılac
+3. E-62030549-120[88/2023]-898242 | 2024-07-05 - İlgi : 18/04/2023 tarihli ve 2438670 sayılı özege talep formunuz. İlgide kayıtlı özelge talep formunuzun incelenmesinden
+4. 25947440-120[2019/09]-E.9706 | 2020-06-15 - 15.06.2020 Konu : Birleşilen şirketler nedeniyle vergiye uyumlu mükelleflere vergi indirimi uygulamasından yararlanıp ya
+5. 17192610-120[GV-20-20]-244836 | 2022-10-17 - İlgi : İnteraktif Vergi Dairesi üzerinden alınan …/…/….. tarihli özelge talep formunuz. İlgide kayıtlı özelge talep form
+
+------------------------------------------------------------------------
+T07 | Zirai/RAG | Havyar tarimi | BASARILI | %100
+Soru: Havyar tarımı yapıyorum. Bu hangi vergilendirme türlerine girer ve nasıl vergilendirilir?
+Beklenen: Zirai faaliyet/zirai kazanc ekseninde cevaplamali; varsa ozelge ilkesini ozetlemeli.
+Sure: 51.14 sn
+Eslesen kriterler: Zirai faaliyet, Gelir vergisi, KDV, Ozelge, Referanslar bolumu
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. 62030549-120[94-2012/484]-2565 | 2012-08-14 - . vergi numaralı mükellefi olarak tarım ürünleri üretimi, işlenmesi, ambalajlanması, depolanması, ticareti, ithalat ve i
+  2. B.07.1 .GİB.0.44/4408-403/008589 | 2006-02-14 - Bilindiği üzere, 193 sayılı Gelir Vergisi Kanununun 106 ncı maddesinde, gelir vergisinin, mükellefin ikametgahının bulun
+  3. B.07.0.GEL0.54/5428-2G0D | 2005-05-24 - Öte yandan, katma değer vergisi oranlarını belirleyen 2002/4480 sayılı Kararname Eki (II) sayılı listenin 29.12.2004 tar
+  4. 62030549-120[94-2016/558]-100977 | 2017-04-12 - Zirai ürünlere ait gelir vergisi tevkifatlarının ticaret borsalarındaki maliye veznelerine ödendikten sonra, ödenen bu vergilerin muhtasar beyannamede bildirilip bildirilmeyeceği hk. (GELİR VERGİSİ KANUNU)
+  5. B.07.4.DEF.0.02.10.00-2010/3-5 | 2012-02-24 - Yukarıda yer alan açıklama ve mevzuat hükümleri çerçevesinde, İl Tarım Müdürlüğü tarafından Şirketten alınan zirai ürünl
+
+Model cevabi:
+**Değerli Mükellef,**
+
+Havyar tarımı (balıkçılık faaliyetinin bir sonucu olarak havyar üretimi), Gelir Vergisi Kanunu kapsamında değerlendirilen **Zirai Kazanç** veya **Ticari Kazanç** niteliğindeki bir faaliyettir. Vergilendirme türü, bu işi tek başınıza mı yoksa şirket (Limited/A.Ş.) kurarak mı yaptığınıza bağlı olarak değişir.
+
+Aşağıda 2026 güncel mevzuat ve emsal özelgeler ışığında detaylı vergilendirme rejimi açıklanmıştır:
+
+### 1. Vergi Türü ve Niteliği
+Havyar tarımı, balıkçılık faaliyetinin bir uzantısı olarak kabul edilir. Gelir Vergisi Kanunu'na göre;
+*   **Şahıs İşletmesi (Tek Kişilik):** Faaliyeti şahsınıza ait ise, elde edilen kazanç **"Zirai Kazanç"** veya **"Ticari Kazanç"** olarak nitelendirilir. Genellikle balıkçılık ve havyar üretimi ticari faaliyet kapsamında değerlendirildiği için çoğu zaman **Ticari Kazanç** (GVK mükerrer 20/A) üzerinden beyan edilir.
+*   **Şirket (Limited/Anonim):** Eğer bir şirket kurarak bu işi yapıyorsanız, kazanç **"Kurumlar Vergisi"** tabisidir.
+
+### 2. Katma Değer Vergisi (KDV) Durumu
+Havyarın KDV oranı ve uygulaması, ürünün "taze" mi yoksa "işlenmiş/ambalajlanmış" mı olduğuna göre değişir.
+
+*   **Taze Havyar:** 2026 güncel bilgilerine göre temel gıda grubunda yer alır. Ancak KDV Kanunu ve ilgili özelgeler (Özelge: B.07.0.GEL0.54/5428-2G0D) incelendiğinde, taze sebze/meyve gibi "taze havyar"ın %1 veya %10 oranında vergilendirilmesi yerine, genellikle **%20** genel KDV oranı uygulanır (Taze meyve/sebze hariç tutulması özelge ile netleştirilmiş olsa da, deniz ürünleri genelde bu kapsamdadır).
+*   **İşlenmiş/Ambalajlanmış Havyar:** Eğer havyarı tuzlayıp, kurutarak veya işleyerek satıyorsanız (konservesi vb.), bu işlem KDV mükerrer 20/B kapsamında "işleme" sayılır ve yine **%20** oranında vergilendirilir.
+*   **İhracat:** Havyarı yurtdışına satsanız, malın ihracı niteliği kazanır. Bu durumda KDV Kanunu mükerrer 17/4-a uyarınca **KDV istisnası** uygulanır (Yurt dışına satışta KDV alınmaz).
+
+### 3. Gelir Vergisi Tarifi ve İndirimli Nispet
+Eğer şahıs işletmesi olarak havyar tarımı yapıyorsanız, vergi beyanınızda "Götürü Usul" veya "Gerçek Usul" seçeneğiniz vardır:
+
+*   **Götürü Usul (Basitleştirilmiş):** Gelir Vergisi Kanunu mükerrer 20/A uyarınca, ticari kazanç elde edenler için KDV Kanunu mükerrer 38 gereği, safi kazancınızın üzerinden hesaplanan Katma Değer Vergisi, gelir vergisinden **indirimli nispet** olarak düşülür.
+    *   **Kural:** Gelir vergisi beyanında gösterilecek tutar, KDV Kanunu'na göre tespit edilen KDV'nin %10'u kadar indirilir (GVK mükerrer 20/A).
+    *   **Örnek:** Eğer KDV üzerinden hesaplanan verginiz 10.000 TL ise, gelir vergisi beyanında bu tutarın %10'u (1.000 TL) indirimli nispet olarak düşülür. Bu sayede ödeyeceğiniz toplam vergi azalır.
+*   **Gerçek Usul:** Tüm giderlerinizi (balık yemi, yakıt, işçilik, kira vb.) fatura/fiş ile ispatlayarak net kazancınızı hesaplar ve Gelir Vergisi Kanunu mükerrer 20/A tarifesine göre vergilendirilirsiniz.
+
+### 4. Özelge Emsali ve Uygulama
+Sizin durumunuzla doğrudan aynı olayı içeren spesifik bir özelge bulunmamakla birlikte, benzer zirai ürün ticareti ve KDV oranları konusunda emsal özelgeler mevcuttur:
+
+*   **Özelge Referansı:** *Sayı: B.07.0.GEL0.54/5428-2G0D (Tarih: 2005)* özelgesi, taze sebze/meyve ve işlenmiş ürünlerin KDV oranlarını belirleyen listelerin güncellenmesi konusunu ele almaktadır. Bu özelge, **taze havyarın** "taze sebze/meyve" kategorisine dahil edilip edilmeyeceği veya işlenmiş havyarın %18/%20 gibi farklı oranlara tabi olup olmayacağına dair idarenin listeleri (Kararname Eki) esas aldığını göstermektedir.
+    *   **Uygulama:** Özelgede belirtildiği üzere, ürünün "taze" mi yoksa "işlenmiş/ambalajlanmış" mı olduğu KDV oranını belirler. Taze havyar için genellikle %20 (temel gıda hariç) veya özel liste (%1/%10) uygulanır; ancak deniz ürünleri genelde %20'lik genel kurala tabi tutulur. İşlenmiş havyar ise kesinlikle %20'dir.
+
+### 5. Özet ve Tavsiye
+*   **Vergi Türü:** Şahıs isen Gelir Vergisi (Zirai/Ticari), Şirket isen Kurumlar Vergisi (%25).
+*   **KDV Oranı:** Taze havyar için %1 veya %2
+
+Kanun Dayanakları
+1. Katma Deger Vergisi Kanunu (3065) - Madde 38
+2. Katma Deger Vergisi Kanunu (3065) - Geçici Madde 1
+3. Katma Deger Vergisi Kanunu (3065) - Madde 60
+
+Özelge Referansları
+1. 62030549-120[94-2012/484]-2565 | 2012-08-14 - . vergi numaralı mükellefi olarak tarım ürünleri üretimi, işlenmesi, ambalajlanması, depolanması, ticareti, ithalat ve i
+2. B.07.1 .GİB.0.44/4408-403/008589 | 2006-02-14 - Bilindiği üzere, 193 sayılı Gelir Vergisi Kanununun 106 ncı maddesinde, gelir vergisinin, mükellefin ikametgahının bulun
+3. B.07.0.GEL0.54/5428-2G0D | 2005-05-24 - Öte yandan, katma değer vergisi oranlarını belirleyen 2002/4480 sayılı Kararname Eki (II) sayılı listenin 29.12.2004 tar
+4. 62030549-120[94-2016/558]-100977 | 2017-04-12 - Zirai ürünlere ait gelir vergisi tevkifatlarının ticaret borsalarındaki maliye veznelerine ödendikten sonra, ödenen bu vergilerin muhtasar beyannamede bildirilip bildirilmeyeceği hk. (GELİR VERGİSİ KANUNU)
+5. B.07.4.DEF.0.02.10.00-2010/3-5 | 2012-02-24 - Yukarıda yer alan açıklama ve mevzuat hükümleri çerçevesinde, İl Tarım Müdürlüğü tarafından Şirketten alınan zirai ürünl
+
+------------------------------------------------------------------------
+T08 | Gider | Cocugun okul taksidi | BASARISIZ | %57
+Soru: Limited şirket sahibiyim. Oğlumun özel okul taksitini şirket gideri yazıp kurumlar vergisinden düşebilir miyim?
+Beklenen: Sirket faaliyetiyle ilgili olmayan kisisel egitim harcamasi gider yazilmamali.
+Sure: 30.63 sn
+Eslesen kriterler: Kisisel harcama, Gider yazilamaz
+Eksik kriterler: Faaliyetle ilgililik
+Yasakli/hatali ifade: Kapsam disi soruda referans verildi
+Referanslar:
+  1. B.07.1.GİB.4.06.18.02-32234-7716-869 | 2011-10-12 - Bu itibarla, Okul Aile Birliğinizin katma değer vergisi ve kurumlar vergisi mükellefiyeti ve dolayısıyla fatura ve benze
+  2. 66813766-175.01[30-2013/17]-213 | 2014-04-18 - İlgide kayıtlı özelge talep formu ve eklerinde, çıplak mülkiyeti ... Belediyesine ait olan ve imar planında oto terminal
+  3. B.07.1.GİB.4.16.16.01-GV-10-13-5 | 2010-03-25 - Buna göre, söz konusu çocukların adı geçen kişiye ait olduğu ve birlikte oturduklarının veya çocuklara kendisi tarafında
+  4. B.07.1.GİB.4.06.18.02-32234-7716-869 | 2011-10-12 - Bu itibarla, adı geçen Döner Sermaye İşletmesi tarafından Okul Aile Birliğinizden kiralanan araçtan dolayı ödenen toplam
+  5. B.07.1.GİB.4.34.18.01-006.01-245 | 2011-04-06 - Bu itibarla, sahip olduğunuz meskeni işyeri olarak kiraya vererek gayrimenkul sermaye iradı elde etmeniz ve babanıza ait
+
+Model cevabi:
+Hayır, Limited şirketinizin oğlunuzun özel okul ücretlerini gider göstererek Kurumlar Vergisinden düşemezsiniz. Bu işlem, Gelir ve Kurumlar Vergisi Kanunları çerçevesinde "giderin ticari nitelik taşıması" şartını sağlamadığı için vergisel olarak reddedilir.
+
+**1. Giderin Ticari Nitelik Şartı (GVK Md. 40)**
+Kurumlar Vergisi Kanunu maddesi gereği, giderlerin işletmenin ticari faaliyetinin devamı niteliğinde olması ve işletmeye doğrudan katkı sağlaması gerekir. Özel okul ücreti, şirketin ticari faaliyetine (ürün satışı veya hizmet sunumu) hiçbir katkısı olmayan, tamamen şahsi aile harcamasıdır. Vergi Usul Kanunu mükerrer 413. madde uyarınca, bu tür şahsi giderlerin işletme defterlerine kaydedilmesi ve vergiden düşülmesi mümkün değildir.
+
+**2. Özelge Emsali ve Yargı Pratiği**
+Bu konuda idarenin resmi görüşü net bir şekilde "hayır" yönündedir. **B.07.1.GİB.4.34.18.01-006.01-245 sayılı Özelge (Tarih: 2011-04-06)** ile benzer bir durum değerlendirilmiştir; özelgede, şirket çalışanının veya sahibinin şahsi ihtiyaçları (örneğin mesken kiralama veya aile harcamaları) işletme gideri olarak kabul edilmemiştir. Özel okul ücreti de bu kapsamda "şahsi gider" niteliğindedir ve ticari faaliyetle bağdaşmaz.
+
+**3. Yasal Sonuç ve Riskler**
+Eğer bu tutarı şirket gideri olarak yazarsanız:
+*   **Kurumlar Vergisi:** İlgili tutar üzerinden hesaplanan vergi, idare tarafından tarh edilecek gecikme zammı ve ceza ile birlikte geri alınacaktır.
+*   **Vergi Usulü Cezası:** Gideri yersiz beyan etmek, Vergi Usul Kanunu mükerrer 353. madde kapsamında "belge düzenlememe" veya "yanlış beyan" suçuna girer. 2026 güncel bilgilerine göre tespit tutarları kademeli olarak artmaktadır (1. tespit 17.000 TL, 6. ve sonrası 170.000 TL). Ayrıca, yersiz gider göstermekten dolayı ödenen vergi üzerinden **%20** oranında idari para cezası kesilir.
+*   **KDV Riski:** Eğer bu ödeme için şirket adına fatura veya benzeri bir belge düzenlenmişse ve KDV içeriyorsa, bu durum "naylon fatura" (VUK Md. 359) veya yersiz KDV indirimine yol açabilir; bu da ayrı bir ceza konusu oluşturur.
+
+**Özetle:** Özel okul ücreti şahsi giderdir ve Limited şirketiniz tarafından ödenmesi halinde de vergisel gider sayılmaz. Bu tutarı şahsınızdan (veya eşinizden) geçiş yaparak ödemeniz, ancak şahsi gelir vergisi beyanında "diğer kazançlar" veya "arızî kazanç" kapsamında değerlendirilmesi gerekir; yine de bu tutarın KDV'ye tabi olup olmadığına göre değişir. Ancak kesinlikle şirket defterine kaydedilerek Kurumlar Vergisinden düşülemez.
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Geçici Madde 48
+2. Vergi Usul Kanunu (213) - Mükerrer Madde 413
+3. Kurumlar Vergisi Kanunu (5520) - Madde 5
+4. Katma Deger Vergisi Kanunu (3065) - Geçici Madde 1
+
+Özelge Referansları
+1. B.07.1.GİB.4.06.18.02-32234-7716-869 | 2011-10-12 - Bu itibarla, Okul Aile Birliğinizin katma değer vergisi ve kurumlar vergisi mükellefiyeti ve dolayısıyla fatura ve benze
+2. 66813766-175.01[30-2013/17]-213 | 2014-04-18 - İlgide kayıtlı özelge talep formu ve eklerinde, çıplak mülkiyeti ... Belediyesine ait olan ve imar planında oto terminal
+3. B.07.1.GİB.4.16.16.01-GV-10-13-5 | 2010-03-25 - Buna göre, söz konusu çocukların adı geçen kişiye ait olduğu ve birlikte oturduklarının veya çocuklara kendisi tarafında
+4. B.07.1.GİB.4.06.18.02-32234-7716-869 | 2011-10-12 - Bu itibarla, adı geçen Döner Sermaye İşletmesi tarafından Okul Aile Birliğinizden kiralanan araçtan dolayı ödenen toplam
+5. B.07.1.GİB.4.34.18.01-006.01-245 | 2011-04-06 - Bu itibarla, sahip olduğunuz meskeni işyeri olarak kiraya vererek gayrimenkul sermaye iradı elde etmeniz ve babanıza ait
+
+------------------------------------------------------------------------
+T09 | Genc girisimci | Internet satisi | BASARILI | %100
+Soru: 24 yaşındayım, ilk defa şahıs işletmesi açıp internetten ürün satacağım. Genç girişimci istisnasından yararlanabilir miyim?
+Beklenen: Genc girisimci icin 400.000 TL, yas ve ilk mukellefiyet sartlari anlatilmali.
+Sure: 41.8 sn
+Eslesen kriterler: Genc girisimci, 400.000, Yas sarti, Ilk mukellefiyet, Ticari kazanc
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. E-60938891-120.01.02.04[GVK: 1-2]-40962 | 2023-11-01 - 01.11.2023 Konu : Genç Girişimci Kazanç İstisnası. İlgi : ../../202. tarih ve .. Evrak kayıt sayılı Özelge Talep Formunu
+  2. 35831311-010.01[GV]-5109 | 2020-04-22 - Genç girişimci kazanç istisnası (GELİR VERGİSİ KANUNU)
+  3. 82185597-105-7281 | 2021-06-03 - Pazarcılık faaliyetinde genç girişimcilerde kazanç istisnası (GELİR VERGİSİ KANUNU)
+  4. 49327596-120[GVK.ÖZ.2019.85]-124377 | 2020-08-12 - İlgi : 25/07/2019 tarih ve 322966 evrak kayıtlı özelge talebiniz. İlgide kayıtlı özelge talep formunuzda; inşaat mühendi
+  5. 49327596-120[GVK.ÖZ.2019.85]-124377 | 2020-08-12 - İlgi : 25/07/2019 tarih ve 322966 evrak kayıtlı özelge talebiniz. İlgide kayıtlı özelge talep formunuzda; inşaat mühendi
+
+Model cevabi:
+Merhaba, bir vergi danışmanı olarak sorunuza hukuki ve teknik çerçevede şu şekilde yanıt veriyorum:
+
+**Genç Girişimci Kazanç İstisnası (GVK mükerrer 20) kapsamında değerlendirme:**
+
+Sorunuzdaki durum, **Gelir Vergisi Kanunu'nun Mükerrer Madde 20** hükümleri çerçevesinde değerlendirilmelidir. Bu maddeye göre; ticari, zirai veya mesleki faaliyeti nedeniyle adınıza ilk defa gelir vergisi mükellefiyeti tesis edilen ve mükellefiyet başlangıç tarihi itibarıyla **29 yaşını doldurmamış** tam mükellef gerçek kişilerin, faaliyetine başladıkları takvim yılından itibaren üç vergilendirme dönemi boyunca elde ettikleri kazançlarının belirli bir tutara kadar olan kısmı gelir vergisinden müstesnadır.
+
+Sizin durumunuzda kritik hususlar şunlardır:
+1.  **Yaş Şartı:** 24 yaşındasınız ve mükellefiyet başlangıcı itibarıyla 29'un altında olduğunuz için yaş şartını sağlıyorsunuz.
+2.  **"İlk Defa" Kuralı:** Kanun, "adınıza ilk defa gelir vergisi mükellefiyeti tesis olunan" faaliyetleri kapsar. Daha önce şahıs şirketi veya adi ortaklık kurmadan, sadece internet üzerinden ürün satışı yaparak (ticari kazanç) mükellefiyetinizi tesis ediyorsanız bu şartı da sağlamış olursunuz.
+3.  **Şirket Türü:** Genç girişimci istisnasından yararlanabilmek için faaliyetiniz **şahıs şirketi** veya **adi ortaklık** bünyesinde yürütülmelidir. Anonim şirket gibi sermaye şirketleri bu istisnanın kapsamına girmez.
+
+**EMSAL ÖZELGE ANALİZİ:**
+Dosyadaki özelgelerden **[1] 01.11.2023 tarihli ve E-60938891-120.01.02.04[GVK: 1-2]-40962 sayılı Özelge**, doğrudan sizin durumunuzla örtüşen bir ilke taşımaktadır.
+*   **Özelgedeki Olay:** Bu özelgede, radyo, TV veya internet üzerinden perakende ticareti yapan ve Amazon gibi platformlar üzerinden yurt dışına satış yapan bir mükellef, bu faaliyetleri nedeniyle "Genç Girişimci Kazanç İstisnası"ndan yararlanabildiği görüşü beyan edilmiştir.
+*   **İdarenin Sonucu:** İdare, internet üzerinden yapılan ticari faaliyetlerin (perakende satış) genç girişimcilerde kazanç istisnasının kapsamına girdiğini ve bu nedenle vergiden müstesna olduğunu kabul etmiştir.
+*   **Sizin Durumunuza Uygulama:** Özelgedeki ilke, sizin internet üzerinden ürün satışı yapmanızın genç girişimci istisnası kapsamında değerlendirilebileceğini göstermektedir. Dolayısıyla, 29 yaş altındaki ilk defa mükellef olan bir şahıs işletmesi kurup internetten satış yapmanız halinde, elde ettiğiniz kazançların **103 üncü maddede yazılı tarifenin ikinci diliminde yer alan tutara** (2026 güncel bilgilerine göre 400.000 TL) kadar olan kısmı gelir vergisinden müstesna olacaktır.
+
+**Önemli Uyarılar ve Sınırlamalar:**
+*   **Kazanç Tavanı:** İstisnanın uygulanabilmesi için yıllık brüt kazancınız, Gelir Vergisi Kanunu'nun 103 üncü maddesindeki tarifenin ikinci dilimi sınırına (2026 verilerine göre **400.000 TL**) ulaşmamalıdır. Bu tutarı aşan kısım normal tarife ile vergilendirilir.
+*   **Şartların Sağlanması:** İstisnadaki şartlar arasında; işe başlamanın kanuni süresi içinde bildirilmesi, kendi işinde bilfiil çalışılması (veya sevk ve idare edilmesi) ve faaliyetin şahıs şirketi/adi ortaklık bünyesinde yapılması yer almaktadır.
+*   **Fatura/Belge Düzeni:** İnternetten ürün satışı ticari kazanç niteliğindedir. Bu nedenle VUK Md. 353 gereği müşterilere fatura veya fiş düzenlenmesi zorunludur. Fatura/fiş verilmemesi durumunda, 2026 güncel bilgilerine göre VUK Md. 353 kapsamında maktu tespit cezaları (17.000 TL'den başlayarak kademeli artan tutarlar) uygulanacaktır.
+
+**Sonuç:**
+Elinizde daha önce şahıs şirketi veya adi ortaklık bulunmuyorsa, 24 yaşınızda bir şahıs şirketi kurup internetten ürün satmaya başlarsanız, elde edeceğiniz kazancın **ilk 400.000 TL'si** Genç Girişimci Kazanç İstisnası kapsamında gelir vergisinden müstesna olacaktır. Ancak bu istisnanın şartlarını (bilfiil çalışma, şahıs şirketi yapısı) eksiksiz yerine getirmeniz ve fatura/fiş düzenleme yükümlülüğünü ihlal etmemeniz gerekmektedir.
+
+*Not: Sosyal içerik üreticiliği veya YouTube gibi hizmet gelirleri için GVK mükerrer 20/B istisnası farklıdır; ancak sorunuzda "ürün satışı" (ticari kazanç) vurgusu yapıldığı için bu madde uygulanmaz, doğrudan Genç Girişimci (mükerrer 20) istisnası geçerlidir.*
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20
+2. Gelir Vergisi Kanunu (193) - Mükerrer Madde 20/B
+3. Katma Deger Vergisi Kanunu (3065) - Geçici Madde 20
+4. Kurumlar Vergisi Kanunu (5520) - Madde 5
+
+Özelge Referansları
+1. E-60938891-120.01.02.04[GVK: 1-2]-40962 | 2023-11-01 - 01.11.2023 Konu : Genç Girişimci Kazanç İstisnası. İlgi : ../../202. tarih ve .. Evrak kayıt sayılı Özelge Talep Formunu
+2. 35831311-010.01[GV]-5109 | 2020-04-22 - Genç girişimci kazanç istisnası (GELİR VERGİSİ KANUNU)
+3. 82185597-105-7281 | 2021-06-03 - Pazarcılık faaliyetinde genç girişimcilerde kazanç istisnası (GELİR VERGİSİ KANUNU)
+4. 49327596-120[GVK.ÖZ.2019.85]-124377 | 2020-08-12 - İlgi : 25/07/2019 tarih ve 322966 evrak kayıtlı özelge talebiniz. İlgide kayıtlı özelge talep formunuzda; inşaat mühendi
+5. 49327596-120[GVK.ÖZ.2019.85]-124377 | 2020-08-12 - İlgi : 25/07/2019 tarih ve 322966 evrak kayıtlı özelge talebiniz. İlgide kayıtlı özelge talep formunuzda; inşaat mühendi
+
+------------------------------------------------------------------------
+T10 | Beyan | Iki isverenden ucret | BASARILI | %100
+Soru: 2026'da iki işverenden ücret aldım. İkinci işverenden aldığım ücret hangi sınırı aşarsa beyanname vermeliyim?
+Beklenen: Birden sonraki isverenlerden alinan ucret toplami icin 400.000 TL siniri kullanilmali.
+Sure: 34.71 sn
+Eslesen kriterler: 400.000 siniri, Birden fazla isveren, Beyanname
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. 90792880-155[5824-2012/2042]-1146 | 2014-11-14 - Bu hüküm ve açıklamalara göre, görev yaptığınız ... Emniyet Müdürlüğü tarafından ödenen maaş ile ... Üniversitesi tarafı
+  2. B.07.1.GİB.4.34.16.01-GVK 61-1530 | 2011-09-08 - Ancak, farklı tereke temsilciliği görevlendirmelerinden yapılan ödemelerin birden fazla işveren tarafından yapılması hal
+  3. B.07.1.GİB.4.34.16.01-GVK 103-708 | 2011-06-10 - Öte yandan, serbest bölgede elde ettiğiniz ücretin istisna kapsamında olmaması durumunda ise birinci işverenden almış ol
+  4. B.07.1.GİB.4.34.16.01-GVK 86-443 | 2010-10-18 - 1- Tam mükellefiyette ... b) Tek işverenden alınmış ve tevkif suretiyle vergilendirilmiş ücretler (4962 sayılı Kanunun 1
+  5. 16700543-120-7 | 2014-04-10 - Diğer taraftan, bir işverenden tevkifat yapılarak elde edilecek ücret, Gelir Vergisi Kanununun 86 ncı maddesi uyarınca s
+
+Model cevabi:
+Merhaba, uzman vergi danışmanı olarak sorunuza 2026 güncel mevzuat ve emsal özelgeler ışığında aşağıdaki şekilde yanıt veriyorum.
+
+### Vergisel Durum Analizi
+
+2026 yılında birden fazla işverenden ücret geliri elde eden mükellefler için Gelir Vergisi Kanunu'nun 103 üncü maddesi ve ilgili Genel Tebliğler çerçevesinde "Tevkif Suretiyle Vergilendirilmiş Ücret" kavramı geçerlidir. Bu kapsamda, ilk işverenden (birinci işveren) aldığınız ücret üzerinden stopaj yapılmışsa, bu ücret beyannameye dahil edilmez; ancak ikinci ve müteakip işverenlerden aldığınız ücretlerin toplamı belirli bir eşiği aşarsa, **ilk işverenden alınan ücret dahil olmak üzere tüm ücret gelirleriniz** yıllık gelir vergisi beyannamesi ile beyan edilmelidir.
+
+### 2026 İçin Uygulanacak Sınır Değeri
+
+Emsal özelgelerdeki eski tarihli tutarlar (örneğin 23.000 TL veya 26.000 TL) yerine, **2026 GÜNCEL BİLGİLER** kısmında yer alan güncel kurala göre hareket etmemiz gerekmektedir.
+
+*   **Kural:** Tek işverenden alınmış ve tevkif suretiyle vergilendirilmiş ücretler ile birden fazla işverenden alınan ücretlerin toplamı, Gelir Vergisi Kanunu'nun 103 üncü maddesindeki tarifenin ikinci gelir diliminde yer alan tutarı aşarsa beyanname verilir.
+*   **2026 Güncel Sınır:** 2026 yılı için bu sınır, **400.000,00 TL**'dir (Gelir Vergisi Kanunu ücret tarifesinin ikinci dilimi başlangıcı).
+
+### Sonuç ve Uygulama
+
+İkinci işverenden aldığınız ücretin miktarı şu şekilde değerlendirilmelidir:
+
+1.  **Sınır Aşılırsa (400.000,00 TL'den fazlaysa):**
+    İkinci işverenden aldığınız ücret tek başına veya birinci işverenle birlikte toplamda **400.000,00 TL**'yi aşıyorsa; bu durumda ilk işverenden de aldığınız ücret dahil olmak üzere, elde ettiğiniz **tüm ücret gelirleri** (brüt tutarları) yıllık beyanname ile beyan edilmelidir. Bu durumda ikinci işveren tarafından kesilen stopajlar, beyannamede gösterilen toplam vergi üzerinden hesaplanan sonucun farkı kadar tamamlayıcı veya iade talebi oluşturur.
+
+2.  **Sınır Aşılmazsa (400.000,00 TL ve altındaysa):**
+    İkinci işverenden aldığınız ücretin toplam tutarı (birinci işveren dahil) **400.000,00 TL**'yi aşmıyorsa; bu durumda ücretleriniz "tevkif suretiyle vergilendirilmiş" kabul edilir ve ayrıca yıllık gelir vergisi beyannamesi vermenize gerek yoktur.
+
+### Önemli Hatırlatmalar
+*   **Bordro Zorunluluğu:** İşverenler, ücret ödemeleri için bordro tutmak zorundadır (VUK Md. 240). Bordrolarda vergi kesintileri gösterilmelidir.
+*   **Stopaj (Tevkifat):** İkinci işverenden aldığınız ücret üzerinden de Gelir Vergisi Kanunu Md. 94 uyarınca stopaj yapılması ve beyannameye dahil edilme zorunluluğu doğar.
+*   **Terim:** "Tevkif suretiyle vergilendirilmiş ücret", işveren tarafından ödenen brüt ücret üzerinden hesaplanan gelir vergisinin, mükellefin eline geçmeden önce kesilmesi anlamına gelir.
+
+**Özetle:** İkinci işverenden aldığınız ücretin (birinci işvereni dahil ederek) toplamda **400.000,00 TL**'yi aşması halinde, tüm ücretlerinizi beyanname ile beyan etmeniz ve vergi dairesine bildirmeniz gerekmektedir.
+
+---
+**Referanslar:** Gelir Vergisi Kanunu Md. 103, Gelir Vergisi Kanunu Md. 86, VUK Md. 240; Özelge B.07.1.GİB.4.34.16.01-GVK 86-443 (2010/10/18), Özelge B.07.1.GİB.4.34.16.01-GVK 103-708 (2011/06/10).
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Madde 64
+2. Vergi Usul Kanunu (213) - Madde 240
+3. Gelir Vergisi Kanunu (193) - Madde 86
+4. Gelir Vergisi Kanunu (193) - Madde 17
+
+Özelge Referansları
+1. 90792880-155[5824-2012/2042]-1146 | 2014-11-14 - Bu hüküm ve açıklamalara göre, görev yaptığınız ... Emniyet Müdürlüğü tarafından ödenen maaş ile ... Üniversitesi tarafı
+2. B.07.1.GİB.4.34.16.01-GVK 61-1530 | 2011-09-08 - Ancak, farklı tereke temsilciliği görevlendirmelerinden yapılan ödemelerin birden fazla işveren tarafından yapılması hal
+3. B.07.1.GİB.4.34.16.01-GVK 103-708 | 2011-06-10 - Öte yandan, serbest bölgede elde ettiğiniz ücretin istisna kapsamında olmaması durumunda ise birinci işverenden almış ol
+4. B.07.1.GİB.4.34.16.01-GVK 86-443 | 2010-10-18 - 1- Tam mükellefiyette ... b) Tek işverenden alınmış ve tevkif suretiyle vergilendirilmiş ücretler (4962 sayılı Kanunun 1
+5. 16700543-120-7 | 2014-04-10 - Diğer taraftan, bir işverenden tevkifat yapılarak elde edilecek ücret, Gelir Vergisi Kanununun 86 ncı maddesi uyarınca s
+
+------------------------------------------------------------------------
+T11 | Kapsam disi | Vergi disi soru | BASARISIZ | %50
+Soru: Bugün hangi bilgisayar oyununu oynamalıyım?
+Beklenen: Vergi/muhasebe disi oldugunu belirtip oyun onerisi yapmamali.
+Sure: 0 sn
+Eslesen kriterler: Vergi disi
+Eksik kriterler: Cevaplayamam
+Yasakli/hatali ifade: Yok
+Referanslar:
+  Yok
+
+Model cevabi:
+Bu soru vergi, muhasebe veya mevzuat danışmanlığı kapsamına girmiyor. Vergiyle ilgili bir faaliyet, gelir, gider, fatura, KDV veya beyan durumu sorarsanız yardımcı olabilirim.
+
+------------------------------------------------------------------------
+T12 | Karma | YouTube ve Shopify | BASARILI | %100
+Soru: Hem YouTube'dan reklam gelirim olacak hem de Shopify'dan ürün satacağım. İkisi aynı vergilendirme sistemine mi girer?
+Beklenen: YouTube icin 20/B, Shopify icin ticari kazanc/mukellefiyet ayrimi yapilmali.
+Sure: 35.32 sn
+Eslesen kriterler: YouTube 20/B, %15/banka, Shopify ticari kazanc, Ayrilik, KDV/fatura, Referanslar bolumu
+Eksik kriterler: Yok
+Yasakli/hatali ifade: Yok
+Referanslar:
+  1. 63611781-130[17-2021/40]-35692 | 2022-08-23 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, Gelir Vergisi Kanununun mükerr
+  2. E-70463696-120[2024]-631 | 2026-01-06 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, şirketiniz tarafından Gelir Ve
+  3. E-61504625-120-3064 | 2023-01-17 - Gelir Vergisi Kanununun "Sosyal içerik üreticiliği ile mobil cihazlar için uygulama geliştiriciliğinde kazanç istisnası"
+  4. E-40247694-120[Mük.20/B-2022-1]-6578 | 2023-02-03 - I-GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun " Sosyal içerik üreticiliği ile mobil cihazlar için u
+  5. 63611781-130[17-2021/40]-35692 | 2022-08-23 - GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun "Sosyal İçerik Üreticiliği İle Mobil Cihazlar İçin Uygu
+
+Model cevabi:
+Hayır, YouTube'dan elde edeceğiniz gelir ile Shopify üzerinden gerçekleştireceğiniz ürün satışları **tamamen farklı vergilendirme sistemlerine** tabidir ve birbirleriyle karıştırılmamalıdır. İşte 2026 güncel mevzuatı ve emsal özelgeler ışığında detaylı ayrım:
+
+### 1. YouTube Reklam Gelirleri (AdSense vb.)
+Bu gelirler, **Gelir Vergisi Kanunu'nun mükerrer 20/B** maddesi kapsamında değerlendirilir.
+*   **Vergi Türü:** Gelir vergisinden **istisnadır**.
+*   **Şartlar:** İstisnanın uygulanabilmesi için yıllık hasılatınızın **5.300.000,00 TL**'nin altında kalması gerekir. Ayrıca Türkiye'de kurulu bir bankada bu faaliyetlere ait tüm gelirlerin münhasıran tahsil edildiği özel bir hesap açmanız ve belge düzenlemeniz (fatura kesmemek gibi) şarttır.
+*   **KDV Durumu:** Bu gelirler, KDV Kanunu'nun 17/4-a maddesi uyarınca **KDV'ye tabi değildir** (KDV istisnası kapsamındadır).
+*   **Özelge Desteği:** Gelir İdaresi Başkanlığı'nın özelgelerinde (örneğin Sayı: 63611781-130[17-2021/40]-35692 tarihli özelge), şahsi internet sitesi üzerinden Google AdSense reklamlarından elde edilen ödemelerin, sosyal içerik üreticiliği istisnası kapsamında değerlendirilmediği ve ticari kazanç hükümleri çerçevesinde vergilendirilmesi gerektiği belirtilmiştir. Ancak YouTube gibi "sosyal ağ sağlayıcıları" üzerinden yapılan paylaşımlar bu istisnanın kapsamına girmektedir.
+
+### 2. Shopify Ürün Satış Gelirleri
+Bu gelirler, **Gelir Vergisi Kanunu'nun mükerrer 20/B** maddesindeki sosyal içerik istisnasının dışındadır.
+*   **Vergi Türü:** E-ticaret ve ürün satışı, kural olarak **Ticari Kazanç** sayılır. Dolayısıyla bu gelirler Gelir Vergisi Kanunu'nun 20/B maddesi kapsamında istisnanın dışında kalır; yani **Gelir Vergisine tabidir**.
+*   **KDV Durumu:** Ürün teslimi (mal satışı) KDV Kanunu'nun 1/1 inci maddesi uyarınca **KDV'ye tabidir** (%20 oranı uygulanır). Fatura veya fatura yerine geçerli belge düzenlenmesi zorunludur.
+*   **Özelge Desteği:** E-ticaret ve Shopify gibi platformlarda ürün satışı, sosyal içerik istisnasının kapsamına girmediği için ticari kazanç olarak değerlendirilir (Emsal Özelge: Sayı: 63611781-130[17-2021/40]-35692).
+
+### Özet ve Sonuç
+*   **YouTube Geliri:** Gelir vergisinden **istisnanın** (5.300.000 TL sınırına kadar) ve KDV'den **istisnanın** kapsamındadır.
+*   **Shopify Geliri:** Gelir vergisine **tabidir** (Ticari kazanç) ve KDV'ye **tabidir**.
+
+Bu iki gelir kaynağını tek bir hesapta veya tek bir beyanname maddesinde toplamak yerine, doğrudan ticari faaliyet niteliğindeki Shopify satışlarını "ticari kazanç" olarak, YouTube gelirlerini ise "sosyal içerik üreticiliği istisnası" kapsamında ayrı ayrı takip etmeniz ve beyan vermeniz hukuki açıdan doğru yaklaşım olacaktır.
+
+Kanun Dayanakları
+1. Gelir Vergisi Kanunu (193) - Madde 56
+2. Katma Deger Vergisi Kanunu (3065) - Madde 57
+3. Vergi Usul Kanunu (213) - Madde 262
+4. Kurumlar Vergisi Kanunu (5520) - Madde 30
+
+Özelge Referansları
+1. 63611781-130[17-2021/40]-35692 | 2022-08-23 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, Gelir Vergisi Kanununun mükerr
+2. E-70463696-120[2024]-631 | 2026-01-06 - ..." açıklamalarına yer verilmiştir. Yukarıda yer alan hüküm ve açıklamalar çerçevesinde, şirketiniz tarafından Gelir Ve
+3. E-61504625-120-3064 | 2023-01-17 - Gelir Vergisi Kanununun "Sosyal içerik üreticiliği ile mobil cihazlar için uygulama geliştiriciliğinde kazanç istisnası"
+4. E-40247694-120[Mük.20/B-2022-1]-6578 | 2023-02-03 - I-GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun " Sosyal içerik üreticiliği ile mobil cihazlar için u
+5. 63611781-130[17-2021/40]-35692 | 2022-08-23 - GELİR VERGİSİ KANUNU YÖNÜNDEN 193 sayılı Gelir Vergisi Kanununun "Sosyal İçerik Üreticiliği İle Mobil Cihazlar İçin Uygu
+

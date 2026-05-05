@@ -14,7 +14,8 @@
     "kurumlar_vergisi_pwc": "https://www.pwc.com.tr/kurumlar-vergisi-orani",
     "damga_vergisi_pwc": "https://www.pwc.com.tr/damga-vergisi-oranlari-ve-tutarlari",
     "gecikme_zammi_pwc": "https://www.pwc.com.tr/gecikme-zammi-gecikme-faizi-ve-pismanlik-zammi-oranlari",
-    "reeskont_pwc": "https://www.pwc.com.tr/reeskont-oranlari"
+    "reeskont_pwc": "https://www.pwc.com.tr/reeskont-oranlari",
+    "sosyal_icerik_ureticiligi_gib_rehber": "https://www.gib.gov.tr/sites/default/files/fileadmin/beyannamerehberi/2025/2025_sosyal_icerik.pdf"
   },
   "asgari_ucret": {
     "donem": "01.01.2026-31.12.2026",
@@ -160,6 +161,49 @@
     },
     "vergiye_uyumlu_mukellef_yuzde_5_indirim_ust_siniri": 12000000.0
   },
+  "sosyal_icerik_ureticiligi_20b_2026": {
+    "kapsam": "Sosyal ag saglayicilari uzerinden metin, goruntu, ses veya video gibi icerik paylasimi yapan sosyal icerik ureticileri ile internet ve benzeri elektronik ortamlar uzerinden hizmet sunanlar ve mobil cihazlar icin uygulama gelistiren gercek kisiler.",
+    "kanuni_dayanak": "Gelir Vergisi Kanunu mukerrer 20/B",
+    "kdv_dayanak": "KDV Kanunu 17/4-a",
+    "yillik_istisna_siniri": 5300000.0,
+    "sinir_aciklamasi": "GVK 103 tarifesinin dorduncu gelir dilimi siniri",
+    "banka_tevkifat_orani": "%15",
+    "sartlar": [
+      "Istisna belgesi alinmali.",
+      "Turkiye'de kurulu bankada bu faaliyet icin ozel hesap acilmali.",
+      "Kapsamdaki hasilat munhasiran bu hesap uzerinden tahsil edilmeli."
+    ],
+    "sirket_kurma_zorunlulugu": false,
+    "sahis_sirketi_uyarisi": "Sahis isletmesi veya sahis sirketi gelir vergisine tabidir; kurumlar vergisi limited sirket, anonim sirket gibi sermaye sirketleri icin uygulanir.",
+    "kapsam_disina_cikarsa": "Yillik hasilat siniri asilirsa veya istisna sartlari ihlal edilirse genel hukumler kapsaminda yillik beyan ve vergileme gundeme gelir.",
+    "model_uyarilari": [
+      "YouTube, TikTok, Instagram, AdSense ve benzeri sosyal icerik gelirlerinde once GVK mukerrer 20/B kontrol edilir.",
+      "Duzenli YouTube geliri dogrudan arizi kazanc gibi degerlendirilmez.",
+      "Kapsam sartlari varsa KDV hesaplanmaz; KDV Kanunu 17/4-a istisnasi degerlendirilir.",
+      "Sahis sirketi kuruldugunda kurumlar vergisi degil gelir vergisi uygulanir."
+    ]
+  },
+  "evde_uretilen_urun_internet_satisi_esnaf_muafiyeti_2026": {
+    "kapsam": "Evlerde sanayi tipi veya seri uretim yapabilen makine ve alet kullanmadan, kendi el emegiyle imal edilen orgu, dantel, nakis, taki, oyuncak bebek, turistik esya ve benzeri somut urunlerin internet ve benzeri elektronik ortamlar uzerinden satilmasi.",
+    "kanuni_dayanak": "Gelir Vergisi Kanunu 9/1-10",
+    "yillik_hasilat_siniri": 1900000.0,
+    "banka_tevkifat_orani": "%4",
+    "iscili_indirimli_tevkifat_orani": "%2",
+    "sartlar": [
+      "Urunler isyeri acilmaksizin evde imal edilmeli.",
+      "Sanayi tipi veya seri uretim yapabilen makine ve alet kullanilmamali.",
+      "Urunler munhasiran internet ve benzeri elektronik ortamdan satilmali.",
+      "Esnaf Vergi Muafiyeti Belgesi alinmali.",
+      "Turkiye'de kurulu bankada ticari hesap acilmali ve hasilat bu hesap uzerinden tahsil edilmeli.",
+      "Ticari, zirai veya mesleki kazanc nedeniyle gercek usulde gelir vergisi mukellefi olunmamali.",
+      "Faaliyet gelir veya kurumlar vergisi mukelleflerine baglilik arz edecek sekilde yapilmamali."
+    ],
+    "model_uyarilari": [
+      "Bu rejim GVK mukerrer 20/B sosyal icerik ureticiligi istisnasi degildir.",
+      "El emegi somut urun satisi sosyal icerik, reklam geliri veya mobil uygulama geliri gibi degerlendirilmez.",
+      "Sartlar saglanmazsa veya izleyen donemde sinir asimi etkisi dogarsa ticari kazanc, belge duzeni ve KDV mukellefiyeti ayrica degerlendirilir."
+    ]
+  },
   "basit_usul_hadleri": {
     "isyeri_kira_siniri_buyuksehir": 99000.0,
     "isyeri_kira_siniri_diger_yerler": 60000.0,
@@ -226,6 +270,12 @@
       "isletme_hesabi_ozeti": 294.2,
       "serbest_meslek_kazanc_ozeti": 294.2
     }
+  },
+  "yeniden_degerleme_oranlari": {
+    "birinci_gecici_vergi_donemi_2026": "%4,19",
+    "birinci_gecici_vergi_donemi_2026_kaynak": "5520 sayılı Kurumlar Vergisi Kanunu Sirküleri /72, KVK-72 / 2026-2 / Yatırım İndirimi - 58",
+    "birinci_gecici_vergi_donemi_2026_tarih": "2026-04-10",
+    "kanuni_dayanak": "Vergi Usul Kanunu mükerrer 298 inci madde"
   },
   "vuk_ozel_usulsuzluk_cezalari_2026": {
     "fatura_veya_fis_verilmemesi_1_tespit": 17000.0,

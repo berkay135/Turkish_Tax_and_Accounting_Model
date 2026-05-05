@@ -1,0 +1,124 @@
+{
+  "amac": "Comprehensive test setinden bagimsiz, gercek hayatta kullanicilarin sik karistirdigi vergi konulari icin yeni soru havuzu.",
+  "not": "Bu dosya comprehensive_test.py ile birlestirilmedi. Istenirse daha sonra manuel test, demo veya ayri test runner icin kullanilabilir.",
+  "kaynak_tarihi": "2026-05-05",
+  "sorular": [
+    {
+      "id": "RL01",
+      "kategori": "Kira Geliri",
+      "soru": "2026 yılında evimi kiraya verdim ama yıllık kira gelirim 58.000 TL'nin altında kaldı. Yine de beyanname vermem veya vergi dairesine dilekçe göndermem gerekir mi?",
+      "neden_kafa_karistirir": "Kullanıcılar istisna altında kalan kira geliri için beyanname, istisna dilekçesi ve Hazır Beyan ayrımını karıştırıyor.",
+      "beklenen_odak": "Mesken kira istisnası, beyanname gerekip gerekmediği, dilekçenin zorunlu değil bildirim amaçlı olabileceği, işyeri kirası ile karıştırılmaması.",
+      "ilgili_intent": "rental_income",
+      "kaynaklar": [
+        "https://intvrg.gib.gov.tr/hazirbeyan/assets/pdf/DUYURU_UNIVERSAL_2026_2026_Kira_Geliri.pdf",
+        "https://intvrg.gib.gov.tr/hazirbeyan/faq.html"
+      ]
+    },
+    {
+      "id": "RL02",
+      "kategori": "Kira Geliri",
+      "soru": "Kiraya verdiğim ev için gerçek gider yöntemini seçersem kendi oturduğum evin kirasını veya yaptığım masrafları ne kadar indirebilirim?",
+      "neden_kafa_karistirir": "Götürü gider, gerçek gider, istisnaya isabet eden gider ve belge saklama şartı birlikte soruluyor.",
+      "beklenen_odak": "Götürü gider ile gerçek gider ayrımı; gerçek giderde belge ve 5 yıl saklama; giderin istisna dışı hasılata isabet eden kısmının indirilebilmesi.",
+      "ilgili_intent": "rental_income",
+      "kaynaklar": [
+        "https://intvrg.gib.gov.tr/hazirbeyan/faq.html",
+        "https://intvrg.gib.gov.tr/hazirbeyan/faqUcret.html"
+      ]
+    },
+    {
+      "id": "RL03",
+      "kategori": "Değer Artışı Kazancı",
+      "soru": "Babamdan miras kalan evi sattım. Değer artışı kazancı vergisi öder miyim, beyanname vermem gerekir mi?",
+      "neden_kafa_karistirir": "Mirasla edinilen gayrimenkulün satışı ile satın alınan gayrimenkulün 5 yıl içinde satışı aynı sanılıyor.",
+      "beklenen_odak": "Miras/bedelsiz edinilen gayrimenkul satışının değer artışı kazancı konusuna girmemesi; ayrıca veraset ve intikal vergisi yükümlülüğünün ayrı değerlendirilmesi.",
+      "ilgili_intent": "real_estate_sale",
+      "kaynaklar": [
+        "https://intvrg.gib.gov.tr/hazirbeyan/faq.html",
+        "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025-mirascilarin-vergisel-yukumlulukleri-rehberi.pdf"
+      ]
+    },
+    {
+      "id": "RL04",
+      "kategori": "Değer Artışı Kazancı",
+      "soru": "Üç yıl önce aldığım arsayı bu yıl sattım. Alış bedelini enflasyona göre artırabilir miyim, hangi durumda değer artışı kazancı doğar?",
+      "neden_kafa_karistirir": "5 yıllık süre, ÜFE endekslemesi ve istisna tutarı aynı hesapta karıştırılıyor.",
+      "beklenen_odak": "5 yıl içinde satış, değer artışı kazancı, ÜFE artışı yüzde 10 ve üzerindeyse endeksleme, istisna ve beyan şartları.",
+      "ilgili_intent": "real_estate_sale",
+      "kaynaklar": [
+        "https://intvrg.gib.gov.tr/hazirbeyan/faq.html"
+      ]
+    },
+    {
+      "id": "RL05",
+      "kategori": "Sosyal İçerik Üreticiliği",
+      "soru": "YouTube ve Instagram'dan reklam geliri alıyorum. İstisna belgesi alırsam şirket kurmadan devam edebilir miyim, banka kesintisi nihai vergi mi olur?",
+      "neden_kafa_karistirir": "Sosyal içerik istisnası, şirket kurma, banka hesabı, stopaj ve KDV istisnası çok sık karıştırılıyor.",
+      "beklenen_odak": "GVK mükerrer 20/B, istisna belgesi, Türkiye'de banka hesabı, banka tevkifatı, yıllık sınır, KDV 17/4-a şartları.",
+      "ilgili_intent": "social_content",
+      "kaynaklar": [
+        "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025_sosyal_icerik.pdf"
+      ]
+    },
+    {
+      "id": "RL06",
+      "kategori": "Sosyal İçerik Üreticiliği",
+      "soru": "Sosyal içerik istisnasındayken yıl içinde sınırı aşarsam banka tarafından kesilen stopaj iade edilir mi, ayrıca beyanname vermem gerekir mi?",
+      "neden_kafa_karistirir": "İstisna sınırı aşılınca önceki banka kesintilerinin akıbeti ve yıllık beyanname yükümlülüğü net bilinmiyor.",
+      "beklenen_odak": "Sınır aşımı, beyanname, banka kesintisinin mahsup/iade mantığı, şart ihlalinin sonraki dönemlere etkisi.",
+      "ilgili_intent": "social_content",
+      "kaynaklar": [
+        "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025_sosyal_icerik.pdf"
+      ]
+    },
+    {
+      "id": "RL07",
+      "kategori": "E-Arşiv Fatura",
+      "soru": "Küçük esnafım ve e-Fatura mükellefi değilim. 2026'da nihai tüketiciye 4.500 TL'lik satış yaparsam kağıt fatura mı e-Arşiv fatura mı düzenlemeliyim?",
+      "neden_kafa_karistirir": "e-Fatura mükellefi olmamak, e-Arşiv fatura düzenleme zorunluluğu olmadığı anlamına sanılıyor.",
+      "beklenen_odak": "e-Arşiv fatura uygulaması, 2026 tutar sınırı, alıcının vergi mükellefi olup olmaması, kağıt fatura düzenlenirse özel usulsüzlük riski.",
+      "ilgili_intent": "ecommerce",
+      "kaynaklar": [
+        "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2Fe_arsiv_fatura.pdf",
+        "https://ebelge.gib.gov.tr/"
+      ]
+    },
+    {
+      "id": "RL08",
+      "kategori": "Veraset ve İntikal",
+      "soru": "Annem vefat etti ve miras kaldı. Veraset ve intikal vergisi beyannamesini bütün mirasçılar ayrı ayrı mı verir, hangi belgeler gerekir?",
+      "neden_kafa_karistirir": "Mirasçılık belgesi, tek mirasçının beyanname vermesi, diğer mirasçıları dahil etmesi ve eklenecek belgeler karıştırılıyor.",
+      "beklenen_odak": "Veraset ilamı, veraset ve intikal beyannamesi, mirasçıların beyana dahil edilmesi, gayrimenkul/araç/banka belgeleri.",
+      "ilgili_intent": "inheritance_gift",
+      "kaynaklar": [
+        "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2F2025-mirascilarin-vergisel-yukumlulukleri-rehberi.pdf",
+        "https://ankara.gib.gov.tr/zpx"
+      ]
+    },
+    {
+      "id": "RL09",
+      "kategori": "Veraset ve İntikal",
+      "soru": "Ailem bana karşılıksız para veya araç hibe ederse gelir vergisi mi öderim, veraset ve intikal vergisi mi gündeme gelir?",
+      "neden_kafa_karistirir": "Hibe, bağış, gelir vergisi ve veraset-intikal vergisi birbirine karıştırılıyor.",
+      "beklenen_odak": "Karşılıksız intikalin veraset ve intikal vergisi yönünden değerlendirilmesi; gelir vergisiyle karıştırılmaması; beyan ve değerleme belgeleri.",
+      "ilgili_intent": "inheritance_gift",
+      "kaynaklar": [
+        "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fonceki-dokumanlar%2Fver_ve_int_ver_bey_brosuru_2022.pdf",
+        "https://ankara.gib.gov.tr/zpx"
+      ]
+    },
+    {
+      "id": "RL10",
+      "kategori": "Beyanname/E-Beyanname",
+      "soru": "Beyannamemi gönderdikten sonra hata fark ettim. Yeni bir beyanname mi vermeliyim, düzeltme beyanı nasıl yapılır?",
+      "neden_kafa_karistirir": "E-Beyanname sistemi, paket dosyası, onay bekleyen beyanname ve düzeltme beyanı süreçleri teknik olarak karıştırılıyor.",
+      "beklenen_odak": "E-Beyanname/Hazır Beyan sistemi, düzeltme gerektiren durum, beyannameyi kimin gönderebileceği ve önceki beyanın durumunun kontrolü.",
+      "ilgili_intent": "general_tax",
+      "kaynaklar": [
+        "https://intvrg.gib.gov.tr/sss_ebyn_tr.html",
+        "https://intvrg.gib.gov.tr/html/sss_tr.html"
+      ]
+    }
+  ]
+}

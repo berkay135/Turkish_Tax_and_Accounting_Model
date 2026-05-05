@@ -256,6 +256,8 @@ function createMessageElement(message) {
 
   if (message.pending) {
     text.innerHTML = '<span class="typing"><span></span><span></span><span></span></span>';
+  } else if (message.role === "assistant") {
+    text.innerHTML = renderMarkdown(message.content);
   } else {
     text.textContent = message.content;
   }
@@ -373,6 +375,17 @@ function turkishifyUiText(value) {
     .replaceAll("Baglanti hatasi", "Bağlantı hatası")
     .replaceAll("Model bos cevap dondu", "Model boş cevap döndü")
     .replaceAll("API ", "API ");
+}
+
+function renderMarkdown(value) {
+  let html = escapeHtml(String(value || ""));
+
+  html = html.replace(/^#{1,6}\s+(.+)$/gm, '<strong class="markdown-heading">$1</strong>');
+  html = html.replace(/\*\*([^*\n][^*\n]*?)\*\*/g, "<strong>$1</strong>");
+  html = html.replace(/__([^_\n][^_\n]*?)__/g, "<strong>$1</strong>");
+  html = html.replace(/`([^`]+)`/g, "<code>$1</code>");
+
+  return html;
 }
 
 function closeSidebarOnMobile() {
