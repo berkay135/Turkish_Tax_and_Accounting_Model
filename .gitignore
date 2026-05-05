@@ -22,7 +22,7 @@ tum_ozelgeler*.csv
 *.docx
 güncelOranlar_icerik.txt
 literaturePDF/
-scraper/
+
 kanun/
 
 # Otomatik Üretilen Test Raporları
@@ -33,3 +33,7 @@ RAG_Test_Raporu_*.txt
 .idea/
 .DS_Store
 Thumbs.db
+
+chroma_laws/
+chroma_sources/
+resmi_kaynaklar/
