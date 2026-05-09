@@ -27,6 +27,7 @@ kanun/
 
 # Otomatik Üretilen Test Raporları
 RAG_Test_Raporu_*.txt
+test_outputs/
 
 # IDE ve İşletim Sistemi Dosyaları
 .vscode/
@@ -37,3 +38,5 @@ Thumbs.db
 chroma_laws/
 chroma_sources/
 resmi_kaynaklar/
+
+rag_api.py
