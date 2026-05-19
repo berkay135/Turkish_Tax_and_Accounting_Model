@@ -19,7 +19,7 @@ from rag_api import handle_chat
 
 
 ROOT = Path(__file__).resolve().parent
-REPORT_DIR = ROOT
+REPORT_DIR = ROOT / "test_outputs" / "gemini"
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -307,6 +307,7 @@ GEMINI_SCENARIOS = [
 
 def main() -> None:
     args = parse_args()
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
     scenarios = filter_scenarios(GEMINI_SCENARIOS, args.from_id, args.to_id)
     scenarios = scenarios[: args.limit] if args.limit else scenarios
 
@@ -327,8 +328,8 @@ def main() -> None:
 
     print(f"\nOrtalama dogruluk: {summary['average_score']:.1f}%")
     print(f"Basarili test: {summary['passed_count']}/{summary['total_tests']}")
-    print(f"Rapor: {report_path.name}")
-    print(f"JSON sonuc: {json_path.name}")
+    print(f"Rapor: {report_path.relative_to(ROOT)}")
+    print(f"JSON sonuc: {json_path.relative_to(ROOT)}")
 
 
 def parse_args() -> argparse.Namespace:

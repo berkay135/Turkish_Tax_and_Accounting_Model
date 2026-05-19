@@ -21,7 +21,7 @@ from rag_api import handle_chat
 
 ROOT = Path(__file__).resolve().parent
 QUESTION_PATH = ROOT / "gercek_hayat_vergi_sorulari.json"
-REPORT_DIR = ROOT
+REPORT_DIR = ROOT / "test_outputs" / "real_life"
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -144,6 +144,7 @@ REAL_LIFE_CRITERIA = {
 
 def main() -> None:
     args = parse_args()
+    REPORT_DIR.mkdir(parents=True, exist_ok=True)
     questions = load_questions()
     questions = filter_questions(questions, args.from_id, args.to_id)
     questions = questions[: args.limit] if args.limit else questions
@@ -165,8 +166,8 @@ def main() -> None:
 
     print(f"\nOrtalama dogruluk: {summary['average_score']:.1f}%")
     print(f"Basarili test: {summary['passed_count']}/{summary['total_tests']}")
-    print(f"Rapor: {report_path.name}")
-    print(f"JSON sonuc: {json_path.name}")
+    print(f"Rapor: {report_path.relative_to(ROOT)}")
+    print(f"JSON sonuc: {json_path.relative_to(ROOT)}")
 
 
 def parse_args() -> argparse.Namespace:

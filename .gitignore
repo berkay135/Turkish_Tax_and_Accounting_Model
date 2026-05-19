@@ -19,9 +19,8 @@ tum_ozelgeler*.csv
 
 # Kanunlar, PDF'ler ve Ham Metin Çıktıları
 *.pdf
-*.docx
 güncelOranlar_icerik.txt
-literaturePDF/
+
 
 kanun/
 
@@ -39,4 +38,4 @@ chroma_laws/
 chroma_sources/
 resmi_kaynaklar/
 
-rag_api.py
+
