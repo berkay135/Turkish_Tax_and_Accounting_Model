@@ -11,11 +11,17 @@ __pycache__/
 
 # Vektör Veritabanı
 chroma_db/
+vector_dbs/
+chroma_laws/
+chroma_sources/
 
 # Veri Setleri ve Büyük Dosyalar (Özelgeler)
 tum_ozelgeler.json
 tum_ozelgeler*.csv
 *.csv
+tum_tebligler.json
+tum_sirkulerler.json
+test_outputs/
 
 # Kanunlar, PDF'ler ve Ham Metin Çıktıları
 *.pdf
@@ -23,10 +29,22 @@ güncelOranlar_icerik.txt
 
 
 kanun/
+resmi_kaynaklar/
+literaturePDF/
+tools/
 
 # Otomatik Üretilen Test Raporları
 RAG_Test_Raporu_*.txt
-test_outputs/
+RAG_HTTP_Test_Raporu_*.txt
+RAG_HTTP_Test_Sonuclari_*.json
+Thinking_Real_Life_Benchmark_Raporu_*.txt
+Thinking_Real_Life_Benchmark_Sonuclari_*.json
+*_Raporu_*.txt
+*_Sonuclari_*.json
+*_once_*.docx
+rag_api_server*.log
+*.log
+
 
 # IDE ve İşletim Sistemi Dosyaları
 .vscode/
@@ -34,8 +52,6 @@ test_outputs/
 .DS_Store
 Thumbs.db
 
-chroma_laws/
-chroma_sources/
-resmi_kaynaklar/
-
-
+tmp/
+output/
+tools/

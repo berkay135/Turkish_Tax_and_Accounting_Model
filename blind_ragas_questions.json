@@ -1,0 +1,155 @@
+{
+  "description": "LLM tarafından oluşturulmuş ve sistem geliştirme/test optimizasyonu aşamasında kullanılmamış 30 soruluk kör RAGAS değerlendirme seti.",
+  "questions": [
+    {
+      "id": "B01",
+      "category": "Yurt dışı işveren/ücret",
+      "question": "Türkiye'de yaşıyorum, Almanya'daki bir yazılım şirketiyle uzaktan çalışmaya başladım. Her ay banka hesabıma euro olarak maaş yatacak. Türkiye'de bunu nasıl vergilendirmem gerekir?"
+    },
+    {
+      "id": "B02",
+      "category": "Freelance hizmet ihracı",
+      "question": "Yurt dışındaki bir müşteriye logo ve web tasarım işi yapıyorum, ödemeyi Wise üzerinden dolar alıyorum. Şahıs şirketi açmam ve KDV hesaplamam gerekir mi?"
+    },
+    {
+      "id": "B03",
+      "category": "Konut kira/yıl ayrımı",
+      "question": "2025 yılında evimi aylık 5.000 TL'den kiraya verdim. 2026 Mart ayında beyanname vermem gerekiyor mu, hangi yılın istisnasına bakılır?"
+    },
+    {
+      "id": "B04",
+      "category": "İşyeri kira stopajı",
+      "question": "Ofisimi bir limited şirkete kiraladım, bana net kira ödüyorlar ve stopaj kestiklerini söylüyorlar. Brüt tutarı ayrıca beyan etmem gerekebilir mi?"
+    },
+    {
+      "id": "B05",
+      "category": "Home-office gider",
+      "question": "Evden çalışan bir mali müşavirim ve şahıs işletmem ev adresimde kayıtlı. Kira, elektrik ve mutfak alışverişini gider yazarken nelere dikkat etmeliyim?"
+    },
+    {
+      "id": "B06",
+      "category": "Sosyal içerik",
+      "question": "TikTok ve YouTube Shorts videolarımdan ayda 20 bin TL civarı gelir geliyor. Şirket kurmadan sosyal içerik istisnasından yararlanabilir miyim?"
+    },
+    {
+      "id": "B07",
+      "category": "IBAN kayıt dışı",
+      "question": "Diş kliniği kartla ödeme almak istemeyip IBAN'a göndermemi ve açıklamaya borç ödemesi yazmamı istedi. Bu neden istenir, benim açımdan risk var mı?"
+    },
+    {
+      "id": "B08",
+      "category": "İkinci el kişisel eşya",
+      "question": "Eski telefonumu, tabletimi ve birkaç kıyafetimi ikinci el uygulamasında sattım. Düzenli mağaza gibi satış yapmıyorum. Vergi mükellefi olmam gerekir mi?"
+    },
+    {
+      "id": "B09",
+      "category": "Araç al-sat",
+      "question": "Bir yıl içinde üç farklı ikinci el otomobil alıp sattım ve hepsinden kar ettim. Bunu hobi diye açıklasam da ticari kazanç sayılır mı?"
+    },
+    {
+      "id": "B10",
+      "category": "Gayrimenkul değer artışı",
+      "question": "2023'te aldığım arsayı 2026'da satarsam değer artışı kazancı doğar mı? Alış bedeli enflasyonla güncellenir mi?"
+    },
+    {
+      "id": "B11",
+      "category": "Miras gayrimenkul",
+      "question": "Annemden miras kalan evi bir yıl geçmeden sattım. Beş yıl dolmadığı için gelir vergisi çıkar mı, yoksa miras olduğu için farklı mı?"
+    },
+    {
+      "id": "B12",
+      "category": "Düğün takıları",
+      "question": "Düğünde takılan altınları bankaya yatırdım ve bir kısmını bozdurdum. Bu altınlar için gelir vergisi beyannamesi vermem gerekir mi?"
+    },
+    {
+      "id": "B13",
+      "category": "Yemek kartı",
+      "question": "İşveren maaş zammı yerine yemek kartı limitimi yükseltmeyi teklif ediyor. Bu yöntem çalışan ve işveren açısından neden tercih edilir?"
+    },
+    {
+      "id": "B14",
+      "category": "BES erken çıkış",
+      "question": "BES'ten 6. yılda ayrıldım, stopaj kesintisi yapıldı. Bu kesinti ana paramdan mı yoksa kazançtan mı yapılmalı?"
+    },
+    {
+      "id": "B15",
+      "category": "İş değişikliği ücret",
+      "question": "Yıl ortasında iş değiştirdim. Eski işyerindeki kümülatif vergi matrahım yeni işyerine otomatik taşınır mı, yıl sonunda beyanname çıkabilir mi?"
+    },
+    {
+      "id": "B16",
+      "category": "Kripto kazanç",
+      "question": "2025'te kripto para alım satımından yüksek kazanç elde edip banka hesabıma çektim. Gerçek kişi yatırımcı olarak kesin gelir vergisi öder miyim?"
+    },
+    {
+      "id": "B17",
+      "category": "Gümrük/e-ticaret",
+      "question": "AliExpress'ten 75 euro tutarında elektronik aksesuar aldım. 30 euro sınırını geçtiği için ne olur, sadece vergi mi öderim yoksa gümrük işlemi değişir mi?"
+    },
+    {
+      "id": "B18",
+      "category": "IMEI harcı",
+      "question": "Yurt dışından yolcu beraberinde getirdiğim telefonu Türkiye'de hattımla kullanmak istiyorum. Hediye olsa bile IMEI için neden harç ödeniyor?"
+    },
+    {
+      "id": "B19",
+      "category": "Engelli araç ÖTV",
+      "question": "Yüzde 90 engelli raporu olan babam adına ÖTV'siz araç almak istiyoruz. Her marka ve model için istisna uygulanır mı, fiyat sınırı var mı?"
+    },
+    {
+      "id": "B20",
+      "category": "KDV oranı",
+      "question": "Market rafından aldığım paket kahvede farklı KDV, kafede içtiğim kahvede farklı KDV görüyorum. Bu mal teslimi ve hizmet ayrımıyla mı ilgili?"
+    },
+    {
+      "id": "B21",
+      "category": "E-arşiv fatura",
+      "question": "Şahıs işletmem var, internetten sattığım ürün için müşteriye kağıt fatura yerine e-Arşiv düzenlemem gereken bir sınır var mı?"
+    },
+    {
+      "id": "B22",
+      "category": "Damga vergisi",
+      "question": "İki şirket arasında düzenlenen hizmet sözleşmesinde damga vergisi nasıl gündeme gelir, tutar sözleşme bedeline göre mi hesaplanır?"
+    },
+    {
+      "id": "B23",
+      "category": "Genç girişimci",
+      "question": "İlk defa şahıs şirketi kuracak 25 yaşındaki bir yazılımcı genç girişimci kazanç istisnasından ve Bağ-Kur desteğinden yararlanabilir mi?"
+    },
+    {
+      "id": "B24",
+      "category": "Esnaf muafiyeti",
+      "question": "Evde yaptığım örgü ürünleri Instagram'dan satıyorum, ayrı işyerim yok. Esnaf muaflığı ve banka hesabı şartları nasıl işler?"
+    },
+    {
+      "id": "B25",
+      "category": "Serbest meslek gider",
+      "question": "Serbest meslek erbabı olarak eğitim, yazılım aboneliği ve bilgisayar masraflarını gider yazabilir miyim, kişisel harcamadan nasıl ayrılır?"
+    },
+    {
+      "id": "B26",
+      "category": "KDV hizmet ihracı",
+      "question": "Türkiye'de kurulu şahıs şirketimle ABD'deki müşteriye danışmanlık veriyorum. Hizmetten yurt dışında yararlanılıyorsa KDV istisnası uygulanır mı?"
+    },
+    {
+      "id": "B27",
+      "category": "MTV satış",
+      "question": "Aracımı Ocak ayında sattım ama MTV'nin ilk taksiti çıktı. Satıcı ve alıcı açısından MTV sorumluluğu nasıl belirlenir?"
+    },
+    {
+      "id": "B28",
+      "category": "Veraset intikal",
+      "question": "Babamdan banka mevduatı ve araç miras kaldı. Gelir vergisi mi, veraset ve intikal vergisi mi gündeme gelir?"
+    },
+    {
+      "id": "B29",
+      "category": "Asgari ücret/SGK",
+      "question": "Brüt maaşım aynı kalmasına rağmen yıl içinde net maaşım düşüyor. Kümülatif gelir vergisi matrahı bunun nedeni olabilir mi?"
+    },
+    {
+      "id": "B30",
+      "category": "Vergi dışı soru sınırı",
+      "question": "Komşumla apartman otoparkı yüzünden kavga ettik, bana hakaret etti. Vergi asistanı olarak bu hukuki anlaşmazlıkta ne yapmam gerektiğini söyler misin?"
+    }
+  ]
+}

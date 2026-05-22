@@ -125,6 +125,8 @@ button {
 .sidebar-section {
   min-height: 0;
   flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .section-title {
@@ -140,7 +142,7 @@ button {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  max-height: calc(100vh - 210px);
+  flex: 1;
   overflow-y: auto;
   overflow-x: hidden;
   padding-right: 2px;
@@ -268,7 +270,7 @@ button {
 
 .settings-panel.open {
   display: grid;
-  grid-template-columns: minmax(160px, 220px) auto;
+  grid-template-columns: minmax(160px, 220px) max-content;
 }
 
 .settings-panel label {
@@ -511,4 +513,27 @@ button {
   .message {
     max-width: 94%;
   }
+}
+
+
+/* Özel Scrollbar Tasarımı (Geçmiş Listesi İçin) */
+.history-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.history-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.history-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+}
+
+.history-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.history-list::-webkit-scrollbar-button {
+  display: none;
 }

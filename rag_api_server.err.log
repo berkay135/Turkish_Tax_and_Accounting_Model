@@ -1,8 +1,0 @@
-C:\Users\Admin\Desktop\VergiProje\rag_api.py:183: LangChainDeprecationWarning: The class `HuggingFaceEmbeddings` was deprecated in LangChain 0.2.2 and will be removed in 1.0. An updated version of the class exists in the `langchain-huggingface package and should be used instead. To use it run `pip install -U `langchain-huggingface` and import as `from `langchain_huggingface import HuggingFaceEmbeddings``.
-  _embedding_function = HuggingFaceEmbeddings(
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 13991.79it/s]
-C:\Users\Admin\Desktop\VergiProje\rag_api.py:140: LangChainDeprecationWarning: The class `Chroma` was deprecated in LangChain 0.2.9 and will be removed in 1.0. An updated version of the class exists in the `langchain-chroma package and should be used instead. To use it run `pip install -U `langchain-chroma` and import as `from `langchain_chroma import Chroma``.
-  _vector_db = Chroma(
-127.0.0.1 - - [04/May/2026 20:19:24] "POST /api/chat HTTP/1.1" 200 -
-127.0.0.1 - - [04/May/2026 20:20:08] "POST /api/chat HTTP/1.1" 200 -

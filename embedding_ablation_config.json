@@ -1,0 +1,27 @@
+{
+  "description": "Embedding modeli ablation çalışması için kullanılan model listesi ve ChromaDB klasör düzeni.",
+  "vector_db_root": "vector_dbs",
+  "default_suite": "all",
+  "default_sleep_seconds": 6.5,
+  "models": [
+    {
+      "slug": "minilm_multilingual",
+      "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "label": "MiniLM multilingual",
+      "note": "Mevcut varsayılan çok dilli SentenceTransformer modeli.",
+      "reuse_from_slug": "sentence_transformers_paraphrase_multilingual_minilm_l12_v2"
+    },
+    {
+      "slug": "turkish_legal_bert",
+      "model": "msbayindir/turkish-legal-bert-base-uncased-stsb-v1-sts",
+      "label": "Turkish LegalBERT",
+      "note": "Türkçe hukuk metinleri ve STS görevi için hazırlanmış LegalBERT tabanlı SentenceTransformer modeli."
+    },
+    {
+      "slug": "turkish_bert",
+      "model": "dbmdz/bert-base-turkish-cased",
+      "label": "Turkish BERT",
+      "note": "Genel Türkçe BERT baseline modeli; SentenceTransformers tarafından mean-pooling ile embedding amacıyla sarılır."
+    }
+  ]
+}
