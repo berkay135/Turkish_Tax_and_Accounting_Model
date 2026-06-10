@@ -26,7 +26,7 @@ test_outputs/
 # Kanunlar, PDF'ler ve Ham Metin Çıktıları
 *.pdf
 güncelOranlar_icerik.txt
-
+!Vergi_RAG_Raporu.pdf
 
 kanun/
 resmi_kaynaklar/
